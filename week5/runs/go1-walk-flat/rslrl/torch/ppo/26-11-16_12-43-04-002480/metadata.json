@@ -1,0 +1,13 @@
+{
+  "algo": "ppo",
+  "checkpoint_format": "pt",
+  "created_at": "2026-11-16T04:43:04.002745+00:00",
+  "env_name": "go1-walk-flat",
+  "motrixlab_version": null,
+  "performance": null,
+  "rllib": "rslrl",
+  "seed": 42,
+  "sim": null,
+  "system": null,
+  "train_backend": "torch"
+}

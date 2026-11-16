@@ -1,0 +1,406 @@
+{
+  "pid": 9055,
+  "started_utc": "2026-11-16T04:47:31.439941+00:00",
+  "argv": [
+    "env=go1-walk-flat",
+    "policy=../runs/go1-walk-flat/rslrl/torch/ppo/26-11-16_12-43-04-002480/checkpoints/latest.pt",
+    "num_envs=1",
+    "seed=42",
+    "record_video=true",
+    "record_seconds=10",
+    "record_width=960",
+    "record_height=640"
+  ],
+  "checkpoint": "/home/ubuntu/Desktop/-MotrixLab/week5/runs/go1-walk-flat/rslrl/torch/ppo/26-11-16_12-43-04-002480/checkpoints/latest.pt",
+  "checkpoint_sha256": "50f6bc3250cad95307d6c8f25bc416d133716ce80f82d76d5da5e869eb2a591c",
+  "group": "B",
+  "action_scale": 0.05,
+  "num_envs": 1,
+  "control_dt": 0.02,
+  "default_angles": [
+    0.0,
+    0.8999999761581421,
+    -1.7999999523162842,
+    0.0,
+    0.8999999761581421,
+    -1.7999999523162842,
+    0.0,
+    0.8999999761581421,
+    -1.7999999523162842,
+    0.0,
+    0.8999999761581421,
+    -1.7999999523162842
+  ],
+  "actor_observations": 49,
+  "critic_observations": 52,
+  "action_dimensions": 12,
+  "output": "/home/ubuntu/Desktop/-MotrixLab/week5/evidence/replay_B",
+  "cfg": {
+    "scene": {
+      "file": null,
+      "assets": {
+        "skybox": {
+          "color_top": [
+            0.4,
+            0.4,
+            0.4
+          ],
+          "color_bottom": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "width": 512,
+          "height": 3072,
+          "color_space": "srgb",
+          "gen_mipmaps": true
+        },
+        "tex_ground": {
+          "file": "/home/ubuntu/Desktop/-MotrixLab/week5/source/motrix_envs/src/motrix_envs/common/motphys-ground.png",
+          "color_space": "srgb",
+          "gen_mipmaps": true
+        },
+        "mat_ground": {
+          "texture": "tex_ground",
+          "color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texture_repeat": [
+            0.4,
+            0.4
+          ],
+          "texture_uniform": true,
+          "metallic": 0.0,
+          "roughness": 0.0
+        }
+      },
+      "visual": {
+        "ambient_light_color": [
+          0.3,
+          0.3,
+          0.3
+        ],
+        "ambient_light_brightness": 1000.0,
+        "head_light_color": [
+          0.6,
+          0.6,
+          0.6
+        ],
+        "head_light_luminous_power": 1000.0,
+        "haze": [
+          0.1,
+          0.1,
+          0.1,
+          1.0
+        ],
+        "tone_mapping": "none"
+      },
+      "system_camera": {
+        "lookat": null,
+        "distance": 2.0,
+        "elevation": -20.0,
+        "azimuth": 90.0
+      },
+      "objs": {
+        "robot": {
+          "model": {
+            "file": "/home/ubuntu/Desktop/-MotrixLab/week5/source/motrix_robots/src/motrix_robots/assets/go1/go1_position_actuator.xml"
+          },
+          "base_link_name": "trunk",
+          "translation": null,
+          "rotation": null,
+          "prefix": null,
+          "suffix": null,
+          "actuators": null,
+          "key_pose": {
+            "joint_names": [
+              "FL_hip_joint",
+              "FL_thigh_joint",
+              "FL_calf_joint",
+              "FR_hip_joint",
+              "FR_thigh_joint",
+              "FR_calf_joint",
+              "RL_hip_joint",
+              "RL_thigh_joint",
+              "RL_calf_joint",
+              "RR_hip_joint",
+              "RR_thigh_joint",
+              "RR_calf_joint"
+            ],
+            "poses": {
+              "default": [
+                0.0,
+                0.9,
+                -1.8,
+                0.0,
+                0.9,
+                -1.8,
+                0.0,
+                0.9,
+                -1.8,
+                0.0,
+                0.9,
+                -1.8
+              ]
+            }
+          },
+          "init_key_pose": "default",
+          "legs": {
+            "front_left": {
+              "contact_geom_name": "FL_foot"
+            },
+            "front_right": {
+              "contact_geom_name": "FR_foot"
+            },
+            "rear_left": {
+              "contact_geom_name": "RL_foot"
+            },
+            "rear_right": {
+              "contact_geom_name": "RR_foot"
+            }
+          }
+        },
+        "floor": {
+          "material": "mat_ground",
+          "friction": [
+            0.6,
+            0.005,
+            0.0001
+          ],
+          "condim": 3,
+          "contype": 1,
+          "conaffinity": 1,
+          "priority": 1,
+          "height": 0.0
+        },
+        "sun": {
+          "position": [
+            0.0,
+            0.0,
+            1.5
+          ],
+          "direction": [
+            -1.0,
+            -1.0,
+            -1.0
+          ],
+          "color": [
+            0.7,
+            0.7,
+            0.7
+          ],
+          "illuminance": 10000.0,
+          "cast_shadows": true
+        }
+      },
+      "sensors": {
+        "front_left_contact": {
+          "geom1": "floor",
+          "geom2": "FL_foot",
+          "num": 1,
+          "data": [
+            "found"
+          ],
+          "reduce": "mindist"
+        },
+        "front_right_contact": {
+          "geom1": "floor",
+          "geom2": "FR_foot",
+          "num": 1,
+          "data": [
+            "found"
+          ],
+          "reduce": "mindist"
+        },
+        "rear_left_contact": {
+          "geom1": "floor",
+          "geom2": "RL_foot",
+          "num": 1,
+          "data": [
+            "found"
+          ],
+          "reduce": "mindist"
+        },
+        "rear_right_contact": {
+          "geom1": "floor",
+          "geom2": "RR_foot",
+          "num": 1,
+          "data": [
+            "found"
+          ],
+          "reduce": "mindist"
+        }
+      }
+    },
+    "sim": {
+      "dt": 0.01,
+      "solver_iterations": 1,
+      "solver_tolerance": null,
+      "gravity": null
+    },
+    "max_episode_seconds": 20.0,
+    "ctrl_dt": 0.02,
+    "render_spacing": 0.0,
+    "noise_config": {
+      "level": 1.0,
+      "scale_joint_angle": 0.03,
+      "scale_joint_vel": 0.5,
+      "scale_gyro": 0.2,
+      "scale_gravity": 0.05,
+      "scale_linvel": 0.1
+    },
+    "control_config": {
+      "action_scale": 0.05,
+      "simulate_action_latency": false
+    },
+    "randomization": {
+      "enabled": false,
+      "joint_pos_noise": 0.0,
+      "joint_vel_noise": 0.0,
+      "base_lin_vel_noise": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "base_ang_vel_noise": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "action_delay_steps": [
+        0,
+        0
+      ],
+      "kp_scale_range": [
+        1.0,
+        1.0
+      ],
+      "damping_scale_range": [
+        1.0,
+        1.0
+      ],
+      "sliding_friction_range": null,
+      "base_mass_scale_range": [
+        1.0,
+        1.0
+      ],
+      "base_com_offset_noise": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "commands": {
+      "velocity": {
+        "lower": [
+          0.5,
+          0.0,
+          0.0
+        ],
+        "upper": [
+          0.5,
+          0.0,
+          0.0
+        ],
+        "standing_probability": 0.0,
+        "standing_threshold": 0.05,
+        "resampling_seconds_range": null
+      }
+    },
+    "sensor": {
+      "gyro": "gyro",
+      "local_linvel": "local_linvel",
+      "upvector": "upvector",
+      "foot_positions": [
+        "FL_pos",
+        "FR_pos",
+        "RL_pos",
+        "RR_pos"
+      ]
+    },
+    "reward_config": {
+      "scales": {
+        "tracking_lin_vel": 1.0,
+        "tracking_ang_vel": 1.0,
+        "lin_vel_z": -5.0,
+        "ang_vel_xy": -0.1,
+        "base_height": -100.0,
+        "action_rate": -0.1,
+        "similar_to_default": -0.03,
+        "contact": 0.24,
+        "swing_feet_z": 2.0,
+        "swing_contact": -1.0
+      },
+      "tracking_lin_vel_sigma": 0.25,
+      "tracking_ang_vel_sigma": 0.05,
+      "target_foot_height": 0.1,
+      "swing_feet_height_sigma": 0.05,
+      "base_height_target": 0.275
+    },
+    "key_pose_name": "default",
+    "ground_geom_name": "floor",
+    "initial_base_position": [
+      0.0,
+      0.0,
+      0.3
+    ],
+    "spawn_xy_range": 4.0,
+    "trot_pairs": [
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "gait_frequency": 2.0,
+    "termination_min_up_z": 0.5
+  },
+  "camera": {
+    "follow": "base_pos",
+    "distance": 2.2,
+    "elevation": -20.0,
+    "azimuth": 130.0
+  },
+  "initial_base_pos": [
+    [
+      -0.9166679978370667,
+      -3.872269868850708,
+      0.30000001192092896
+    ]
+  ],
+  "initial_joint_pos": [
+    [
+      0.0,
+      0.8999999761581421,
+      -1.7999999523162842,
+      0.0,
+      0.8999999761581421,
+      -1.7999999523162842,
+      0.0,
+      0.8999999761581421,
+      -1.7999999523162842,
+      0.0,
+      0.8999999761581421,
+      -1.7999999523162842
+    ]
+  ],
+  "steps": 500,
+  "simulated_seconds": 10.0,
+  "terminated_count": 0,
+  "final_minus_initial_xy": [
+    0.7987103834748268,
+    -0.2046196460723877
+  ],
+  "mean_forward_velocity": 0.08016440272331238,
+  "max_tilt_degrees": 3.0550525188446045,
+  "mean_tilt_degrees": 1.2705392837524414,
+  "min_base_height": 0.25998279452323914,
+  "completed_utc": "2026-11-16T04:47:55.865495+00:00",
+  "max_foot_sensor_z": -0.22802260518074036
+}

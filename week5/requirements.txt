@@ -1,0 +1,30 @@
+--extra-index-url https://download.pytorch.org/whl/cu128
+-e ./source/motrix_env_core
+-e ./source/motrix_env_motrixsim
+-e ./source/motrix_env_mujoco
+-e ./source/motrix_robots
+-e ./source/motrix_envs
+-e ./source/motrix_deploy
+-e ./source/motrix_deploy_tasks
+-e ./source/motrix_rl
+-e ./source/motrix_rl_skrl
+-e ./source/motrix_rl_rslrl
+torch==2.7.0+cu128
+torchvision==0.22.0+cu128
+motrixsim==0.10.1
+numpy==2.2.6
+numba==0.61.2
+scipy==1.15.3
+rsl-rl-lib==4.0.1
+skrl==2.1.0
+tensordict==0.11.0
+tensorboard==2.20.0
+pydantic==2.12.5
+onnxruntime==1.23.2
+onnxscript==0.6.1
+Pillow==12.0.0
+imageio==2.37.4
+imageio-ffmpeg==0.6.0
+playwright==1.65.0
+markdown==3.10
+pypdf==7.0.0

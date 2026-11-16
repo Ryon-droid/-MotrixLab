@@ -1,0 +1,46 @@
+{
+  "第五周作业.pdf": {
+    "bytes": 2145120,
+    "sha256": "3cd39f55fc59e24ac3b2b3aeb6f8819f65d7f2c7c6127fd6247a777af72e91cd"
+  },
+  "第五周作业.html": {
+    "bytes": 2262391,
+    "sha256": "d6683c593bbf813f6d98a598fa171faff781262b3f90270915dacc48202c413d"
+  },
+  "第五周提交材料.zip": {
+    "bytes": 5297810,
+    "sha256": "d66e16f7f5169ac53155836b1d61bb2942ccaf6e243046e880440230392b5d66"
+  },
+  "answer.md": {
+    "bytes": 14038,
+    "sha256": "fcdbcb608efb63bfa732f0dde6aca05e728d6588eaaa202f3d5161fcddd2b27f"
+  },
+  "README.md": {
+    "bytes": 8370,
+    "sha256": "3da8eccabcbaf11354b80969ef341c2b9a3554c5548ca7b476b667a115e1f9bd"
+  },
+  "requirements.txt": {
+    "bytes": 661,
+    "sha256": "613222b50ddb7ae01f2702aa5152464b410a5fa6f85e796b5e94d43a4e05d8a1"
+  },
+  "requirements.lock.txt": {
+    "bytes": 6920,
+    "sha256": "3566e9e2604e0fa869e4429fbc4fbcad170f9f7895009a30f5a03641962a47c4"
+  },
+  "展示.html": {
+    "bytes": 7676,
+    "sha256": "d02d378a3ca1464ad48b2b643ed72e9a26f521705420ebae68a568bfcfa43a19"
+  },
+  "vendor/MotrixLab-v0.4.0b1-go1.zip": {
+    "bytes": 7366063,
+    "sha256": "f563521ed12b30adaa54b7db5a184dcadecbfd82804fee70d01931403d902ebb"
+  },
+  "videos/go1_A.mp4": {
+    "bytes": 1082540,
+    "sha256": "1b4b8a25b72bbce07d202ad0c97c7aefae85790b516007d193f7cb452de1752e"
+  },
+  "videos/go1_B.mp4": {
+    "bytes": 830632,
+    "sha256": "7830c2e25e022c700a6fe5130b0cb4a093cf159d6d57943efaa24bc6f9bb20b9"
+  }
+}

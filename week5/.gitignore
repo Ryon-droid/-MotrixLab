@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+simulation.log
+source/runs/
+source/**/.numba_cache/
+source/
+reruns/
+runs/**/play_video.mp4

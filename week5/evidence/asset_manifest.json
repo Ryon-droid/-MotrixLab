@@ -1,0 +1,32 @@
+[
+  [
+    "motrix_robots/src/motrix_robots/assets/go1/assets/thigh_mirror.stl",
+    "1a90b89de47a57cb12a2d703f6b008a6ace8a1890a381c27723296fd0d00b9d8",
+    950834
+  ],
+  [
+    "motrix_robots/src/motrix_robots/assets/go1/assets/trunk.stl",
+    "051a57995dc6f892fc9bc53cd94e9a894f3dc209fd646e94d55d764150013970",
+    5619284
+  ],
+  [
+    "motrix_robots/src/motrix_robots/assets/go1/assets/hip.stl",
+    "b6599b9dd2751ebd87449203223f5683a6c235268b76fcc443e00e0d974a06c0",
+    1505284
+  ],
+  [
+    "motrix_robots/src/motrix_robots/assets/go1/assets/calf.stl",
+    "ad3685e132454fd64e4ca3e5089f0d812fb53958e95c14913a22e3193e9e9ed8",
+    1447984
+  ],
+  [
+    "motrix_robots/src/motrix_robots/assets/go1/assets/thigh.stl",
+    "bbf7c0a441323088c59276dbec8a32e708a1c61f42d30a6f6775176366ea23f8",
+    793584
+  ],
+  [
+    "motrix_envs/src/motrix_envs/common/motphys-ground.png",
+    "c1ed597194fe5c3cf8b46286568a9520be2af547b1f6be219c439956fdbdbfaf",
+    56655
+  ]
+]

@@ -1,0 +1,25 @@
+{
+  "passed": true,
+  "pdf_pages": 11,
+  "local_references": 11,
+  "videos": {
+    "A": {
+      "frames": 600,
+      "fps": 60.0,
+      "duration": 10.0,
+      "size": [
+        960,
+        640
+      ]
+    },
+    "B": {
+      "frames": 600,
+      "fps": 60.0,
+      "duration": 10.0,
+      "size": [
+        960,
+        640
+      ]
+    }
+  }
+}
