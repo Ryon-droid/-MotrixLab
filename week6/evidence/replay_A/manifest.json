@@ -1,0 +1,461 @@
+{
+  "pid": 50583,
+  "started_utc": "2026-11-20T07:45:30.795629+00:00",
+  "argv": [
+    "env=go1-slope-platform",
+    "policy=/home/ubuntu/Desktop/-MotrixLab/week6/runs/go1-slope-platform/rslrl/torch/ppo/26-11-20_14-44-54-664891/checkpoints/latest.pt",
+    "num_envs=1",
+    "seed=42",
+    "record_video=true",
+    "record_seconds=25.0",
+    "record_width=960",
+    "record_height=640"
+  ],
+  "checkpoint": "/home/ubuntu/Desktop/-MotrixLab/week6/runs/go1-slope-platform/rslrl/torch/ppo/26-11-20_14-44-54-664891/checkpoints/latest.pt",
+  "checkpoint_sha256": "2a2e38179ae9eacdaff42bae839678affd332971fe7657ea71cbc1c49d9dec88",
+  "group": "A",
+  "max_speed": 0.5,
+  "position_gain": 0.8,
+  "stop_radius": 0.25,
+  "target_xy": [
+    0.2,
+    0.0
+  ],
+  "num_envs": 1,
+  "control_dt": 0.02,
+  "actor_observations": 49,
+  "critic_observations": 52,
+  "action_dimensions": 12,
+  "output": "/home/ubuntu/Desktop/-MotrixLab/week6/evidence/replay_A",
+  "cfg": {
+    "scene": {
+      "file": null,
+      "assets": {
+        "skybox": {
+          "color_top": [
+            0.4,
+            0.4,
+            0.4
+          ],
+          "color_bottom": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "width": 512,
+          "height": 3072,
+          "color_space": "srgb",
+          "gen_mipmaps": true
+        },
+        "tex_ground": {
+          "file": "/home/ubuntu/Desktop/-MotrixLab/week6/source/motrix_envs/src/motrix_envs/common/motphys-ground.png",
+          "color_space": "srgb",
+          "gen_mipmaps": true
+        },
+        "mat_ground": {
+          "texture": "tex_ground",
+          "color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texture_repeat": [
+            0.4,
+            0.4
+          ],
+          "texture_uniform": true,
+          "metallic": 0.0,
+          "roughness": 0.0
+        },
+        "terrain": {
+          "generator": {
+            "seed": 0,
+            "height_scale": 0.5,
+            "slope": 0.1,
+            "inverted": false,
+            "platform_width": 2.0
+          },
+          "size": [
+            12.0,
+            12.0
+          ],
+          "shape": [
+            257,
+            257
+          ]
+        }
+      },
+      "visual": {
+        "ambient_light_color": [
+          0.3,
+          0.3,
+          0.3
+        ],
+        "ambient_light_brightness": 1000.0,
+        "head_light_color": [
+          0.6,
+          0.6,
+          0.6
+        ],
+        "head_light_luminous_power": 1000.0,
+        "haze": [
+          0.1,
+          0.1,
+          0.1,
+          1.0
+        ],
+        "tone_mapping": "none"
+      },
+      "system_camera": {
+        "lookat": null,
+        "distance": 2.0,
+        "elevation": -20.0,
+        "azimuth": 90.0
+      },
+      "objs": {
+        "robot": {
+          "model": {
+            "file": "/home/ubuntu/Desktop/-MotrixLab/week6/source/motrix_robots/src/motrix_robots/assets/go1/go1_position_actuator.xml"
+          },
+          "base_link_name": "trunk",
+          "translation": null,
+          "rotation": null,
+          "prefix": null,
+          "suffix": null,
+          "actuators": null,
+          "key_pose": {
+            "joint_names": [
+              "FL_hip_joint",
+              "FL_thigh_joint",
+              "FL_calf_joint",
+              "FR_hip_joint",
+              "FR_thigh_joint",
+              "FR_calf_joint",
+              "RL_hip_joint",
+              "RL_thigh_joint",
+              "RL_calf_joint",
+              "RR_hip_joint",
+              "RR_thigh_joint",
+              "RR_calf_joint"
+            ],
+            "poses": {
+              "default": [
+                0.0,
+                0.9,
+                -1.8,
+                0.0,
+                0.9,
+                -1.8,
+                0.0,
+                0.9,
+                -1.8,
+                0.0,
+                0.9,
+                -1.8
+              ]
+            }
+          },
+          "init_key_pose": "default",
+          "legs": {
+            "front_left": {
+              "contact_geom_name": "FL_foot"
+            },
+            "front_right": {
+              "contact_geom_name": "FR_foot"
+            },
+            "rear_left": {
+              "contact_geom_name": "RL_foot"
+            },
+            "rear_right": {
+              "contact_geom_name": "RR_foot"
+            }
+          }
+        },
+        "floor": {
+          "material": "mat_ground",
+          "friction": [
+            0.6,
+            0.005,
+            0.0001
+          ],
+          "condim": 3,
+          "contype": 1,
+          "conaffinity": 1,
+          "priority": 1,
+          "hfield": "terrain"
+        },
+        "sun": {
+          "position": [
+            0.0,
+            0.0,
+            1.5
+          ],
+          "direction": [
+            -1.0,
+            -1.0,
+            -1.0
+          ],
+          "color": [
+            0.7,
+            0.7,
+            0.7
+          ],
+          "illuminance": 10000.0,
+          "cast_shadows": true
+        },
+        "terrain_visual": {
+          "model": {
+            "file": "/home/ubuntu/Desktop/-MotrixLab/week6/source/motrix_envs/src/motrix_envs/locomotion/go1/xmls/ramp_platform_visual.xml"
+          },
+          "base_link_name": "terrain_root",
+          "translation": null,
+          "rotation": null,
+          "prefix": null,
+          "suffix": null,
+          "actuators": {}
+        }
+      },
+      "sensors": {
+        "front_left_contact": {
+          "geom1": "floor",
+          "geom2": "FL_foot",
+          "num": 1,
+          "data": [
+            "found"
+          ],
+          "reduce": "mindist"
+        },
+        "front_right_contact": {
+          "geom1": "floor",
+          "geom2": "FR_foot",
+          "num": 1,
+          "data": [
+            "found"
+          ],
+          "reduce": "mindist"
+        },
+        "rear_left_contact": {
+          "geom1": "floor",
+          "geom2": "RL_foot",
+          "num": 1,
+          "data": [
+            "found"
+          ],
+          "reduce": "mindist"
+        },
+        "rear_right_contact": {
+          "geom1": "floor",
+          "geom2": "RR_foot",
+          "num": 1,
+          "data": [
+            "found"
+          ],
+          "reduce": "mindist"
+        }
+      }
+    },
+    "sim": {
+      "dt": 0.01,
+      "solver_iterations": 1,
+      "solver_tolerance": null,
+      "gravity": null
+    },
+    "max_episode_seconds": 30.0,
+    "ctrl_dt": 0.02,
+    "render_spacing": 0.0,
+    "noise_config": {
+      "level": 1.0,
+      "scale_joint_angle": 0.03,
+      "scale_joint_vel": 0.5,
+      "scale_gyro": 0.2,
+      "scale_gravity": 0.05,
+      "scale_linvel": 0.1
+    },
+    "control_config": {
+      "action_scale": 0.1,
+      "simulate_action_latency": false
+    },
+    "randomization": {
+      "enabled": false,
+      "joint_pos_noise": 0.0,
+      "joint_vel_noise": 0.0,
+      "base_lin_vel_noise": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "base_ang_vel_noise": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "action_delay_steps": [
+        0,
+        0
+      ],
+      "kp_scale_range": [
+        1.0,
+        1.0
+      ],
+      "damping_scale_range": [
+        1.0,
+        1.0
+      ],
+      "sliding_friction_range": null,
+      "base_mass_scale_range": [
+        1.0,
+        1.0
+      ],
+      "base_com_offset_noise": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "commands": {
+      "velocity": {
+        "lower": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "upper": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "standing_probability": 0.0,
+        "standing_threshold": 0.02,
+        "resampling_seconds_range": null
+      }
+    },
+    "sensor": {
+      "gyro": "gyro",
+      "local_linvel": "local_linvel",
+      "upvector": "upvector",
+      "foot_positions": [
+        "FL_pos",
+        "FR_pos",
+        "RL_pos",
+        "RR_pos"
+      ]
+    },
+    "reward_config": {
+      "scales": {
+        "tracking_lin_vel": 1.0,
+        "tracking_ang_vel": 1.0,
+        "lin_vel_z": -5.0,
+        "ang_vel_xy": -0.1,
+        "base_height": -100.0,
+        "action_rate": -0.1,
+        "similar_to_default": -0.03,
+        "contact": 0.24,
+        "swing_feet_z": 2.0,
+        "swing_contact": -1.0
+      },
+      "tracking_lin_vel_sigma": 0.25,
+      "tracking_ang_vel_sigma": 0.05,
+      "target_foot_height": 0.1,
+      "swing_feet_height_sigma": 0.05,
+      "base_height_target": 0.275
+    },
+    "key_pose_name": "default",
+    "ground_geom_name": "floor",
+    "initial_base_position": [
+      -4.5,
+      0.0,
+      0.3
+    ],
+    "spawn_xy_range": 0.25,
+    "trot_pairs": [
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "gait_frequency": 2.0,
+    "termination_min_up_z": 0.5,
+    "platform_task": {
+      "target_xy": [
+        0.2,
+        0.0
+      ],
+      "platform_height": 0.5,
+      "platform_half_width": 1.0,
+      "max_speed": 0.5,
+      "position_gain": 0.8,
+      "stop_radius": 0.25,
+      "heading_gain": 1.2,
+      "max_yaw_rate": 0.4,
+      "stand_seconds": 3.0,
+      "base_height_target": 0.275,
+      "stand_height_tolerance": 0.1,
+      "stand_speed_tolerance": 0.2,
+      "stand_up_z_min": 0.9,
+      "stand_contacts_min": 3,
+      "contact_window": 5,
+      "contact_window_min_steps": 4,
+      "stand_foot_z_tolerance": 0.1
+    }
+  },
+  "camera": {
+    "follow": "base_pos",
+    "distance": 4.5,
+    "elevation": -12.0,
+    "azimuth": 90.0
+  },
+  "initial_base_pos": [
+    [
+      -4.5572919845581055,
+      -0.24201686680316925,
+      0.3709467947483063
+    ]
+  ],
+  "initial_joint_pos": [
+    [
+      0.0,
+      0.8999999761581421,
+      -1.7999999523162842,
+      0.0,
+      0.8999999761581421,
+      -1.7999999523162842,
+      0.0,
+      0.8999999761581421,
+      -1.7999999523162842,
+      0.0,
+      0.8999999761581421,
+      -1.7999999523162842
+    ]
+  ],
+  "steps": 1250,
+  "simulated_seconds": 25.0,
+  "terminated_count": 0,
+  "initial_xy": [
+    -4.557175159454346,
+    -0.24201005697250366
+  ],
+  "final_xy": [
+    0.0771222934126854,
+    -0.013983070850372314
+  ],
+  "max_forward_progress": 4.658707141876221,
+  "final_distance": 0.12367076426744461,
+  "min_distance": 0.09873464703559875,
+  "reached_stop_zone": true,
+  "max_stand_steps": 665,
+  "success_steps": 516,
+  "reached_platform": true,
+  "mean_forward_velocity": 0.18605995178222656,
+  "max_tilt_degrees": 15.901241302490234,
+  "mean_tilt_degrees": 9.310876846313477,
+  "mean_abs_vy": 0.007948864251375198,
+  "completed_utc": "2026-11-20T07:46:27.522900+00:00",
+  "returncode": 0,
+  "command": "/home/ubuntu/Desktop/-MotrixLab/week6/.venv/bin/python /home/ubuntu/Desktop/-MotrixLab/week6/code/record_play.py env=go1-slope-platform policy=/home/ubuntu/Desktop/-MotrixLab/week6/runs/go1-slope-platform/rslrl/torch/ppo/26-11-20_14-44-54-664891/checkpoints/latest.pt num_envs=1 seed=42 record_video=true record_seconds=25.0 record_width=960 record_height=640",
+  "checkpoint_sha256_after": "2a2e38179ae9eacdaff42bae839678affd332971fe7657ea71cbc1c49d9dec88"
+}

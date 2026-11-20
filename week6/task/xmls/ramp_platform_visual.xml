@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<!-- Visual-only ramp/platform overlay. Collision is disabled (contype/conaffinity=0);
+     physics and terrain height still come from the procedural height field. -->
+<mujoco model="go1 slope platform visual">
+  <asset>
+    <material name="ramp_gray" rgba="0.52 0.58 0.62 1" specular="0.05" shininess="0.1"/>
+    <material name="platform_gray" rgba="0.44 0.51 0.56 1" specular="0.05" shininess="0.1"/>
+  </asset>
+  <worldbody>
+    <body name="terrain_root">
+      <!-- 2 m x 2 m pad, top at z = 0.5 m -->
+      <geom name="visual_platform" type="box" size="1.0 1.0 0.25" pos="0 0 0.25"
+            material="platform_gray" contype="0" conaffinity="0" group="1"/>
+      <!-- Four 5 m ramps, 0.3 m thick slabs.  MuJoCo size is a half extent:
+           the top face is placed on the 0.5 m / 5 m plane (z = 0.1 * x), so the
+           centre is shifted 0.15 m down the surface normal. -->
+      <geom name="visual_ramp_xneg" type="box" size="2.5125 1.0 0.15" pos="-3.4851 0 0.1007"
+            euler="0 -5.7106 0" material="ramp_gray" contype="0" conaffinity="0" group="1"/>
+      <geom name="visual_ramp_xpos" type="box" size="2.5125 1.0 0.15" pos="3.4851 0 0.1007"
+            euler="0 5.7106 0" material="ramp_gray" contype="0" conaffinity="0" group="1"/>
+      <geom name="visual_ramp_yneg" type="box" size="1.0 2.5125 0.15" pos="0 -3.4851 0.1007"
+            euler="5.7106 0 0" material="ramp_gray" contype="0" conaffinity="0" group="1"/>
+      <geom name="visual_ramp_ypos" type="box" size="1.0 2.5125 0.15" pos="0 3.4851 0.1007"
+            euler="-5.7106 0 0" material="ramp_gray" contype="0" conaffinity="0" group="1"/>
+    </body>
+  </worldbody>
+</mujoco>

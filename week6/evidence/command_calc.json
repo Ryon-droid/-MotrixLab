@@ -1,0 +1,71 @@
+{
+  "position_gain": 0.8,
+  "stop_radius": 0.25,
+  "yaw": 0.0,
+  "rows": [
+    {
+      "target_relative_xy": [
+        2.0,
+        0.0
+      ],
+      "v_raw": [
+        1.6,
+        0.0
+      ],
+      "groups": {
+        "A": {
+          "max_speed": 0.5,
+          "scale": 0.3125,
+          "limited": true,
+          "command": [
+            0.5,
+            0.0,
+            0.0
+          ]
+        },
+        "B": {
+          "max_speed": 0.25,
+          "scale": 0.15625,
+          "limited": true,
+          "command": [
+            0.25,
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "target_relative_xy": [
+        0.3,
+        0.0
+      ],
+      "v_raw": [
+        0.24,
+        0.0
+      ],
+      "groups": {
+        "A": {
+          "max_speed": 0.5,
+          "scale": 1.0,
+          "limited": false,
+          "command": [
+            0.24,
+            0.0,
+            0.0
+          ]
+        },
+        "B": {
+          "max_speed": 0.25,
+          "scale": 1.0,
+          "limited": false,
+          "command": [
+            0.24,
+            0.0,
+            0.0
+          ]
+        }
+      }
+    }
+  ]
+}

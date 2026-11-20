@@ -1,0 +1,70 @@
+Using specified policy: /home/ubuntu/Desktop/-MotrixLab/week6/runs/go1-slope-platform/rslrl/torch/ppo/26-11-20_14-44-54-664891/checkpoints/latest.pt
+Using policy metadata: rslrl.ppo (torch)
+[EVIDENCE] group=A max_speed=0.5 position_gain=0.8 stop_radius=0.25 pid=50583
+[EVIDENCE] checkpoint=/home/ubuntu/Desktop/-MotrixLab/week6/runs/go1-slope-platform/rslrl/torch/ppo/26-11-20_14-44-54-664891/checkpoints/latest.pt
+[EVIDENCE] sha256=2a2e38179ae9eacdaff42bae839678affd332971fe7657ea71cbc1c49d9dec88
+[EVIDENCE] actor_obs=49 critic_obs=52 actions=12 ctrl_dt=0.02
+--------------------------------------------------------------------------------
+Resolved observation sets: 
+	 actor :  ['policy']
+	 critic :  ['value']
+--------------------------------------------------------------------------------
+Actor Model: MLPModel(
+  (obs_normalizer): EmpiricalNormalization()
+  (mlp): MLP(
+    (0): Linear(in_features=49, out_features=512, bias=True)
+    (1): ELU(alpha=1.0)
+    (2): Linear(in_features=512, out_features=256, bias=True)
+    (3): ELU(alpha=1.0)
+    (4): Linear(in_features=256, out_features=128, bias=True)
+    (5): ELU(alpha=1.0)
+    (6): Linear(in_features=128, out_features=12, bias=True)
+  )
+)
+Critic Model: MLPModel(
+  (obs_normalizer): EmpiricalNormalization()
+  (mlp): MLP(
+    (0): Linear(in_features=52, out_features=512, bias=True)
+    (1): ELU(alpha=1.0)
+    (2): Linear(in_features=512, out_features=256, bias=True)
+    (3): ELU(alpha=1.0)
+    (4): Linear(in_features=256, out_features=128, bias=True)
+    (5): ELU(alpha=1.0)
+    (6): Linear(in_features=128, out_features=1, bias=True)
+  )
+)
+Loading policy from /home/ubuntu/Desktop/-MotrixLab/week6/runs/go1-slope-platform/rslrl/torch/ppo/26-11-20_14-44-54-664891/checkpoints/latest.pt
+Starting evaluation loop...
+Press Ctrl+C to stop
+[EVIDENCE] {"group": "A", "max_speed": 0.5, "steps": 1250, "reached_platform": true, "reached_stop_zone": true, "final_distance": 0.12367076426744461, "min_distance": 0.09873464703559875, "max_stand_steps": 665, "success_steps": 516, "max_tilt_degrees": 15.901241302490234}
+Motphys profiler initialized: disabled
+[2m2026-11-20T07:45:31.562651Z[0m [33m WARN[0m [2mmjcf_parser[0m[2m:[0m These fields are not support yet, will be ignored:
+In file: /home/ubuntu/Desktop/-MotrixLab/week6/source/motrix_robots/src/motrix_robots/assets/go1/go1.xml :
+  option@integrator at line: 4
+  flag@eulerdamp at line: 5
+[2m2026-11-20T07:45:31.562968Z[0m [33m WARN[0m [2mmjcf2msd::compile::body::camera[0m[2m:[0m Camera mode 'trackcom' is not supported yet, fallback to 'track'
+[2m2026-11-20T07:45:31.562998Z[0m [33m WARN[0m [2mmjcf2msd::compile::body::camera[0m[2m:[0m Camera mode 'trackcom' is not supported yet, fallback to 'track'
+[2m2026-11-20T07:45:31.563003Z[0m [33m WARN[0m [2mmjcf2msd::compile::body::camera[0m[2m:[0m Camera mode 'trackcom' is not supported yet, fallback to 'track'
+[2m2026-11-20T07:45:31.564594Z[0m [33m WARN[0m [2mmjcf_parser[0m[2m:[0m These fields are not support yet, will be ignored:
+In file: /home/ubuntu/Desktop/-MotrixLab/week6/source/motrix_envs/src/motrix_envs/locomotion/go1/xmls/ramp_platform_visual.xml :
+  material@shininess at line: 6
+  material@specular at line: 6
+  material@shininess at line: 7
+  material@specular at line: 7
+[2m2026-11-20T07:45:31.939035Z[0m [32m INFO[0m [2mbevy_diagnostic::system_information_diagnostics_plugin::internal[0m[2m:[0m SystemInfo { os: "Linux (Ubuntu 24.04)", kernel: "5.15.0-191-generic", cpu: "INTEL(R) XEON(R) GOLD 6530", core_count: "64", memory: "503.5 GiB" }
+[2m2026-11-20T07:45:31.940008Z[0m [32m INFO[0m [2mbevy_app::terminal_ctrl_c_handler[0m[2m:[0m Skipping installing `Ctrl+C` handler as one was already installed. Please call `TerminalCtrlCHandlerPlugin::gracefully_exit` in your own `Ctrl+C` handler if you want Bevy to gracefully exit on `Ctrl+C`.
+[2m2026-11-20T07:45:32.208638Z[0m [32m INFO[0m [2mbevy_render::renderer[0m[2m:[0m AdapterInfo { name: "NVIDIA GeForce RTX 5090", vendor: 4318, device: 11141, device_type: DiscreteGpu, device_pci_bus_id: "0000:84:00.0", driver: "NVIDIA", driver_info: "580.178.04", backend: Vulkan, subgroup_min_size: 32, subgroup_max_size: 32, transient_saves_memory: false }
+[2m2026-11-20T07:45:32.488528Z[0m [33m WARN[0m [2mbevy_asset::server::loaders[0m[2m:[0m Duplicate AssetLoader registered for Asset type `bevy_image::image::Image` with extensions `["png", "jpg", "jpeg"]`. Loader must be specified in a .meta file in order to load assets of this type with these extensions.
+[2m2026-11-20T07:45:32.502638Z[0m [32m INFO[0m [2mbevy_pbr::cluster[0m[2m:[0m GPU clustering is supported on this device.
+[2m2026-11-20T07:45:32.502669Z[0m [32m INFO[0m [2mbevy_render::batching::gpu_preprocessing[0m[2m:[0m GPU preprocessing is fully supported on this device.
+[2m2026-11-20T07:45:32.503989Z[0m [32m INFO[0m [2mmotrixapp::app[0m[2m:[0m GPU clustering disabled; using CPU clustering.
+[2m2026-11-20T07:45:32.875562Z[0m [32m INFO[0m [2mmotrix_render::load_model[0m[2m:[0m Loading model: None, repeat:1
+[2m2026-11-20T07:45:32.876157Z[0m [32m INFO[0m [2mmotrixapp::command[0m[2m:[0m primary window size at scene load: None
+[2m2026-11-20T07:45:32.876264Z[0m [32m INFO[0m [2mmotrixapp::scene[0m[2m:[0m ssgi: scene load effective resolution_scale None for window None
+[2m2026-11-20T07:45:32.911656Z[0m [32m INFO[0m [2mmotrixapp::io::render[0m[2m:[0m total 4 materials loaded.
+[2m2026-11-20T07:45:33.072576Z[0m [32m INFO[0m [2mmotrixapp::scene[0m[2m:[0m WorldModel and 0 instances spawned
+[2m2026-11-20T07:45:33.072599Z[0m [32m INFO[0m [2mbevy_common_toolkit::scene[0m[2m:[0m Clear exist scenes
+[2m2026-11-20T07:45:33.073397Z[0m [32m INFO[0m [2mmotrix_render::load_model[0m[2m:[0m Model loaded
+[2m2026-11-20T07:45:33.314005Z[0m [33m WARN[0m [2mbevy_time[0m[2m:[0m time_system did not receive the time from the render world! Calculations depending on the time may be incorrect.
+[2m2026-11-20T07:46:27.274870Z[0m [32m INFO[0m [2mmotrix_render::platform::desktop[0m[2m:[0m Stopping render app...
+[2m2026-11-20T07:46:27.475075Z[0m [32m INFO[0m [2mmotrix_render::platform::desktop[0m[2m:[0m Render app stopped.

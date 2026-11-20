@@ -1,0 +1,34 @@
+{
+  "第六周作业.pdf": {
+    "bytes": 2774341,
+    "sha256": "106a8525a1d4158e6650c8843f091eeed70928b896cccdbbb802be23d0cd7bb0"
+  },
+  "第六周作业.html": {
+    "bytes": 2916903,
+    "sha256": "7f0ce84a6427b0405eedce5fcb22364e157677d536b4d2c96427c8d80a8256d0"
+  },
+  "第六周提交材料.zip": {
+    "bytes": 6547424,
+    "sha256": "426b136e4f2054d425504ae03335f8d648319e1bf60c3d9b8a6798cb765bfe66"
+  },
+  "answer.md": {
+    "bytes": 10494,
+    "sha256": "6e270e9121eef600ed80c81347c56661af3960fd9181807e10d84674de89d702"
+  },
+  "README.md": {
+    "bytes": 3809,
+    "sha256": "14ec81e111f847d3247fc9aaed1ad364e20d07e1ac20027d00f2753573001bfb"
+  },
+  "requirements.txt": {
+    "bytes": 661,
+    "sha256": "613222b50ddb7ae01f2702aa5152464b410a5fa6f85e796b5e94d43a4e05d8a1"
+  },
+  "videos/go1_A.mp4": {
+    "bytes": 968507,
+    "sha256": "def551718999000fc789cdf278768d3603dd62a7cc7bf62564373231eba0285e"
+  },
+  "videos/go1_B.mp4": {
+    "bytes": 1166239,
+    "sha256": "a87fa0e5b46837bafc43f5c6d25df11db7c9fbd96f5bcb4b635d87a8853c7fc4"
+  }
+}

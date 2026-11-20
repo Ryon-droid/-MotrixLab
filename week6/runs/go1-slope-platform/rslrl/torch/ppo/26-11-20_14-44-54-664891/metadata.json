@@ -1,0 +1,13 @@
+{
+  "algo": "ppo",
+  "checkpoint_format": "pt",
+  "created_at": "2026-11-20T06:44:54.664985+00:00",
+  "env_name": "go1-slope-platform",
+  "motrixlab_version": null,
+  "performance": null,
+  "rllib": "rslrl",
+  "seed": 42,
+  "sim": null,
+  "system": null,
+  "train_backend": "torch"
+}

@@ -1,0 +1,187 @@
+{
+  "run_dir": "/home/ubuntu/Desktop/-MotrixLab/week6/source/runs/go1-slope-platform/rslrl/torch/ppo/26-11-20_14-44-54-664891",
+  "policy": "/home/ubuntu/Desktop/-MotrixLab/week6/runs/go1-slope-platform/rslrl/torch/ppo/26-11-20_14-44-54-664891/checkpoints/latest.pt",
+  "policy_sha256": "2a2e38179ae9eacdaff42bae839678affd332971fe7657ea71cbc1c49d9dec88",
+  "module_sha256": "62940a2560a3ced2205b4a1b95426057b84b0158e55bc90411d5bde708b93c3a",
+  "module_restored": true,
+  "seconds": 25.0,
+  "calc": {
+    "position_gain": 0.8,
+    "stop_radius": 0.25,
+    "yaw": 0.0,
+    "rows": [
+      {
+        "target_relative_xy": [
+          2.0,
+          0.0
+        ],
+        "v_raw": [
+          1.6,
+          0.0
+        ],
+        "groups": {
+          "A": {
+            "max_speed": 0.5,
+            "scale": 0.3125,
+            "limited": true,
+            "command": [
+              0.5,
+              0.0,
+              0.0
+            ]
+          },
+          "B": {
+            "max_speed": 0.25,
+            "scale": 0.15625,
+            "limited": true,
+            "command": [
+              0.25,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      {
+        "target_relative_xy": [
+          0.3,
+          0.0
+        ],
+        "v_raw": [
+          0.24,
+          0.0
+        ],
+        "groups": {
+          "A": {
+            "max_speed": 0.5,
+            "scale": 1.0,
+            "limited": false,
+            "command": [
+              0.24,
+              0.0,
+              0.0
+            ]
+          },
+          "B": {
+            "max_speed": 0.25,
+            "scale": 1.0,
+            "limited": false,
+            "command": [
+              0.24,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "A": {
+    "max_speed": 0.5,
+    "steps": 1250,
+    "final_distance": 0.12367076426744461,
+    "min_distance": 0.09873464703559875,
+    "reached_platform": true,
+    "reached_stop_zone": true,
+    "max_stand_steps": 665,
+    "success_steps": 516,
+    "max_forward_progress": 4.658707141876221,
+    "mean_forward_velocity": 0.18605995178222656,
+    "max_tilt_degrees": 15.901241302490234,
+    "checkpoint_sha256": "2a2e38179ae9eacdaff42bae839678affd332971fe7657ea71cbc1c49d9dec88",
+    "timing": {
+      "time_to_platform_s": 10.0,
+      "time_to_stop_zone_s": 11.54,
+      "first_5s_mean_forward_velocity": 0.368,
+      "max_forward_velocity": 0.618,
+      "final_base_xyz": [
+        0.07699999958276749,
+        -0.014000000432133675,
+        0.7599999904632568
+      ],
+      "final_stand_steps": 665,
+      "success_reached": true,
+      "first_success_time_s": 14.68
+    }
+  },
+  "B": {
+    "max_speed": 0.25,
+    "steps": 1250,
+    "final_distance": 0.2001839578151703,
+    "min_distance": 0.13816118240356445,
+    "reached_platform": true,
+    "reached_stop_zone": true,
+    "max_stand_steps": 202,
+    "success_steps": 53,
+    "max_forward_progress": 4.651425361633301,
+    "mean_forward_velocity": 0.1849556714296341,
+    "max_tilt_degrees": 22.657320022583008,
+    "checkpoint_sha256": "2a2e38179ae9eacdaff42bae839678affd332971fe7657ea71cbc1c49d9dec88",
+    "timing": {
+      "time_to_platform_s": 16.26,
+      "time_to_stop_zone_s": 20.44,
+      "first_5s_mean_forward_velocity": 0.2,
+      "max_forward_velocity": 0.518,
+      "final_base_xyz": [
+        0.06599999964237213,
+        0.14900000393390656,
+        0.7599999904632568
+      ],
+      "final_stand_steps": 202,
+      "success_reached": true,
+      "first_success_time_s": 23.94
+    }
+  },
+  "timing": {
+    "A": {
+      "time_to_platform_s": 10.0,
+      "time_to_stop_zone_s": 11.54,
+      "first_5s_mean_forward_velocity": 0.368,
+      "max_forward_velocity": 0.618,
+      "final_base_xyz": [
+        0.07699999958276749,
+        -0.014000000432133675,
+        0.7599999904632568
+      ],
+      "final_stand_steps": 665,
+      "success_reached": true,
+      "first_success_time_s": 14.68
+    },
+    "B": {
+      "time_to_platform_s": 16.26,
+      "time_to_stop_zone_s": 20.44,
+      "first_5s_mean_forward_velocity": 0.2,
+      "max_forward_velocity": 0.518,
+      "final_base_xyz": [
+        0.06599999964237213,
+        0.14900000393390656,
+        0.7599999904632568
+      ],
+      "final_stand_steps": 202,
+      "success_reached": true,
+      "first_success_time_s": 23.94
+    }
+  },
+  "checks": {
+    "same_checkpoint_path": true,
+    "same_checkpoint_sha256": true,
+    "archived_checkpoint_matches_replay": true,
+    "same_seed": true,
+    "same_record_seconds": true,
+    "same_num_envs": true,
+    "same_steps": true,
+    "same_control_dt": true,
+    "same_target": true,
+    "same_terrain_and_other_task_fields": true,
+    "same_scene_and_reward_config": true,
+    "only_max_speed_changed": true,
+    "max_speed_printed": true,
+    "module_restored": true,
+    "both_groups_terminated_zero": true,
+    "group_a_reached_3s": true,
+    "group_a_slower_limit_not_triggered_near_target": true,
+    "videos_present": true,
+    "training_500_iterations": true
+  },
+  "all_checks_pass": true
+}
