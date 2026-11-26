@@ -1,6 +1,6 @@
 # Week 6 — Go1 爬坡与平台停稳
 
-MotrixLab 0.4.0b1 上的 `go1-slope-platform` 任务：Go1 从平地出发，经 0.5 m 金字塔坡道走上 2 m × 2 m 平台，在目标附近连续站稳 3 秒。本周作业包含训练、TensorBoard 观察，以及只改 `PlatformTaskCfg.max_speed` 的同 checkpoint A/B 回放。
+MotrixLab 0.4.0b1 上的 `go1-slope-platform` 任务：Go1 从平地出发，经 0.5 m 金字塔坡道走上 2 m × 2 m 平台，目标是在目标附近连续站稳 3 秒。本周作业包含训练、TensorBoard 观察，以及只改 `PlatformTaskCfg.max_speed` 的同 checkpoint A/B 回放。
 
 完整答题内容见 [answer.md](answer.md)，成品为 `第六周作业.pdf` / `第六周作业.html` / `第六周提交材料.zip`。
 
@@ -28,6 +28,7 @@ MotrixSim 0.4.0b1 不渲染 procedural height field，因此任务额外挂了�
 ## 训练
 
 ```bash
+source code/env.sh
 cd source
 OMP_NUM_THREADS=8 MKL_NUM_THREADS=8 ../.venv/bin/python scripts/train.py \
   task=go1-slope-platform/rslrl.ppo seed=42 checkpoint.interval=100
@@ -57,6 +58,12 @@ cd source && source ../code/env.sh
   num_envs=1 seed=42 record_video=true record_seconds=25
 ```
 
+## 站稳判定与结果说明
+
+2026-11-26 已移除脚端高度代替接触、接触滑动窗口和停止半径额外容差。现在要求每个控制步至少三脚真实接触、四脚在平台内、机身位于 `stop_radius=0.25 m` 内，且高度、姿态、实际速度达标，连续保持 150 步才算成功。
+
+两组均使用原训练 checkpoint 重新回放，未重新训练。原始轨迹由 `code/summarize.py` 独立重算并核对；证据一致性检查通过与任务成功分别记录在 `checks` 和 `outcomes`，不能混为一谈。作业允许如实提交未停稳结果。
+
 ## A/B 实验一键复现
 
 ```bash
@@ -73,11 +80,12 @@ cd source && source ../code/env.sh
 |---|---|---|
 | 上平台时间 | 10.00 s | 16.26 s |
 | 进入停止区 | 11.54 s | 20.44 s |
-| 首次连续站稳 3 s | 14.68 s | 23.94 s |
-| success 累计步数 | 516 | 53 |
+| 首次连续站稳 3 s | 未达到 | 未达到 |
+| 最长连续达标时长 | 0.74 s（37 步） | 0.38 s（19 步） |
+| success 累计步数 | 0 | 0 |
 | 前 5 s 平均前进速度 | 0.368 m/s | 0.200 m/s |
 
-一致性检查全部通过，见 `evidence/ab_summary.json` 的 `checks` / `all_checks_pass`。
+一致性检查全部通过，见 `evidence/ab_summary.json` 的 `checks` / `all_checks_pass`；`outcomes` 中两组 `reached_3s` 均为 `false`，如实记录未站稳。
 
 ## 目录
 
@@ -97,4 +105,4 @@ videos/     go1_A.mp4、go1_B.mp4
 .venv/bin/python code/build_report.py
 ```
 
-生成 `第六周作业.pdf`、`第六周作业.html`、`第六周提交材料.zip` 与 `evidence/deliverable_manifest.json`。
+生成 `第六周作业.pdf`、`第六周作业.html`、`第六周提交材料.zip` 与 `evidence/deliverable_manifest.json`。ZIP 包含视觉地形 XML、任务代码、复现脚本、原始参数/轨迹/日志、截图和两组视频；复现时需另备 MotrixLab 0.4.0b1 源码与第五周虚拟环境，训练 checkpoint 位于仓库的 `week6/runs/`，未重复打入 ZIP。

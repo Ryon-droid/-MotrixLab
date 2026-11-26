@@ -128,16 +128,15 @@ def main():
         json.dumps(calculate(), ensure_ascii=False, indent=2)
     )
 
-    set_max_speed(0.5)
-    a = run_group("A", policy, seconds)
-    set_max_speed(0.25)
-    b = run_group("B", policy, seconds)
-    MODULE.write_text(initial_text)
+    try:
+        set_max_speed(0.5)
+        a = run_group("A", policy, seconds)
+        set_max_speed(0.25)
+        b = run_group("B", policy, seconds)
+    finally:
+        MODULE.write_text(initial_text)
     if sha256(MODULE) != before:
         raise RuntimeError("failed to restore the task module")
-    if (SOURCE / "runs").exists():
-        pass
-
     summary = {
         "run_dir": str(run),
         "policy": str(policy),

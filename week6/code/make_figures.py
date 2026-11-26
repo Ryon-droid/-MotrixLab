@@ -39,10 +39,10 @@ def comparison():
     a = frame(ROOT / "videos/go1_A.mp4", 20)
     b = frame(ROOT / "videos/go1_B.mp4", 20)
     width, height = a.size
-    canvas = Image.new("RGB", (width, height * 2 + 52), "#1d3143")
+    canvas = Image.new("RGB", (width, height * 2 + 100), "#1d3143")
     draw = ImageDraw.Draw(canvas)
     font = ImageFont.truetype(FONT, 26)
-    draw.text((14, 10), "A 组  max_speed=0.5 · 20 s：已在平台上停稳", fill="#f3f7fa", font=font)
+    draw.text((14, 10), "A 组  max_speed=0.5 · 20 s：已进入停止区", fill="#f3f7fa", font=font)
     canvas.paste(a, (0, 50))
     draw.text((14, height + 60), "B 组  max_speed=0.25 · 20 s：仍在接近停止区", fill="#f3f7fa", font=font)
     canvas.paste(b, (0, height + 50 + 50))

@@ -1,7 +1,7 @@
 # 第五期课后作业 · 第六周：Go1 爬坡与平台停稳
 
 > 环境：MotrixLab 0.4.0b1 · RSLRL PPO · 任务 `go1-slope-platform` · 仓库 `Ryon-droid/-MotrixLab`
-> 运行日期：2026-11-20 · 训练 seed=42 · 回放 seed=42、num_envs=1
+> 训练日期：2026-11-20 · 修正后回放：2026-11-26 · 训练 seed=42 · 回放 seed=42、num_envs=1
 
 ## 一、选择题（10 题，每题 4 分，共 40 分）
 
@@ -35,7 +35,7 @@ OMP_NUM_THREADS=8 MKL_NUM_THREADS=8 ../.venv/bin/python scripts/train.py \
 ```
 
 训练配置要点：`num_envs=256`、`max_iterations=500`、actor/critic 512-256-128、`desired_kl=0.01`。
-终端最后打印 `Training completed`，最后一轮 `Mean episode length: 1500.00`（未提前终止）、`Mean reward: 54.31`、单轮耗时 2.95 s，总耗时 22:38。
+终端最后打印 `Training completed`，最后一轮 `Mean episode length: 1500.00`、`Mean reward: 54.31`、单轮耗时 2.95 s，总耗时 22:38。平均 episode 长度达到上限不等于所有环境均未提前终止，也不能单独证明站稳成功。
 
 ![训练终端与 PPO 更新输出](evidence/training_terminal.png)
 
@@ -69,27 +69,27 @@ cd week6
 
 ![Loss/value 曲线](evidence/tensorboard_value.png)
 
-**曲线名称与观察**：`Loss/value`（价值函数损失）。前约 120 轮在 0.002～0.004 附近波动，第 100～160 轮出现两次尖峰（约 0.048 与 0.033），随后回落并在 500 轮内逐步降到 5e-3 以下；曲线有波动但未发散，伴随平均 episode 长度稳定在 1500 步，可以认为训练基本收敛。
+**曲线名称与观察**：`Loss/value`（价值函数损失）。第 100～160 轮出现两次尖峰（约 0.048 与 0.033），随后回落，训练后期降到 5e-3 以下；这说明价值损失回落，但仅凭这条曲线和 episode 长度不能判断策略已收敛或已完成停稳任务。
 
 ### （c）加载模型回放并观察行为（10 分）
 
-实际回放命令（与 A/B 实验完全相同的入口，只回放一次）：
+实际采证回放命令（包装调用官方 `scripts/play.py`，以下为 A 组一次回放）：
 
 ```bash
 cd week6/source && source ../code/env.sh
-../.venv/bin/python scripts/play.py \
+../.venv/bin/python ../code/record_play.py \
   env=go1-slope-platform \
   policy=/home/ubuntu/Desktop/-MotrixLab/week6/runs/go1-slope-platform/rslrl/torch/ppo/26-11-20_14-44-54-664891/checkpoints/latest.pt \
   num_envs=1 seed=42 record_video=true record_seconds=25
 ```
 
-> 说明：为了让 A/B 证据可复核，上面的 `play.py` 由 `week6/code/record_play.py` 包装调用；包装只做只读记录（相机、轨迹 npz、截图、视频、参数打印），不修改策略、奖励或物理。下文所有 manifest 都是由这条命令实际产生的。
+> 说明：`record_play.py` 调用官方 `scripts/play.py`，记录相机、轨迹 npz、截图、视频和参数，不修改策略、奖励或物理。2026-11-26 修正任务的站稳判定后，两组使用原 checkpoint 重新回放，未重新训练；判定要求每个控制步至少三脚真实接触、四脚处于平台、机身处于停止半径内，且高度、姿态和实际速度达标，连续保持 150 步。两组使用完全相同的修正判定。
 
 回放画面时间轴（2 s / 8 s / 14 s / 20 s）：
 
 ![A 组回放时间轴](evidence/replay_A_timeline.png)
 
-行为描述：回放开始后机器人先小步调整姿态，约 2 s 已朝坡道前进并开始上坡，约 10 s 机身高度达到 0.70 m 以上进入平台；约 11.5 s 进入 `stop_radius`，速度指令被清零并明显减速，约 14.7 s 起连续站稳超过 3 s（`success_steps=516`），25 s 结束时仍站在平台上（末态 base z≈0.76 m）。
+行为描述：回放开始后机器人朝坡道前进，约 10 s 机身高度达到 0.70 m 以上，约 11.5 s 进入 `stop_radius` 后速度指令清零并减速；25 s 结束时仍在平台附近（末态 base z≈0.76 m），但按每步真实接触和停止半径严格判定，最长连续达标仅 37 步（0.74 s），本次未完成连续站稳 3 秒。
 
 ## 三、参数拓展：最大速度改小以后，机器人会怎样？（30 分）
 
@@ -117,17 +117,17 @@ cd week6/source && source ../code/env.sh
 
 ### （c）同一模型做 A/B 回放，确认参数真的生效（12 分）
 
-两组使用同一个 checkpoint、`seed=42`、`num_envs=1`、25 s（1250 个控制步），先退出 A 组进程，再只改 `max_speed` 并重新启动 B 组进程；两次运行之间还校验了任务模块的 sha256 已恢复原值。
+两组使用同一个 checkpoint、`seed=42`、`num_envs=1`、25 s（1250 个控制步），先退出 A 组进程，再只改 `max_speed` 并重新启动 B 组进程；B 组结束后恢复配置，并校验任务模块 sha256 与本次实验开始前一致。
 
 | 对比项 | A 组 | B 组 |
 |---|---|---|
-| checkpoint 完整路径 | `week6/runs/go1-slope-platform/rslrl/torch/ppo/26-11-20_14-44-54-664891/checkpoints/latest.pt` | 与 A 完全相同（sha256 均为 `2a2e3817…d9dec88`） |
+| checkpoint 完整路径 | `/home/ubuntu/Desktop/-MotrixLab/week6/runs/go1-slope-platform/rslrl/torch/ppo/26-11-20_14-44-54-664891/checkpoints/latest.pt` | 与 A 完全相同（sha256 均为 `2a2e3817…d9dec88`） |
 | max_speed 配置值（m/s） | 0.5 | 0.25 |
 | 终端实际打印值 | `group=A max_speed=0.5 position_gain=0.8 stop_radius=0.25` | `group=B max_speed=0.25 position_gain=0.8 stop_radius=0.25` |
 | seed、num_envs、观察时长 | 42 / 1 / 25 s（1250 步） | 42 / 1 / 25 s（1250 步） |
 | 其他参数、地形、目标是否一致 | 一致，目标 `[0.2, 0.0]`，坡道与平台、奖励与其他任务参数均未改 | 一致，唯一差异是 `max_speed` |
 | 回放截图或视频 | `videos/go1_A.mp4`，见下方时间轴 | `videos/go1_B.mp4`，见下方时间轴 |
-| 实际运动现象 | 约 10.0 s 上平台，11.5 s 进入停止区并减速，14.7 s 起连续站稳 3 s | 约 16.3 s 才上平台，20.4 s 进入停止区，23.9 s 才首次达标 |
+| 实际运动现象 | 约 10.0 s 到达平台高度，11.5 s 进入停止区并减速；最长连续达标 0.74 s，未站稳 3 s | 约 16.3 s 到达平台高度，20.4 s 进入停止区；最长连续达标 0.38 s，未站稳 3 s |
 
 终端参数打印：
 
@@ -149,22 +149,22 @@ cd week6/source && source ../code/env.sh
 |---|---|---|
 | 到达平台高度（z≥0.70 m）时间 | 10.00 s | 16.26 s |
 | 进入停止区时间 | 11.54 s | 20.44 s |
-| 首次连续站稳 3 s | 14.68 s | 23.94 s |
-| `success` 累计步数 | 516 | 53 |
-| 最长连续站稳步数 | 665 | 202 |
+| 首次连续站稳 3 s | 未达到 | 未达到 |
+| `success` 累计步数 | 0 | 0 |
+| 最长连续达标步数 / 时长 | 37 / 0.74 s | 19 / 0.38 s |
 | 前 5 s 平均前进速度 | 0.368 m/s | 0.200 m/s |
 | 末态机身高度 | 0.760 m | 0.760 m |
 | 终止次数 | 0 | 0 |
 
-所有一致性检查（同 checkpoint 路径与哈希、同 seed/num_envs/步数、仅 `max_speed` 不同、场景与奖励配置相同、参数已恢复、视频存在）均为通过，记录在 `evidence/ab_summary.json` 的 `checks` 中。
+所有一致性检查（同 checkpoint 路径与哈希、同 seed/num_envs/步数、仅 `max_speed` 不同、场景与奖励配置相同、独立进程顺序运行、参数已恢复、视频存在）均通过。另由 `code/summarize.py` 使用原始接触和位置逐步重算站稳计时，确认与回放记录一致；`all_checks_pass` 只表示证据与设置检查通过，任务是否站稳见 `outcomes`。原始轨迹、参数清单和检查结果均已收入提交包。
 
 ### （d）解释结果并恢复参数（6 分）
 
-1. **现象差别**：A 组明显更快，10 s 上平台、11.5 s 进入停止区，14.7 s 完成 3 s 站稳并长期保持；B 组上平台晚了约 6 s、进入停止区晚了约 9 s，站稳计时反复被打断（最长 202 步），直到 23.9 s 才首次达标，成功步数只有 A 的约十分之一。
-2. **上限何时生效**：限速只作用在“原始指令长度大于 `max_speed`”的远距离段。距离小于 `max_speed/position_gain`（A 0.625 m、B 0.3125 m）后 `v_raw` 本身已低于上限，两组指令完全一样，所以并不是所有位置都变慢。
+1. **现象差别**：A 约 10 s 到达平台高度、11.5 s 进入停止区，B 分别约 16.3 s、20.4 s，说明降低速度上限后接近目标更慢。两组都能进入停止区并减速，但按严格判定最长连续达标分别只有 0.74 s 和 0.38 s，25 s 内均未完成连续站稳 3 s，不能仅凭平台上的静态画面宣布成功。
+2. **上限何时生效**：限速只作用在原始指令长度大于各组 `max_speed` 时：A 在距离大于 0.625 m 时限速，B 在大于 0.3125 m 时限速。因此在 0.3125～0.625 m 之间只有 B 限速，两组指令仍不同；对于相同的相对位置与朝向，在距离不超过 0.3125 m 时两组才都不限速（进入 0.25 m 停止区后均清零）。
 3. **指令与实际速度的区别**：`max_speed` 限制的是期望速度，不是真实速度。策略只能近似跟踪指令，坡面阻力、步态周期、身体姿态与落脚都会带来误差，因此前 5 s 实测平均速度为 0.368 vs 0.200 m/s（约 1.84 倍），而不是严格的 2 倍。
 4. **参数已恢复**：实验结束后 `PlatformTaskCfg.max_speed` 已改回 `0.5`，任务模块 sha256 与实验前一致（`module_restored: true`），仓库中的任务保持 A 组配置。
 
 ## 附：地形渲染说明
 
-MotrixSim 0.4.0b1 会为 procedural height field 生成碰撞，但不会把它绘制出来，默认画面里坡道/平台看起来是平的。为了让回放画面与物理一致，本任务额外挂载了一份 **仅视觉** 的 MJCF（`task/xmls/ramp_platform_visual.xml`，`contype=0 conaffinity=0`），其尺寸严格按 `z = 0.1·x` 的坡面与 2 m × 2 m、高 0.5 m 的平台构造；物理、接触、地形高度采样和奖励仍全部来自原 height field。因此视频中的坡道只影响显示，不影响 A/B 结论。
+MotrixSim 0.4.0b1 会为 procedural height field 生成碰撞，但不会把它绘制出来。本任务额外挂载了一份 **仅视觉** 的 MJCF（`task/xmls/ramp_platform_visual.xml`，`contype=0 conaffinity=0`），用坡度约 0.1 的斜面和 2 m × 2 m、高 0.5 m 的平台辅助显示；物理、接触、地形高度采样和奖励仍全部来自原 height field。停稳结论依据原始接触与状态数据，不依据视觉表面或静态截图；两组使用同一视觉与物理地形。

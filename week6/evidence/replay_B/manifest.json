@@ -1,6 +1,6 @@
 {
-  "pid": 50951,
-  "started_utc": "2026-11-20T07:46:31.586580+00:00",
+  "pid": 5582,
+  "started_utc": "2026-11-26T01:43:41.174081+00:00",
   "argv": [
     "env=go1-slope-platform",
     "policy=/home/ubuntu/Desktop/-MotrixLab/week6/runs/go1-slope-platform/rslrl/torch/ppo/26-11-20_14-44-54-664891/checkpoints/latest.pt",
@@ -398,8 +398,6 @@
       "stand_speed_tolerance": 0.2,
       "stand_up_z_min": 0.9,
       "stand_contacts_min": 3,
-      "contact_window": 5,
-      "contact_window_min_steps": 4,
       "stand_foot_z_tolerance": 0.1
     }
   },
@@ -447,14 +445,14 @@
   "final_distance": 0.2001839578151703,
   "min_distance": 0.13816118240356445,
   "reached_stop_zone": true,
-  "max_stand_steps": 202,
-  "success_steps": 53,
+  "max_stand_steps": 19,
+  "success_steps": 0,
   "reached_platform": true,
   "mean_forward_velocity": 0.1849556714296341,
   "max_tilt_degrees": 22.657320022583008,
   "mean_tilt_degrees": 8.715234756469727,
   "mean_abs_vy": 0.013829726725816727,
-  "completed_utc": "2026-11-20T07:47:29.667332+00:00",
+  "completed_utc": "2026-11-26T01:44:39.464289+00:00",
   "returncode": 0,
   "command": "/home/ubuntu/Desktop/-MotrixLab/week6/.venv/bin/python /home/ubuntu/Desktop/-MotrixLab/week6/code/record_play.py env=go1-slope-platform policy=/home/ubuntu/Desktop/-MotrixLab/week6/runs/go1-slope-platform/rslrl/torch/ppo/26-11-20_14-44-54-664891/checkpoints/latest.pt num_envs=1 seed=42 record_video=true record_seconds=25.0 record_width=960 record_height=640",
   "checkpoint_sha256_after": "2a2e38179ae9eacdaff42bae839678affd332971fe7657ea71cbc1c49d9dec88"

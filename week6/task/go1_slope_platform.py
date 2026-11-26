@@ -73,10 +73,6 @@ class PlatformTaskCfg:
     # upvector z of cos(25 deg).
     stand_up_z_min: float = 0.90
     stand_contacts_min: int = 3
-    # Contact sensors can drop one sample while a foot is still loaded; require
-    # three contacts in at least four of the last five control steps.
-    contact_window: int = 5
-    contact_window_min_steps: int = 4
     stand_foot_z_tolerance: float = 0.10
 
 
@@ -178,9 +174,6 @@ class Go1SlopePlatformTask(QuadrupedWalkTask):
         )
         task = cfg.platform_task
         self._stand_steps = np.zeros(self._num_envs, dtype=np.int32)
-        self._contact_window = np.zeros(
-            (self._num_envs, self.cfg.platform_task.contact_window), dtype=np.int8
-        )
         self.success = np.zeros(self._num_envs, dtype=bool)
         self.distance_to_target = np.full(self._num_envs, np.inf, dtype=np.float32)
         self._stand_threshold = int(round(task.stand_seconds / cfg.ctrl_dt))
@@ -233,29 +226,14 @@ class Go1SlopePlatformTask(QuadrupedWalkTask):
             & (np.abs(feet[:, :, 1]) <= task.platform_half_width)
             & (feet[:, :, 2] >= task.platform_height - task.stand_foot_z_tolerance)
         ).all(axis=1)
-        contacts_now = self._read_feet_contact().sum(axis=1).astype(np.int8)
-        self._contact_window = np.roll(self._contact_window, -1, axis=1)
-        self._contact_window[:, -1] = contacts_now
-        foot_support = (
-            (feet[:, :, 2] >= task.platform_height - 0.03)
-            & (feet[:, :, 2] <= task.platform_height + 0.06)
-        ).sum(axis=1) >= task.stand_contacts_min
-        contacts = (
-            (
-                (self._contact_window >= task.stand_contacts_min).sum(axis=1)
-                >= task.contact_window_min_steps
-            )
-            # A loaded foot can report one or two zero-force samples.  A foot
-            # whose endpoint is within 3 cm of the platform surface counts as
-            # support, so the 3 s clock only stops on real liftoff/instability.
-            | foot_support
-        )
+        # Count actual contacts on every step; foot height cannot replace contact.
+        contacts = self._read_feet_contact().sum(axis=1) >= task.stand_contacts_min
         base = self.sim_data["base_pos"]
         expected_z = task.platform_height + task.base_height_target
         height_ok = np.abs(base[:, 2] - expected_z) <= task.stand_height_tolerance
         upright = self.get_gravity()[:, 2] >= task.stand_up_z_min
         slow = np.linalg.norm(self.get_local_linvel()[:, :2], axis=1) <= task.stand_speed_tolerance
-        near = self.distance_to_target <= task.stop_radius + 0.05
+        near = self.distance_to_target <= task.stop_radius
         standing = inside_platform & contacts & height_ok & upright & slow & near
         self._stand_steps = np.where(standing, self._stand_steps + 1, 0).astype(np.int32)
         self.success = self._stand_steps >= self._stand_threshold
