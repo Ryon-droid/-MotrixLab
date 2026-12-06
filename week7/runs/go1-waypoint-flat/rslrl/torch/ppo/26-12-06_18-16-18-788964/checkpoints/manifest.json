@@ -1,0 +1,15 @@
+{
+  "artifacts": {
+    "best_policy": {
+      "format": "pt",
+      "kind": "policy",
+      "path": "latest.pt"
+    },
+    "latest_training_state": {
+      "format": "pt",
+      "kind": "training_state",
+      "path": "latest.pt"
+    }
+  },
+  "version": 1
+}

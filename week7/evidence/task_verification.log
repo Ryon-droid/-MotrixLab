@@ -1,0 +1,28 @@
+Motphys profiler initialized: disabled
+2026-12-06T10:15:17.585178Z  WARN mjcf_parser: These fields are not support yet, will be ignored:
+In file: /home/ubuntu/Desktop/-MotrixLab/week7/source/motrix_robots/src/motrix_robots/assets/go1/go1.xml :
+  option@integrator at line: 4
+  flag@eulerdamp at line: 5
+2026-12-06T10:15:17.585881Z  WARN mjcf2msd::compile::body::camera: Camera mode 'trackcom' is not supported yet, fallback to 'track'
+2026-12-06T10:15:17.585936Z  WARN mjcf2msd::compile::body::camera: Camera mode 'trackcom' is not supported yet, fallback to 'track'
+2026-12-06T10:15:17.585945Z  WARN mjcf2msd::compile::body::camera: Camera mode 'trackcom' is not supported yet, fallback to 'track'
+{
+  "checks": {
+    "fixed_input_0.8": true,
+    "fixed_input_1.6": true,
+    "stop_all_components": true,
+    "world_to_body_rotation": true,
+    "route_order_and_final_no_overflow": true,
+    "not_before_3_seconds": true,
+    "continuous_and_final_stage_required": true,
+    "markers_no_collision": true,
+    "marker_A_matches_route": true,
+    "marker_B_matches_route": true,
+    "marker_C_matches_route": true,
+    "observation_and_actions": true,
+    "partial_reset_preserves_other_stages": true,
+    "finite_simulation": true
+  },
+  "all_pass": true,
+  "provenance": "authorized reconstruction, not course original"
+}

@@ -1,0 +1,56 @@
+{
+  "week5": {
+    "url": "https://ucnj8k63v5wn.feishu.cn/wiki/Xl7KwFQs8ipLHVk5tYPcLdf4nwb",
+    "code": 0,
+    "blocks": 438,
+    "has_more": false,
+    "types": {
+      "ordered": 13,
+      "table_cell": 100,
+      "text": 214,
+      "bullet": 74,
+      "heading3": 10,
+      "heading2": 5,
+      "table": 5,
+      "code": 3,
+      "heading4": 7,
+      "divider": 5,
+      "heading1": 1,
+      "page": 1
+    },
+    "attachments": [],
+    "links": [],
+    "relevant_text": [
+      "D. 两者都只负责判断是否到达路点",
+      "A. 按顺序经过三个路点",
+      "使用本周教案对应的 MotrixLab 0.4.0b1 环境和任务配置，命令在自己的 MotrixLab 仓库根目录执行。"
+    ]
+  },
+  "week6": {
+    "url": "https://ucnj8k63v5wn.feishu.cn/wiki/FKDnwUhduiybGakdoYSclvfrn1e",
+    "code": 0,
+    "blocks": 478,
+    "has_more": false,
+    "types": {
+      "bullet": 81,
+      "text": 231,
+      "heading3": 11,
+      "table_cell": 109,
+      "heading4": 7,
+      "table": 6,
+      "ordered": 15,
+      "divider": 4,
+      "code": 7,
+      "heading2": 5,
+      "page": 1,
+      "heading1": 1
+    },
+    "attachments": [],
+    "links": [],
+    "relevant_text": [
+      "使用课程提供的 go1-slope-platform 任务，完成以下三项。小规模练习策略出现摔倒、未上坡或未停稳，都可以如实记录。",
+      "运行前提：使用第五周起课程采用的 MotrixLab 0.4.0b1；坡道平台任务代码、配置、注册和 Go1 资产已按教案准备好。所有命令在自己的 MotrixLab 仓库根目录、对应虚拟环境中执行。",
+      "D. go1-waypoint-flat"
+    ]
+  }
+}

@@ -1,0 +1,137 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><title>第七周作业：Go1 路点导航（理论已完成，实操待课程代码）</title>
+    <style>
+    @page {size:A4;margin:15mm 13mm 17mm;}
+    * {box-sizing:border-box;} body {margin:0;color:#25384a;font:9.5pt/1.55 "Noto Sans CJK SC",sans-serif;}
+    h1 {font-size:23pt;color:#143e5a;line-height:1.4;margin:0 0 16pt;}
+    h2 {font-size:16pt;color:#155c79;margin:23pt 0 11pt;break-after:avoid;}
+    h2:nth-of-type(n+2) {break-before:page;}
+    h3 {font-size:12pt;color:#155c79;margin:13pt 0 7pt;break-after:avoid;}
+    p {margin:7pt 0;orphans:3;widows:3;} strong {color:#163d56;}
+    a {color:#17688a;text-decoration:none;overflow-wrap:anywhere;}
+    code {font:8pt/1.6 "DejaVu Sans Mono","Noto Sans CJK SC",monospace;overflow-wrap:anywhere;}
+    pre {white-space:pre-wrap;overflow-wrap:anywhere;padding:9pt;background:#eff4f8;border-left:3pt solid #4d91ac;break-inside:avoid;}
+    table {border-collapse:collapse;width:100%;table-layout:fixed;font-size:8.3pt;line-height:1.55;margin:10pt 0;}
+    td,th {border:.5pt solid #c9d6df;padding:5pt;vertical-align:top;overflow-wrap:anywhere;}
+    th {background:#e0edf4;text-align:left;} tr {break-inside:avoid;} thead {display:table-header-group;}
+    tbody tr:nth-child(even) {background:#f3f7fa;}
+    img {display:block;max-width:100%;max-height:210mm;object-fit:contain;margin:10pt auto;}
+    p:has(>img) {break-inside:avoid;}
+    li {margin:4pt 0;} ul {padding-left:20pt;}
+    @media screen {body {max-width:1000px;margin:32px auto;padding:0 24px;}}
+    </style><body><h1>第七周作业：Go1 的路点导航训练</h1>
+<p><strong>完成状态：理论答案已完成；训练、TensorBoard 和 A/B 回放待课程 go1_waypoint 原包，本文没有声称已完成实操。</strong></p>
+<h2>一、路点导航基础知识（40 分）</h2>
+<table>
+<thead>
+<tr>
+<th>题号</th>
+<th>1</th>
+<th>2</th>
+<th>3</th>
+<th>4</th>
+<th>5</th>
+<th>6</th>
+<th>7</th>
+<th>8</th>
+<th>9</th>
+<th>10</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>答案</td>
+<td>B</td>
+<td>D</td>
+<td>A</td>
+<td>C</td>
+<td>B</td>
+<td>A</td>
+<td>D</td>
+<td>C</td>
+<td>A</td>
+<td>D</td>
+</tr>
+</tbody>
+</table>
+<ol>
+<li>完整目标为依次经过 A、B、C，并在最终路点 C 附近连续站稳 3 秒。</li>
+<li>索引 0 对应 A。</li>
+<li>A 是中间路点，到达后切换到 B，继续同一回合。</li>
+<li>导航规则输出速度指令，Actor 根据指令和身体状态生成 12 个关节动作。</li>
+<li>必须已推进至 C，并在附近连续满足稳定条件 3 秒。</li>
+<li>任一步失稳，连续计时清零。</li>
+<li>stop_radius 内三个速度分量都归零。</li>
+<li>XML 圆盘和连线仅辅助显示，不参与碰撞。</li>
+<li>已结束回合的路点完成数查看 waypoints_completed/Episode。</li>
+<li>路点位置改动后，XML 中圆盘与连线位置也需同步修改。</li>
+</ol>
+<h2>二、基础实操：待课程任务代码</h2>
+<p>本机已有 MotrixLab 0.4.0b1、Go1 资产及独立本周源码。课程指定的 go1_waypoint 任务未包含在官方快照中，用户提供的链接是与 PDF 一致的作业说明。</p>
+<p>尚未执行本周 PPO 训练，因此没有本周运行目录、checkpoint、TensorBoard 曲线、策略行为观察或实际截图。不能用第五／六周的模型和证据代替。</p>
+<p>拿到课程包后按 README.md 中待执行流程安装、注册、小规模训练，保留完整运行目录，再基于同一模型从新进程分别进行 A/B 回放。</p>
+<h2>三、参数拓展：减速半径 A/B 实验（理论部分）</h2>
+<h3>（a）参数调用关系与改动前预测</h3>
+<p>作业指定的调用关系为 <code>cfg.py: WaypointTaskCfg.slow_radius</code> → <code>env.py: Go1WaypointFlatTask._update_goal_commands()</code> 读取 <code>self.cfg.task</code> 并显式传入 <code>slow_radius=task.slow_radius</code> → <code>logic.py: command_from_target()</code> 用于缩放平移指令。这是依据题面整理的关系，实际文件路径、行号和代码截图需取得课程原包后补充。</p>
+<p>改动前预测：</p>
+<p>增大 slow_radius 会更早衰减平移指令。相同距离处 B 的接近系数不大于 A，预计接近路点更缓慢；真实行为仍取决于策略跟踪能力。预测在回放前记录于 evidence/prediction.md。</p>
+<h3>（b）固定输入计算</h3>
+<p>机器人位于 (0, 0)，yaw=0，目标为 (0.4, 0)，所以 distance=body_x=0.4 m；0.4 &gt; stop_radius=0.25，不触发指令归零。</p>
+<p>未乘接近系数的前进指令：clip(0.8 × 0.4, −0.6, 0.6) × 1 = 0.32 m/s。</p>
+<table>
+<thead>
+<tr>
+<th>项目</th>
+<th>A：slow_radius=0.8 m</th>
+<th>B：slow_radius=1.6 m</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>接近系数</td>
+<td>clip(0.4 / 0.8, 0, 1) = 0.5</td>
+<td>clip(0.4 / 1.6, 0, 1) = 0.25</td>
+</tr>
+<tr>
+<td>前进指令</td>
+<td>0.32 × 0.5 = <strong>0.16 m/s</strong></td>
+<td>0.32 × 0.25 = <strong>0.08 m/s</strong></td>
+</tr>
+</tbody>
+</table>
+<h3>（c）同一策略 A/B 回放：待实测</h3>
+<p>实验设置已确定：A=0.8 m，B=1.6 m；固定同一 checkpoint、seed=42、num_envs=1，从新进程启动，各观察 15 s。路线、stop_radius、其他增益与权重保持一致。</p>
+<table>
+<thead>
+<tr>
+<th>项目</th>
+<th>A</th>
+<th>B</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>checkpoint</td>
+<td>待训练</td>
+<td>必须与 A 相同</td>
+</tr>
+<tr>
+<td>seed／环境数／时长</td>
+<td>42／1／15 s（计划）</td>
+<td>42／1／15 s（计划）</td>
+</tr>
+<tr>
+<td>环境实际打印 slow_radius</td>
+<td>待运行</td>
+<td>待运行</td>
+</tr>
+<tr>
+<td>实际行为</td>
+<td>待观察，不作推测</td>
+<td>待观察，不作推测</td>
+</tr>
+</tbody>
+</table>
+<p>尚未改动任务 cfg；实验结束须恢复 0.8 并删除临时打印。目前没有可据以判断 A/B 实际差异的运行数据。</p>
+<h3>（d）原理解释</h3>
+<p>前进速度指令减半不代表机器人实际速度必然减半：Actor、关节控制、接触动力学和瞬态跟踪误差共同决定实际速度。</p>
+<p>只修改 logic.py 的函数默认 slow_radius 不会改变正常环境调用：env.py 显式传入 task.slow_radius，优先使用 cfg 中的值，函数默认值仅在调用者省略实参时生效。</p></body></html>

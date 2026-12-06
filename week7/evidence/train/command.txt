@@ -1,0 +1,4 @@
+cd /home/ubuntu/Desktop/-MotrixLab/week7
+source code/env.sh
+cd source
+OMP_NUM_THREADS=8 MKL_NUM_THREADS=8 ../.venv/bin/python scripts/train.py task=go1-waypoint-flat/rslrl.ppo num_envs=128 algo.max_iterations=200 seed=42 checkpoint.interval=100

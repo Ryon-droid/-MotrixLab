@@ -1,0 +1,3523 @@
+Training startup: resolving train backend for rslrl/ppo
+Training startup: resolved train backend 'torch' in 5.177s (env=go1-waypoint-flat, num_envs=128)
+Training startup: created run context in 0.041s (run_dir=runs/go1-waypoint-flat/rslrl/torch/ppo/26-12-06_18-16-18-788964)
+Training startup: trainer handle ready in 8.371s
+Motphys profiler initialized: disabled
+2026-12-06T10:16:22.011905Z  WARN mjcf_parser: These fields are not support yet, will be ignored:
+In file: /home/ubuntu/Desktop/-MotrixLab/week7/source/motrix_robots/src/motrix_robots/assets/go1/go1.xml :
+  option@integrator at line: 4
+  flag@eulerdamp at line: 5
+2026-12-06T10:16:22.012255Z  WARN mjcf2msd::compile::body::camera: Camera mode 'trackcom' is not supported yet, fallback to 'track'
+2026-12-06T10:16:22.012283Z  WARN mjcf2msd::compile::body::camera: Camera mode 'trackcom' is not supported yet, fallback to 'track'
+2026-12-06T10:16:22.012288Z  WARN mjcf2msd::compile::body::camera: Camera mode 'trackcom' is not supported yet, fallback to 'track'
+Using device: cuda:0
+--------------------------------------------------------------------------------
+Resolved observation sets: 
+	 actor :  ['policy']
+	 critic :  ['value']
+--------------------------------------------------------------------------------
+Actor Model: MLPModel(
+  (obs_normalizer): EmpiricalNormalization()
+  (mlp): MLP(
+    (0): Linear(in_features=49, out_features=512, bias=True)
+    (1): ELU(alpha=1.0)
+    (2): Linear(in_features=512, out_features=256, bias=True)
+    (3): ELU(alpha=1.0)
+    (4): Linear(in_features=256, out_features=128, bias=True)
+    (5): ELU(alpha=1.0)
+    (6): Linear(in_features=128, out_features=12, bias=True)
+  )
+)
+Critic Model: MLPModel(
+  (obs_normalizer): EmpiricalNormalization()
+  (mlp): MLP(
+    (0): Linear(in_features=52, out_features=512, bias=True)
+    (1): ELU(alpha=1.0)
+    (2): Linear(in_features=512, out_features=256, bias=True)
+    (3): ELU(alpha=1.0)
+    (4): Linear(in_features=256, out_features=128, bias=True)
+    (5): ELU(alpha=1.0)
+    (6): Linear(in_features=128, out_features=1, bias=True)
+  )
+)
+Storing git diff for 'MotrixLab' in: runs/go1-waypoint-flat/rslrl/torch/ppo/26-12-06_18-16-18-788964/git/MotrixLab.diff
+Starting training for go1-waypoint-flat
+Number of environments: 128
+Number of learning iterations: 200
+################################################################################
+[1m                            Learning iteration 0/200                            [0m 
+
+                            Total steps: 3072 
+                       Steps per second: 1016 
+                        Collection time: 2.214s 
+                          Learning time: 0.808s 
+                        Mean value loss: 0.0057
+                    Mean surrogate loss: -0.0093
+                      Mean entropy loss: 8.7028
+                  Mean action noise std: 0.50
+--------------------------------------------------------------------------------
+                         Iteration time: 3.02s
+                           Time elapsed: 00:00:03
+                                    ETA: 00:10:01
+
+################################################################################
+[1m                            Learning iteration 1/200                            [0m 
+
+                            Total steps: 6144 
+                       Steps per second: 2168 
+                        Collection time: 1.147s 
+                          Learning time: 0.270s 
+                        Mean value loss: 0.0048
+                    Mean surrogate loss: -0.0209
+                      Mean entropy loss: 8.6891
+                  Mean action noise std: 0.50
+--------------------------------------------------------------------------------
+                         Iteration time: 1.42s
+                           Time elapsed: 00:00:04
+                                    ETA: 00:07:19
+
+################################################################################
+[1m                            Learning iteration 2/200                            [0m 
+
+                            Total steps: 9216 
+                       Steps per second: 2125 
+                        Collection time: 1.152s 
+                          Learning time: 0.294s 
+                        Mean value loss: 0.0042
+                    Mean surrogate loss: -0.0222
+                      Mean entropy loss: 8.6644
+                  Mean action noise std: 0.50
+--------------------------------------------------------------------------------
+                         Iteration time: 1.45s
+                           Time elapsed: 00:00:05
+                                    ETA: 00:06:26
+
+################################################################################
+[1m                            Learning iteration 3/200                            [0m 
+
+                            Total steps: 12288 
+                       Steps per second: 1913 
+                        Collection time: 1.306s 
+                          Learning time: 0.300s 
+                        Mean value loss: 0.0042
+                    Mean surrogate loss: -0.0257
+                      Mean entropy loss: 8.6407
+                  Mean action noise std: 0.50
+--------------------------------------------------------------------------------
+                         Iteration time: 1.61s
+                           Time elapsed: 00:00:07
+                                    ETA: 00:06:07
+
+################################################################################
+[1m                            Learning iteration 4/200                            [0m 
+
+                            Total steps: 15360 
+                       Steps per second: 2055 
+                        Collection time: 1.181s 
+                          Learning time: 0.314s 
+                        Mean value loss: 0.0045
+                    Mean surrogate loss: -0.0242
+                      Mean entropy loss: 8.6149
+                  Mean action noise std: 0.50
+--------------------------------------------------------------------------------
+                         Iteration time: 1.49s
+                           Time elapsed: 00:00:08
+                                    ETA: 00:05:50
+
+################################################################################
+[1m                            Learning iteration 5/200                            [0m 
+
+                            Total steps: 18432 
+                       Steps per second: 1811 
+                        Collection time: 1.383s 
+                          Learning time: 0.313s 
+                        Mean value loss: 0.0039
+                    Mean surrogate loss: -0.0247
+                      Mean entropy loss: 8.5834
+                  Mean action noise std: 0.49
+--------------------------------------------------------------------------------
+                         Iteration time: 1.70s
+                           Time elapsed: 00:00:10
+                                    ETA: 00:05:45
+
+################################################################################
+[1m                            Learning iteration 6/200                            [0m 
+
+                            Total steps: 21504 
+                       Steps per second: 1907 
+                        Collection time: 1.297s 
+                          Learning time: 0.313s 
+                        Mean value loss: 0.0039
+                    Mean surrogate loss: -0.0234
+                      Mean entropy loss: 8.5529
+                  Mean action noise std: 0.49
+--------------------------------------------------------------------------------
+                         Iteration time: 1.61s
+                           Time elapsed: 00:00:12
+                                    ETA: 00:05:38
+
+################################################################################
+[1m                            Learning iteration 7/200                            [0m 
+
+                            Total steps: 24576 
+                       Steps per second: 1998 
+                        Collection time: 1.277s 
+                          Learning time: 0.261s 
+                        Mean value loss: 0.0035
+                    Mean surrogate loss: -0.0229
+                      Mean entropy loss: 8.5261
+                  Mean action noise std: 0.49
+--------------------------------------------------------------------------------
+                         Iteration time: 1.54s
+                           Time elapsed: 00:00:13
+                                    ETA: 00:05:31
+
+################################################################################
+[1m                            Learning iteration 8/200                            [0m 
+
+                            Total steps: 27648 
+                       Steps per second: 1909 
+                        Collection time: 1.321s 
+                          Learning time: 0.288s 
+                        Mean value loss: 0.0035
+                    Mean surrogate loss: -0.0240
+                      Mean entropy loss: 8.4973
+                  Mean action noise std: 0.49
+--------------------------------------------------------------------------------
+                         Iteration time: 1.61s
+                           Time elapsed: 00:00:15
+                                    ETA: 00:05:27
+
+################################################################################
+[1m                            Learning iteration 9/200                            [0m 
+
+                            Total steps: 30720 
+                       Steps per second: 2055 
+                        Collection time: 1.211s 
+                          Learning time: 0.284s 
+                        Mean value loss: 0.0036
+                    Mean surrogate loss: -0.0247
+                      Mean entropy loss: 8.4663
+                  Mean action noise std: 0.49
+--------------------------------------------------------------------------------
+                         Iteration time: 1.49s
+                           Time elapsed: 00:00:16
+                                    ETA: 00:05:21
+
+################################################################################
+[1m                           Learning iteration 10/200                            [0m 
+
+                            Total steps: 33792 
+                       Steps per second: 1906 
+                        Collection time: 1.319s 
+                          Learning time: 0.292s 
+                        Mean value loss: 0.0032
+                    Mean surrogate loss: -0.0228
+                      Mean entropy loss: 8.4387
+                  Mean action noise std: 0.49
+--------------------------------------------------------------------------------
+                         Iteration time: 1.61s
+                           Time elapsed: 00:00:18
+                                    ETA: 00:05:18
+
+################################################################################
+[1m                           Learning iteration 11/200                            [0m 
+
+                            Total steps: 36864 
+                       Steps per second: 1978 
+                        Collection time: 1.225s 
+                          Learning time: 0.328s 
+                        Mean value loss: 0.0027
+                    Mean surrogate loss: -0.0222
+                      Mean entropy loss: 8.4150
+                  Mean action noise std: 0.49
+--------------------------------------------------------------------------------
+                         Iteration time: 1.55s
+                           Time elapsed: 00:00:20
+                                    ETA: 00:05:14
+
+################################################################################
+[1m                           Learning iteration 12/200                            [0m 
+
+                            Total steps: 39936 
+                       Steps per second: 1749 
+                        Collection time: 1.464s 
+                          Learning time: 0.292s 
+                        Mean value loss: 0.0023
+                    Mean surrogate loss: -0.0226
+                      Mean entropy loss: 8.3892
+                  Mean action noise std: 0.49
+--------------------------------------------------------------------------------
+                         Iteration time: 1.76s
+                           Time elapsed: 00:00:21
+                                    ETA: 00:05:14
+
+################################################################################
+[1m                           Learning iteration 13/200                            [0m 
+
+                            Total steps: 43008 
+                       Steps per second: 1898 
+                        Collection time: 1.389s 
+                          Learning time: 0.229s 
+                        Mean value loss: 0.0026
+                    Mean surrogate loss: -0.0254
+                      Mean entropy loss: 8.3657
+                  Mean action noise std: 0.49
+--------------------------------------------------------------------------------
+                         Iteration time: 1.62s
+                           Time elapsed: 00:00:23
+                                    ETA: 00:05:11
+
+################################################################################
+[1m                           Learning iteration 14/200                            [0m 
+
+                            Total steps: 46080 
+                       Steps per second: 2002 
+                        Collection time: 1.279s 
+                          Learning time: 0.255s 
+                        Mean value loss: 0.0025
+                    Mean surrogate loss: -0.0247
+                      Mean entropy loss: 8.3401
+                  Mean action noise std: 0.48
+--------------------------------------------------------------------------------
+                         Iteration time: 1.53s
+                           Time elapsed: 00:00:25
+                                    ETA: 00:05:08
+
+################################################################################
+[1m                           Learning iteration 15/200                            [0m 
+
+                            Total steps: 49152 
+                       Steps per second: 1896 
+                        Collection time: 1.345s 
+                          Learning time: 0.275s 
+                        Mean value loss: 0.0023
+                    Mean surrogate loss: -0.0211
+                      Mean entropy loss: 8.3091
+                  Mean action noise std: 0.48
+--------------------------------------------------------------------------------
+                         Iteration time: 1.62s
+                           Time elapsed: 00:00:26
+                                    ETA: 00:05:06
+
+################################################################################
+[1m                           Learning iteration 16/200                            [0m 
+
+                            Total steps: 52224 
+                       Steps per second: 1833 
+                        Collection time: 1.341s 
+                          Learning time: 0.334s 
+                        Mean value loss: 0.0023
+                    Mean surrogate loss: -0.0242
+                      Mean entropy loss: 8.2822
+                  Mean action noise std: 0.48
+--------------------------------------------------------------------------------
+                         Iteration time: 1.68s
+                           Time elapsed: 00:00:28
+                                    ETA: 00:05:04
+
+################################################################################
+[1m                           Learning iteration 17/200                            [0m 
+
+                            Total steps: 55296 
+                       Steps per second: 1889 
+                        Collection time: 1.332s 
+                          Learning time: 0.293s 
+                        Mean value loss: 0.0025
+                    Mean surrogate loss: -0.0249
+                      Mean entropy loss: 8.2528
+                  Mean action noise std: 0.48
+--------------------------------------------------------------------------------
+                         Iteration time: 1.63s
+                           Time elapsed: 00:00:29
+                                    ETA: 00:05:02
+
+################################################################################
+[1m                           Learning iteration 18/200                            [0m 
+
+                            Total steps: 58368 
+                       Steps per second: 1788 
+                        Collection time: 1.433s 
+                          Learning time: 0.285s 
+                        Mean value loss: 0.0024
+                    Mean surrogate loss: -0.0243
+                      Mean entropy loss: 8.2230
+                  Mean action noise std: 0.48
+--------------------------------------------------------------------------------
+                         Iteration time: 1.72s
+                           Time elapsed: 00:00:31
+                                    ETA: 00:05:01
+
+################################################################################
+[1m                           Learning iteration 19/200                            [0m 
+
+                            Total steps: 61440 
+                       Steps per second: 1856 
+                        Collection time: 1.382s 
+                          Learning time: 0.272s 
+                        Mean value loss: 0.0024
+                    Mean surrogate loss: -0.0221
+                      Mean entropy loss: 8.2014
+                  Mean action noise std: 0.48
+--------------------------------------------------------------------------------
+                         Iteration time: 1.65s
+                           Time elapsed: 00:00:33
+                                    ETA: 00:04:59
+
+################################################################################
+[1m                           Learning iteration 20/200                            [0m 
+
+                            Total steps: 64512 
+                       Steps per second: 1993 
+                        Collection time: 1.254s 
+                          Learning time: 0.287s 
+                        Mean value loss: 0.0022
+                    Mean surrogate loss: -0.0217
+                      Mean entropy loss: 8.1820
+                  Mean action noise std: 0.48
+--------------------------------------------------------------------------------
+                         Iteration time: 1.54s
+                           Time elapsed: 00:00:34
+                                    ETA: 00:04:56
+
+################################################################################
+[1m                           Learning iteration 21/200                            [0m 
+
+                            Total steps: 67584 
+                       Steps per second: 1942 
+                        Collection time: 1.314s 
+                          Learning time: 0.268s 
+                        Mean value loss: 0.0021
+                    Mean surrogate loss: -0.0229
+                      Mean entropy loss: 8.1611
+                  Mean action noise std: 0.48
+--------------------------------------------------------------------------------
+                         Iteration time: 1.58s
+                           Time elapsed: 00:00:36
+                                    ETA: 00:04:54
+
+################################################################################
+[1m                           Learning iteration 22/200                            [0m 
+
+                            Total steps: 70656 
+                       Steps per second: 1830 
+                        Collection time: 1.398s 
+                          Learning time: 0.280s 
+                        Mean value loss: 0.0022
+                    Mean surrogate loss: -0.0230
+                      Mean entropy loss: 8.1402
+                  Mean action noise std: 0.48
+--------------------------------------------------------------------------------
+                         Iteration time: 1.68s
+                           Time elapsed: 00:00:38
+                                    ETA: 00:04:53
+
+################################################################################
+[1m                           Learning iteration 23/200                            [0m 
+
+                            Total steps: 73728 
+                       Steps per second: 2165 
+                        Collection time: 1.137s 
+                          Learning time: 0.281s 
+                        Mean value loss: 0.0022
+                    Mean surrogate loss: -0.0231
+                      Mean entropy loss: 8.1204
+                  Mean action noise std: 0.48
+--------------------------------------------------------------------------------
+                         Iteration time: 1.42s
+                           Time elapsed: 00:00:39
+                                    ETA: 00:04:49
+
+################################################################################
+[1m                           Learning iteration 24/200                            [0m 
+
+                            Total steps: 76800 
+                       Steps per second: 2190 
+                        Collection time: 1.153s 
+                          Learning time: 0.249s 
+                        Mean value loss: 0.0024
+                    Mean surrogate loss: -0.0225
+                      Mean entropy loss: 8.1018
+                  Mean action noise std: 0.47
+--------------------------------------------------------------------------------
+                         Iteration time: 1.40s
+                           Time elapsed: 00:00:40
+                                    ETA: 00:04:46
+
+################################################################################
+[1m                           Learning iteration 25/200                            [0m 
+
+                            Total steps: 79872 
+                       Steps per second: 1811 
+                        Collection time: 1.406s 
+                          Learning time: 0.290s 
+                        Mean value loss: 0.0024
+                    Mean surrogate loss: -0.0245
+                      Mean entropy loss: 8.0806
+                  Mean action noise std: 0.47
+--------------------------------------------------------------------------------
+                         Iteration time: 1.70s
+                           Time elapsed: 00:00:42
+                                    ETA: 00:04:45
+
+################################################################################
+[1m                           Learning iteration 26/200                            [0m 
+
+                            Total steps: 82944 
+                       Steps per second: 2231 
+                        Collection time: 1.108s 
+                          Learning time: 0.269s 
+                        Mean value loss: 0.0022
+                    Mean surrogate loss: -0.0210
+                      Mean entropy loss: 8.0569
+                  Mean action noise std: 0.47
+--------------------------------------------------------------------------------
+                         Iteration time: 1.38s
+                           Time elapsed: 00:00:43
+                                    ETA: 00:04:41
+
+################################################################################
+[1m                           Learning iteration 27/200                            [0m 
+
+                            Total steps: 86016 
+                       Steps per second: 1799 
+                        Collection time: 1.435s 
+                          Learning time: 0.272s 
+                        Mean value loss: 0.0023
+                    Mean surrogate loss: -0.0224
+                      Mean entropy loss: 8.0342
+                  Mean action noise std: 0.47
+--------------------------------------------------------------------------------
+                         Iteration time: 1.71s
+                           Time elapsed: 00:00:45
+                                    ETA: 00:04:40
+
+################################################################################
+[1m                           Learning iteration 28/200                            [0m 
+
+                            Total steps: 89088 
+                       Steps per second: 1932 
+                        Collection time: 1.315s 
+                          Learning time: 0.275s 
+                        Mean value loss: 0.0024
+                    Mean surrogate loss: -0.0225
+                      Mean entropy loss: 8.0118
+                  Mean action noise std: 0.47
+--------------------------------------------------------------------------------
+                         Iteration time: 1.59s
+                           Time elapsed: 00:00:47
+                                    ETA: 00:04:38
+
+################################################################################
+[1m                           Learning iteration 29/200                            [0m 
+
+                            Total steps: 92160 
+                       Steps per second: 1923 
+                        Collection time: 1.283s 
+                          Learning time: 0.314s 
+                        Mean value loss: 0.0020
+                    Mean surrogate loss: -0.0232
+                      Mean entropy loss: 7.9919
+                  Mean action noise std: 0.47
+--------------------------------------------------------------------------------
+                         Iteration time: 1.60s
+                           Time elapsed: 00:00:48
+                                    ETA: 00:04:37
+
+################################################################################
+[1m                           Learning iteration 30/200                            [0m 
+
+                            Total steps: 95232 
+                       Steps per second: 2006 
+                        Collection time: 1.227s 
+                          Learning time: 0.304s 
+                        Mean value loss: 0.0018
+                    Mean surrogate loss: -0.0189
+                      Mean entropy loss: 7.9751
+                  Mean action noise std: 0.47
+--------------------------------------------------------------------------------
+                         Iteration time: 1.53s
+                           Time elapsed: 00:00:50
+                                    ETA: 00:04:34
+
+################################################################################
+[1m                           Learning iteration 31/200                            [0m 
+
+                            Total steps: 98304 
+                       Steps per second: 1929 
+                        Collection time: 1.295s 
+                          Learning time: 0.296s 
+                        Mean value loss: 0.0019
+                    Mean surrogate loss: -0.0184
+                      Mean entropy loss: 7.9560
+                  Mean action noise std: 0.47
+--------------------------------------------------------------------------------
+                         Iteration time: 1.59s
+                           Time elapsed: 00:00:52
+                                    ETA: 00:04:33
+
+################################################################################
+[1m                           Learning iteration 32/200                            [0m 
+
+                            Total steps: 101376 
+                       Steps per second: 1913 
+                        Collection time: 1.323s 
+                          Learning time: 0.283s 
+                        Mean value loss: 0.0020
+                    Mean surrogate loss: -0.0213
+                      Mean entropy loss: 7.9373
+                  Mean action noise std: 0.47
+--------------------------------------------------------------------------------
+                         Iteration time: 1.61s
+                           Time elapsed: 00:00:53
+                                    ETA: 00:04:31
+
+################################################################################
+[1m                           Learning iteration 33/200                            [0m 
+
+                            Total steps: 104448 
+                       Steps per second: 1817 
+                        Collection time: 1.388s 
+                          Learning time: 0.302s 
+                        Mean value loss: 0.0018
+                    Mean surrogate loss: -0.0190
+                      Mean entropy loss: 7.9200
+                  Mean action noise std: 0.47
+--------------------------------------------------------------------------------
+                         Iteration time: 1.69s
+                           Time elapsed: 00:00:55
+                                    ETA: 00:04:30
+
+################################################################################
+[1m                           Learning iteration 34/200                            [0m 
+
+                            Total steps: 107520 
+                       Steps per second: 1972 
+                        Collection time: 1.326s 
+                          Learning time: 0.231s 
+                        Mean value loss: 0.0021
+                    Mean surrogate loss: -0.0216
+                      Mean entropy loss: 7.8999
+                  Mean action noise std: 0.47
+--------------------------------------------------------------------------------
+                         Iteration time: 1.56s
+                           Time elapsed: 00:00:56
+                                    ETA: 00:04:28
+
+################################################################################
+[1m                           Learning iteration 35/200                            [0m 
+
+                            Total steps: 110592 
+                       Steps per second: 1902 
+                        Collection time: 1.273s 
+                          Learning time: 0.342s 
+                        Mean value loss: 0.0019
+                    Mean surrogate loss: -0.0259
+                      Mean entropy loss: 7.8720
+                  Mean action noise std: 0.47
+--------------------------------------------------------------------------------
+                         Iteration time: 1.62s
+                           Time elapsed: 00:00:58
+                                    ETA: 00:04:26
+
+################################################################################
+[1m                           Learning iteration 36/200                            [0m 
+
+                            Total steps: 113664 
+                       Steps per second: 2122 
+                        Collection time: 1.152s 
+                          Learning time: 0.296s 
+                        Mean value loss: 0.0019
+                    Mean surrogate loss: -0.0198
+                      Mean entropy loss: 7.8554
+                  Mean action noise std: 0.47
+--------------------------------------------------------------------------------
+                         Iteration time: 1.45s
+                           Time elapsed: 00:00:59
+                                    ETA: 00:04:23
+
+################################################################################
+[1m                           Learning iteration 37/200                            [0m 
+
+                            Total steps: 116736 
+                       Steps per second: 1733 
+                        Collection time: 1.480s 
+                          Learning time: 0.292s 
+                        Mean value loss: 0.0017
+                    Mean surrogate loss: -0.0200
+                      Mean entropy loss: 7.8390
+                  Mean action noise std: 0.46
+--------------------------------------------------------------------------------
+                         Iteration time: 1.77s
+                           Time elapsed: 00:01:01
+                                    ETA: 00:04:23
+
+################################################################################
+[1m                           Learning iteration 38/200                            [0m 
+
+                            Total steps: 119808 
+                       Steps per second: 1931 
+                        Collection time: 1.330s 
+                          Learning time: 0.260s 
+                        Mean value loss: 0.0018
+                    Mean surrogate loss: -0.0210
+                      Mean entropy loss: 7.8209
+                  Mean action noise std: 0.46
+--------------------------------------------------------------------------------
+                         Iteration time: 1.59s
+                           Time elapsed: 00:01:03
+                                    ETA: 00:04:21
+
+################################################################################
+[1m                           Learning iteration 39/200                            [0m 
+
+                            Total steps: 122880 
+                       Steps per second: 1602 
+                        Collection time: 1.606s 
+                          Learning time: 0.310s 
+                        Mean value loss: 0.0020
+                    Mean surrogate loss: -0.0219
+                      Mean entropy loss: 7.8048
+                  Mean action noise std: 0.46
+--------------------------------------------------------------------------------
+                         Iteration time: 1.92s
+                           Time elapsed: 00:01:05
+                                    ETA: 00:04:20
+
+################################################################################
+[1m                           Learning iteration 40/200                            [0m 
+
+                            Total steps: 125952 
+                       Steps per second: 1817 
+                        Collection time: 1.409s 
+                          Learning time: 0.281s 
+                        Mean value loss: 0.0020
+                    Mean surrogate loss: -0.0208
+                      Mean entropy loss: 7.7869
+                  Mean action noise std: 0.46
+--------------------------------------------------------------------------------
+                         Iteration time: 1.69s
+                           Time elapsed: 00:01:06
+                                    ETA: 00:04:19
+
+################################################################################
+[1m                           Learning iteration 41/200                            [0m 
+
+                            Total steps: 129024 
+                       Steps per second: 1945 
+                        Collection time: 1.299s 
+                          Learning time: 0.279s 
+                        Mean value loss: 0.0020
+                    Mean surrogate loss: -0.0237
+                      Mean entropy loss: 7.7574
+                  Mean action noise std: 0.46
+--------------------------------------------------------------------------------
+                         Iteration time: 1.58s
+                           Time elapsed: 00:01:08
+                                    ETA: 00:04:17
+
+################################################################################
+[1m                           Learning iteration 42/200                            [0m 
+
+                            Total steps: 132096 
+                       Steps per second: 1904 
+                        Collection time: 1.343s 
+                          Learning time: 0.271s 
+                        Mean value loss: 0.0021
+                    Mean surrogate loss: -0.0185
+                      Mean entropy loss: 7.7406
+                  Mean action noise std: 0.46
+--------------------------------------------------------------------------------
+                         Iteration time: 1.61s
+                           Time elapsed: 00:01:10
+                                    ETA: 00:04:15
+
+################################################################################
+[1m                           Learning iteration 43/200                            [0m 
+
+                            Total steps: 135168 
+                       Steps per second: 1900 
+                        Collection time: 1.300s 
+                          Learning time: 0.316s 
+                        Mean value loss: 0.0021
+                    Mean surrogate loss: -0.0208
+                      Mean entropy loss: 7.7226
+                  Mean action noise std: 0.46
+--------------------------------------------------------------------------------
+                         Iteration time: 1.62s
+                           Time elapsed: 00:01:11
+                                    ETA: 00:04:14
+
+################################################################################
+[1m                           Learning iteration 44/200                            [0m 
+
+                            Total steps: 138240 
+                       Steps per second: 2094 
+                        Collection time: 1.187s 
+                          Learning time: 0.279s 
+                        Mean value loss: 0.0020
+                    Mean surrogate loss: -0.0205
+                      Mean entropy loss: 7.7040
+                  Mean action noise std: 0.46
+--------------------------------------------------------------------------------
+                         Iteration time: 1.47s
+                           Time elapsed: 00:01:13
+                                    ETA: 00:04:12
+
+################################################################################
+[1m                           Learning iteration 45/200                            [0m 
+
+                            Total steps: 141312 
+                       Steps per second: 2021 
+                        Collection time: 1.244s 
+                          Learning time: 0.276s 
+                        Mean value loss: 0.0018
+                    Mean surrogate loss: -0.0210
+                      Mean entropy loss: 7.6897
+                  Mean action noise std: 0.46
+--------------------------------------------------------------------------------
+                         Iteration time: 1.52s
+                           Time elapsed: 00:01:14
+                                    ETA: 00:04:10
+
+################################################################################
+[1m                           Learning iteration 46/200                            [0m 
+
+                            Total steps: 144384 
+                       Steps per second: 1923 
+                        Collection time: 1.311s 
+                          Learning time: 0.286s 
+                        Mean value loss: 0.0019
+                    Mean surrogate loss: -0.0182
+                      Mean entropy loss: 7.6749
+                  Mean action noise std: 0.46
+--------------------------------------------------------------------------------
+                         Iteration time: 1.60s
+                           Time elapsed: 00:01:16
+                                    ETA: 00:04:08
+
+################################################################################
+[1m                           Learning iteration 47/200                            [0m 
+
+                            Total steps: 147456 
+                       Steps per second: 1994 
+                        Collection time: 1.296s 
+                          Learning time: 0.244s 
+                        Mean value loss: 0.0020
+                    Mean surrogate loss: -0.0210
+                      Mean entropy loss: 7.6560
+                  Mean action noise std: 0.46
+--------------------------------------------------------------------------------
+                         Iteration time: 1.54s
+                           Time elapsed: 00:01:17
+                                    ETA: 00:04:06
+
+################################################################################
+[1m                           Learning iteration 48/200                            [0m 
+
+                            Total steps: 150528 
+                       Steps per second: 1895 
+                        Collection time: 1.276s 
+                          Learning time: 0.345s 
+                        Mean value loss: 0.0019
+                    Mean surrogate loss: -0.0161
+                      Mean entropy loss: 7.6388
+                  Mean action noise std: 0.46
+--------------------------------------------------------------------------------
+                         Iteration time: 1.62s
+                           Time elapsed: 00:01:19
+                                    ETA: 00:04:04
+
+################################################################################
+[1m                           Learning iteration 49/200                            [0m 
+
+                            Total steps: 153600 
+                       Steps per second: 2023 
+                        Collection time: 1.240s 
+                          Learning time: 0.279s 
+                        Mean value loss: 0.0020
+                    Mean surrogate loss: -0.0184
+                      Mean entropy loss: 7.6245
+                  Mean action noise std: 0.46
+--------------------------------------------------------------------------------
+                         Iteration time: 1.52s
+                           Time elapsed: 00:01:20
+                                    ETA: 00:04:02
+
+################################################################################
+[1m                           Learning iteration 50/200                            [0m 
+
+                            Total steps: 156672 
+                       Steps per second: 2039 
+                        Collection time: 1.237s 
+                          Learning time: 0.270s 
+                        Mean value loss: 0.0019
+                    Mean surrogate loss: -0.0188
+                      Mean entropy loss: 7.6114
+                  Mean action noise std: 0.46
+--------------------------------------------------------------------------------
+                         Iteration time: 1.51s
+                           Time elapsed: 00:01:22
+                                    ETA: 00:04:00
+
+################################################################################
+[1m                           Learning iteration 51/200                            [0m 
+
+                            Total steps: 159744 
+                       Steps per second: 1964 
+                        Collection time: 1.298s 
+                          Learning time: 0.266s 
+                        Mean value loss: 0.0017
+                    Mean surrogate loss: -0.0245
+                      Mean entropy loss: 7.5791
+                  Mean action noise std: 0.45
+--------------------------------------------------------------------------------
+                         Iteration time: 1.56s
+                           Time elapsed: 00:01:24
+                                    ETA: 00:03:59
+
+################################################################################
+[1m                           Learning iteration 52/200                            [0m 
+
+                            Total steps: 162816 
+                       Steps per second: 1878 
+                        Collection time: 1.343s 
+                          Learning time: 0.293s 
+                        Mean value loss: 0.0018
+                    Mean surrogate loss: -0.0230
+                      Mean entropy loss: 7.5610
+                  Mean action noise std: 0.45
+--------------------------------------------------------------------------------
+                         Iteration time: 1.64s
+                           Time elapsed: 00:01:25
+                                    ETA: 00:03:57
+
+################################################################################
+[1m                           Learning iteration 53/200                            [0m 
+
+                            Total steps: 165888 
+                       Steps per second: 1946 
+                        Collection time: 1.302s 
+                          Learning time: 0.276s 
+                        Mean value loss: 0.0022
+                    Mean surrogate loss: -0.0175
+                      Mean entropy loss: 7.5477
+                  Mean action noise std: 0.45
+--------------------------------------------------------------------------------
+                         Iteration time: 1.58s
+                           Time elapsed: 00:01:27
+                                    ETA: 00:03:55
+
+################################################################################
+[1m                           Learning iteration 54/200                            [0m 
+
+                            Total steps: 168960 
+                       Steps per second: 1845 
+                        Collection time: 1.349s 
+                          Learning time: 0.315s 
+                        Mean value loss: 0.0021
+                    Mean surrogate loss: -0.0174
+                      Mean entropy loss: 7.5338
+                  Mean action noise std: 0.45
+--------------------------------------------------------------------------------
+                         Iteration time: 1.66s
+                           Time elapsed: 00:01:28
+                                    ETA: 00:03:54
+
+################################################################################
+[1m                           Learning iteration 55/200                            [0m 
+
+                            Total steps: 172032 
+                       Steps per second: 2318 
+                        Collection time: 1.073s 
+                          Learning time: 0.252s 
+                        Mean value loss: 0.0021
+                    Mean surrogate loss: -0.0184
+                      Mean entropy loss: 7.5197
+                  Mean action noise std: 0.45
+--------------------------------------------------------------------------------
+                         Iteration time: 1.33s
+                           Time elapsed: 00:01:30
+                                    ETA: 00:03:52
+
+################################################################################
+[1m                           Learning iteration 56/200                            [0m 
+
+                            Total steps: 175104 
+                       Steps per second: 1764 
+                        Collection time: 1.440s 
+                          Learning time: 0.302s 
+                        Mean value loss: 0.0018
+                    Mean surrogate loss: -0.0207
+                      Mean entropy loss: 7.5074
+                  Mean action noise std: 0.45
+--------------------------------------------------------------------------------
+                         Iteration time: 1.74s
+                           Time elapsed: 00:01:31
+                                    ETA: 00:03:50
+
+################################################################################
+[1m                           Learning iteration 57/200                            [0m 
+
+                            Total steps: 178176 
+                       Steps per second: 2066 
+                        Collection time: 1.197s 
+                          Learning time: 0.289s 
+                        Mean value loss: 0.0017
+                    Mean surrogate loss: -0.0206
+                      Mean entropy loss: 7.4936
+                  Mean action noise std: 0.45
+--------------------------------------------------------------------------------
+                         Iteration time: 1.49s
+                           Time elapsed: 00:01:33
+                                    ETA: 00:03:48
+
+################################################################################
+[1m                           Learning iteration 58/200                            [0m 
+
+                            Total steps: 181248 
+                       Steps per second: 1864 
+                        Collection time: 1.390s 
+                          Learning time: 0.258s 
+                        Mean value loss: 0.0021
+                    Mean surrogate loss: -0.0210
+                      Mean entropy loss: 7.4776
+                  Mean action noise std: 0.45
+--------------------------------------------------------------------------------
+                         Iteration time: 1.65s
+                           Time elapsed: 00:01:35
+                                    ETA: 00:03:47
+
+################################################################################
+[1m                           Learning iteration 59/200                            [0m 
+
+                            Total steps: 184320 
+                       Steps per second: 2015 
+                        Collection time: 1.247s 
+                          Learning time: 0.277s 
+                        Mean value loss: 0.0019
+                    Mean surrogate loss: -0.0234
+                      Mean entropy loss: 7.4526
+                  Mean action noise std: 0.45
+--------------------------------------------------------------------------------
+                         Iteration time: 1.52s
+                           Time elapsed: 00:01:36
+                                    ETA: 00:03:45
+
+################################################################################
+[1m                           Learning iteration 60/200                            [0m 
+
+                            Total steps: 187392 
+                       Steps per second: 1987 
+                        Collection time: 1.235s 
+                          Learning time: 0.310s 
+                        Mean value loss: 0.0018
+                    Mean surrogate loss: -0.0200
+                      Mean entropy loss: 7.4398
+                  Mean action noise std: 0.45
+--------------------------------------------------------------------------------
+                         Iteration time: 1.55s
+                           Time elapsed: 00:01:38
+                                    ETA: 00:03:43
+
+################################################################################
+[1m                           Learning iteration 61/200                            [0m 
+
+                            Total steps: 190464 
+                       Steps per second: 2084 
+                        Collection time: 1.199s 
+                          Learning time: 0.274s 
+                        Mean value loss: 0.0019
+                    Mean surrogate loss: -0.0189
+                      Mean entropy loss: 7.4267
+                  Mean action noise std: 0.45
+--------------------------------------------------------------------------------
+                         Iteration time: 1.47s
+                           Time elapsed: 00:01:39
+                                    ETA: 00:03:41
+
+################################################################################
+[1m                           Learning iteration 62/200                            [0m 
+
+                            Total steps: 193536 
+                       Steps per second: 1726 
+                        Collection time: 1.517s 
+                          Learning time: 0.263s 
+                        Mean value loss: 0.0017
+                    Mean surrogate loss: -0.0171
+                      Mean entropy loss: 7.4149
+                            Mean reward: -4.24
+                    Mean episode length: 1500.00
+                  Mean action noise std: 0.45
+--------------------------------------------------------------------------------
+                         Iteration time: 1.78s
+                           Time elapsed: 00:01:41
+                                    ETA: 00:03:40
+
+################################################################################
+[1m                           Learning iteration 63/200                            [0m 
+
+                            Total steps: 196608 
+                       Steps per second: 1853 
+                        Collection time: 1.414s 
+                          Learning time: 0.243s 
+                        Mean value loss: 0.0020
+                    Mean surrogate loss: -0.0167
+                      Mean entropy loss: 7.4039
+                            Mean reward: -4.24
+                    Mean episode length: 1500.00
+                  Mean action noise std: 0.45
+--------------------------------------------------------------------------------
+                         Iteration time: 1.66s
+                           Time elapsed: 00:01:43
+                                    ETA: 00:03:39
+
+################################################################################
+[1m                           Learning iteration 64/200                            [0m 
+
+                            Total steps: 199680 
+                       Steps per second: 2109 
+                        Collection time: 1.162s 
+                          Learning time: 0.294s 
+                        Mean value loss: 0.0021
+                    Mean surrogate loss: -0.0214
+                      Mean entropy loss: 7.3878
+                            Mean reward: -4.24
+                    Mean episode length: 1500.00
+                  Mean action noise std: 0.45
+--------------------------------------------------------------------------------
+                         Iteration time: 1.46s
+                           Time elapsed: 00:01:44
+                                    ETA: 00:03:37
+
+################################################################################
+[1m                           Learning iteration 65/200                            [0m 
+
+                            Total steps: 202752 
+                       Steps per second: 1717 
+                        Collection time: 1.498s 
+                          Learning time: 0.291s 
+                        Mean value loss: 0.0021
+                    Mean surrogate loss: -0.0218
+                      Mean entropy loss: 7.3730
+                            Mean reward: -4.24
+                    Mean episode length: 1500.00
+                  Mean action noise std: 0.45
+--------------------------------------------------------------------------------
+                         Iteration time: 1.79s
+                           Time elapsed: 00:01:46
+                                    ETA: 00:03:35
+
+################################################################################
+[1m                           Learning iteration 66/200                            [0m 
+
+                            Total steps: 205824 
+                       Steps per second: 2091 
+                        Collection time: 1.222s 
+                          Learning time: 0.247s 
+                        Mean value loss: 0.0020
+                    Mean surrogate loss: -0.0162
+                      Mean entropy loss: 7.3628
+                            Mean reward: -4.24
+                    Mean episode length: 1500.00
+                  Mean action noise std: 0.45
+--------------------------------------------------------------------------------
+                         Iteration time: 1.47s
+                           Time elapsed: 00:01:47
+                                    ETA: 00:03:34
+
+################################################################################
+[1m                           Learning iteration 67/200                            [0m 
+
+                            Total steps: 208896 
+                       Steps per second: 2019 
+                        Collection time: 1.232s 
+                          Learning time: 0.289s 
+                        Mean value loss: 0.0024
+                    Mean surrogate loss: -0.0189
+                      Mean entropy loss: 7.3525
+                            Mean reward: -4.24
+                    Mean episode length: 1500.00
+                  Mean action noise std: 0.45
+--------------------------------------------------------------------------------
+                         Iteration time: 1.52s
+                           Time elapsed: 00:01:49
+                                    ETA: 00:03:32
+
+################################################################################
+[1m                           Learning iteration 68/200                            [0m 
+
+                            Total steps: 211968 
+                       Steps per second: 1937 
+                        Collection time: 1.302s 
+                          Learning time: 0.284s 
+                        Mean value loss: 0.0019
+                    Mean surrogate loss: -0.0245
+                      Mean entropy loss: 7.3302
+                            Mean reward: -4.24
+                    Mean episode length: 1500.00
+                  Mean action noise std: 0.45
+--------------------------------------------------------------------------------
+                         Iteration time: 1.59s
+                           Time elapsed: 00:01:50
+                                    ETA: 00:03:30
+
+################################################################################
+[1m                           Learning iteration 69/200                            [0m 
+
+                            Total steps: 215040 
+                       Steps per second: 2082 
+                        Collection time: 1.229s 
+                          Learning time: 0.246s 
+                        Mean value loss: 0.0021
+                    Mean surrogate loss: -0.0190
+                      Mean entropy loss: 7.3164
+                            Mean reward: -4.24
+                    Mean episode length: 1500.00
+                  Mean action noise std: 0.44
+--------------------------------------------------------------------------------
+                         Iteration time: 1.48s
+                           Time elapsed: 00:01:52
+                                    ETA: 00:03:28
+
+################################################################################
+[1m                           Learning iteration 70/200                            [0m 
+
+                            Total steps: 218112 
+                       Steps per second: 2206 
+                        Collection time: 1.148s 
+                          Learning time: 0.245s 
+                        Mean value loss: 0.0022
+                    Mean surrogate loss: -0.0218
+                      Mean entropy loss: 7.2974
+                            Mean reward: -4.24
+                    Mean episode length: 1500.00
+                  Mean action noise std: 0.44
+--------------------------------------------------------------------------------
+                         Iteration time: 1.39s
+                           Time elapsed: 00:01:53
+                                    ETA: 00:03:26
+
+################################################################################
+[1m                           Learning iteration 71/200                            [0m 
+
+                            Total steps: 221184 
+                       Steps per second: 1793 
+                        Collection time: 1.440s 
+                          Learning time: 0.273s 
+                        Mean value loss: 0.0022
+                    Mean surrogate loss: -0.0223
+                      Mean entropy loss: 7.2795
+                            Mean reward: -4.24
+                    Mean episode length: 1500.00
+                  Mean action noise std: 0.44
+--------------------------------------------------------------------------------
+                         Iteration time: 1.71s
+                           Time elapsed: 00:01:55
+                                    ETA: 00:03:25
+
+################################################################################
+[1m                           Learning iteration 72/200                            [0m 
+
+                            Total steps: 224256 
+                       Steps per second: 1783 
+                        Collection time: 1.430s 
+                          Learning time: 0.293s 
+                        Mean value loss: 0.0024
+                    Mean surrogate loss: -0.0182
+                      Mean entropy loss: 7.2666
+                            Mean reward: -4.24
+                    Mean episode length: 1500.00
+                  Mean action noise std: 0.44
+--------------------------------------------------------------------------------
+                         Iteration time: 1.72s
+                           Time elapsed: 00:01:57
+                                    ETA: 00:03:23
+
+################################################################################
+[1m                           Learning iteration 73/200                            [0m 
+
+                            Total steps: 227328 
+                       Steps per second: 1884 
+                        Collection time: 1.347s 
+                          Learning time: 0.283s 
+                        Mean value loss: 0.0022
+                    Mean surrogate loss: -0.0195
+                      Mean entropy loss: 7.2549
+                            Mean reward: -4.24
+                    Mean episode length: 1500.00
+                  Mean action noise std: 0.44
+--------------------------------------------------------------------------------
+                         Iteration time: 1.63s
+                           Time elapsed: 00:01:58
+                                    ETA: 00:03:22
+
+################################################################################
+[1m                           Learning iteration 74/200                            [0m 
+
+                            Total steps: 230400 
+                       Steps per second: 2126 
+                        Collection time: 1.163s 
+                          Learning time: 0.282s 
+                        Mean value loss: 0.0020
+                    Mean surrogate loss: -0.0206
+                      Mean entropy loss: 7.2381
+                            Mean reward: -4.24
+                    Mean episode length: 1500.00
+                  Mean action noise std: 0.44
+--------------------------------------------------------------------------------
+                         Iteration time: 1.44s
+                           Time elapsed: 00:02:00
+                                    ETA: 00:03:20
+
+################################################################################
+[1m                           Learning iteration 75/200                            [0m 
+
+                            Total steps: 233472 
+                       Steps per second: 2077 
+                        Collection time: 1.216s 
+                          Learning time: 0.263s 
+                        Mean value loss: 0.0025
+                    Mean surrogate loss: -0.0221
+                      Mean entropy loss: 7.2245
+                            Mean reward: -4.24
+                    Mean episode length: 1500.00
+                  Mean action noise std: 0.44
+--------------------------------------------------------------------------------
+                         Iteration time: 1.48s
+                           Time elapsed: 00:02:01
+                                    ETA: 00:03:18
+
+################################################################################
+[1m                           Learning iteration 76/200                            [0m 
+
+                            Total steps: 236544 
+                       Steps per second: 2177 
+                        Collection time: 1.072s 
+                          Learning time: 0.339s 
+                        Mean value loss: 0.0023
+                    Mean surrogate loss: -0.0192
+                      Mean entropy loss: 7.2141
+                            Mean reward: -4.24
+                    Mean episode length: 1500.00
+                  Mean action noise std: 0.44
+--------------------------------------------------------------------------------
+                         Iteration time: 1.41s
+                           Time elapsed: 00:02:03
+                                    ETA: 00:03:16
+
+################################################################################
+[1m                           Learning iteration 77/200                            [0m 
+
+                            Total steps: 239616 
+                       Steps per second: 1814 
+                        Collection time: 1.419s 
+                          Learning time: 0.274s 
+                        Mean value loss: 0.0032
+                    Mean surrogate loss: -0.0182
+                      Mean entropy loss: 7.2038
+                            Mean reward: -4.24
+                    Mean episode length: 1500.00
+                  Mean action noise std: 0.44
+--------------------------------------------------------------------------------
+                         Iteration time: 1.69s
+                           Time elapsed: 00:02:04
+                                    ETA: 00:03:15
+
+################################################################################
+[1m                           Learning iteration 78/200                            [0m 
+
+                            Total steps: 242688 
+                       Steps per second: 2053 
+                        Collection time: 1.224s 
+                          Learning time: 0.272s 
+                        Mean value loss: 0.0026
+                    Mean surrogate loss: -0.0226
+                      Mean entropy loss: 7.1821
+                            Mean reward: -4.24
+                    Mean episode length: 1500.00
+                  Mean action noise std: 0.44
+--------------------------------------------------------------------------------
+                         Iteration time: 1.50s
+                           Time elapsed: 00:02:06
+                                    ETA: 00:03:13
+
+################################################################################
+[1m                           Learning iteration 79/200                            [0m 
+
+                            Total steps: 245760 
+                       Steps per second: 1789 
+                        Collection time: 1.387s 
+                          Learning time: 0.330s 
+                        Mean value loss: 0.0027
+                    Mean surrogate loss: -0.0182
+                      Mean entropy loss: 7.1702
+                            Mean reward: -4.24
+                    Mean episode length: 1500.00
+                  Mean action noise std: 0.44
+--------------------------------------------------------------------------------
+                         Iteration time: 1.72s
+                           Time elapsed: 00:02:08
+                                    ETA: 00:03:12
+
+################################################################################
+[1m                           Learning iteration 80/200                            [0m 
+
+                            Total steps: 248832 
+                       Steps per second: 1934 
+                        Collection time: 1.319s 
+                          Learning time: 0.269s 
+                        Mean value loss: 0.0028
+                    Mean surrogate loss: -0.0209
+                      Mean entropy loss: 7.1566
+                            Mean reward: -4.24
+                    Mean episode length: 1500.00
+                  Mean action noise std: 0.44
+--------------------------------------------------------------------------------
+                         Iteration time: 1.59s
+                           Time elapsed: 00:02:09
+                                    ETA: 00:03:10
+
+################################################################################
+[1m                           Learning iteration 81/200                            [0m 
+
+                            Total steps: 251904 
+                       Steps per second: 2163 
+                        Collection time: 1.129s 
+                          Learning time: 0.291s 
+                        Mean value loss: 0.0027
+                    Mean surrogate loss: -0.0205
+                      Mean entropy loss: 7.1414
+                            Mean reward: -4.24
+                    Mean episode length: 1500.00
+                  Mean action noise std: 0.44
+--------------------------------------------------------------------------------
+                         Iteration time: 1.42s
+                           Time elapsed: 00:02:11
+                                    ETA: 00:03:08
+
+################################################################################
+[1m                           Learning iteration 82/200                            [0m 
+
+                            Total steps: 254976 
+                       Steps per second: 1957 
+                        Collection time: 1.290s 
+                          Learning time: 0.280s 
+                        Mean value loss: 0.0028
+                    Mean surrogate loss: -0.0200
+                      Mean entropy loss: 7.1276
+                            Mean reward: -4.24
+                    Mean episode length: 1500.00
+                  Mean action noise std: 0.44
+--------------------------------------------------------------------------------
+                         Iteration time: 1.57s
+                           Time elapsed: 00:02:12
+                                    ETA: 00:03:07
+
+################################################################################
+[1m                           Learning iteration 83/200                            [0m 
+
+                            Total steps: 258048 
+                       Steps per second: 2044 
+                        Collection time: 1.249s 
+                          Learning time: 0.254s 
+                        Mean value loss: 0.0023
+                    Mean surrogate loss: -0.0233
+                      Mean entropy loss: 7.1140
+                            Mean reward: -4.24
+                    Mean episode length: 1500.00
+                  Mean action noise std: 0.44
+--------------------------------------------------------------------------------
+                         Iteration time: 1.50s
+                           Time elapsed: 00:02:14
+                                    ETA: 00:03:05
+
+################################################################################
+[1m                           Learning iteration 84/200                            [0m 
+
+                            Total steps: 261120 
+                       Steps per second: 2053 
+                        Collection time: 1.229s 
+                          Learning time: 0.267s 
+                        Mean value loss: 0.0021
+                    Mean surrogate loss: -0.0185
+                      Mean entropy loss: 7.1019
+                            Mean reward: -4.24
+                    Mean episode length: 1500.00
+                  Mean action noise std: 0.44
+--------------------------------------------------------------------------------
+                         Iteration time: 1.50s
+                           Time elapsed: 00:02:15
+                                    ETA: 00:03:03
+
+################################################################################
+[1m                           Learning iteration 85/200                            [0m 
+
+                            Total steps: 264192 
+                       Steps per second: 2052 
+                        Collection time: 1.243s 
+                          Learning time: 0.254s 
+                        Mean value loss: 0.0025
+                    Mean surrogate loss: -0.0147
+                      Mean entropy loss: 7.0930
+                            Mean reward: -4.24
+                    Mean episode length: 1500.00
+                  Mean action noise std: 0.44
+--------------------------------------------------------------------------------
+                         Iteration time: 1.50s
+                           Time elapsed: 00:02:17
+                                    ETA: 00:03:01
+
+################################################################################
+[1m                           Learning iteration 86/200                            [0m 
+
+                            Total steps: 267264 
+                       Steps per second: 1923 
+                        Collection time: 1.320s 
+                          Learning time: 0.278s 
+                        Mean value loss: 0.0022
+                    Mean surrogate loss: -0.0185
+                      Mean entropy loss: 7.0818
+                            Mean reward: -4.24
+                    Mean episode length: 1500.00
+                  Mean action noise std: 0.44
+--------------------------------------------------------------------------------
+                         Iteration time: 1.60s
+                           Time elapsed: 00:02:18
+                                    ETA: 00:03:00
+
+################################################################################
+[1m                           Learning iteration 87/200                            [0m 
+
+                            Total steps: 270336 
+                       Steps per second: 1914 
+                        Collection time: 1.347s 
+                          Learning time: 0.257s 
+                        Mean value loss: 0.0023
+                    Mean surrogate loss: -0.0222
+                      Mean entropy loss: 7.0709
+                            Mean reward: -4.24
+                    Mean episode length: 1500.00
+                  Mean action noise std: 0.44
+--------------------------------------------------------------------------------
+                         Iteration time: 1.60s
+                           Time elapsed: 00:02:20
+                                    ETA: 00:02:58
+
+################################################################################
+[1m                           Learning iteration 88/200                            [0m 
+
+                            Total steps: 273408 
+                       Steps per second: 1935 
+                        Collection time: 1.308s 
+                          Learning time: 0.280s 
+                        Mean value loss: 0.0026
+                    Mean surrogate loss: -0.0194
+                      Mean entropy loss: 7.0527
+                            Mean reward: -4.24
+                    Mean episode length: 1500.00
+                  Mean action noise std: 0.44
+--------------------------------------------------------------------------------
+                         Iteration time: 1.59s
+                           Time elapsed: 00:02:21
+                                    ETA: 00:02:57
+
+################################################################################
+[1m                           Learning iteration 89/200                            [0m 
+
+                            Total steps: 276480 
+                       Steps per second: 1932 
+                        Collection time: 1.327s 
+                          Learning time: 0.262s 
+                        Mean value loss: 0.0025
+                    Mean surrogate loss: -0.0220
+                      Mean entropy loss: 7.0432
+                            Mean reward: -4.24
+                    Mean episode length: 1500.00
+                  Mean action noise std: 0.44
+--------------------------------------------------------------------------------
+                         Iteration time: 1.59s
+                           Time elapsed: 00:02:23
+                                    ETA: 00:02:55
+
+################################################################################
+[1m                           Learning iteration 90/200                            [0m 
+
+                            Total steps: 279552 
+                       Steps per second: 2179 
+                        Collection time: 1.151s 
+                          Learning time: 0.258s 
+                        Mean value loss: 0.0027
+                    Mean surrogate loss: -0.0175
+                      Mean entropy loss: 7.0330
+                            Mean reward: -4.24
+                    Mean episode length: 1500.00
+                  Mean action noise std: 0.43
+--------------------------------------------------------------------------------
+                         Iteration time: 1.41s
+                           Time elapsed: 00:02:24
+                                    ETA: 00:02:53
+
+################################################################################
+[1m                           Learning iteration 91/200                            [0m 
+
+                            Total steps: 282624 
+                       Steps per second: 2071 
+                        Collection time: 1.210s 
+                          Learning time: 0.274s 
+                        Mean value loss: 0.0030
+                    Mean surrogate loss: -0.0154
+                      Mean entropy loss: 7.0231
+                            Mean reward: -4.24
+                    Mean episode length: 1500.00
+                  Mean action noise std: 0.43
+--------------------------------------------------------------------------------
+                         Iteration time: 1.48s
+                           Time elapsed: 00:02:26
+                                    ETA: 00:02:51
+
+################################################################################
+[1m                           Learning iteration 92/200                            [0m 
+
+                            Total steps: 285696 
+                       Steps per second: 1860 
+                        Collection time: 1.353s 
+                          Learning time: 0.298s 
+                        Mean value loss: 0.0031
+                    Mean surrogate loss: -0.0170
+                      Mean entropy loss: 7.0143
+                            Mean reward: -4.24
+                    Mean episode length: 1500.00
+                  Mean action noise std: 0.43
+--------------------------------------------------------------------------------
+                         Iteration time: 1.65s
+                           Time elapsed: 00:02:28
+                                    ETA: 00:02:50
+
+################################################################################
+[1m                           Learning iteration 93/200                            [0m 
+
+                            Total steps: 288768 
+                       Steps per second: 1907 
+                        Collection time: 1.304s 
+                          Learning time: 0.307s 
+                        Mean value loss: 0.0030
+                    Mean surrogate loss: -0.0180
+                      Mean entropy loss: 7.0038
+                            Mean reward: -4.24
+                    Mean episode length: 1500.00
+                  Mean action noise std: 0.43
+--------------------------------------------------------------------------------
+                         Iteration time: 1.61s
+                           Time elapsed: 00:02:29
+                                    ETA: 00:02:48
+
+################################################################################
+[1m                           Learning iteration 94/200                            [0m 
+
+                            Total steps: 291840 
+                       Steps per second: 1824 
+                        Collection time: 1.385s 
+                          Learning time: 0.299s 
+                        Mean value loss: 0.0031
+                    Mean surrogate loss: -0.0262
+                      Mean entropy loss: 6.9790
+                            Mean reward: -4.24
+                    Mean episode length: 1500.00
+                  Mean action noise std: 0.43
+--------------------------------------------------------------------------------
+                         Iteration time: 1.68s
+                           Time elapsed: 00:02:31
+                                    ETA: 00:02:47
+
+################################################################################
+[1m                           Learning iteration 95/200                            [0m 
+
+                            Total steps: 294912 
+                       Steps per second: 2103 
+                        Collection time: 1.276s 
+                          Learning time: 0.184s 
+                        Mean value loss: 0.0029
+                    Mean surrogate loss: -0.0163
+                      Mean entropy loss: 6.9701
+                            Mean reward: -4.24
+                    Mean episode length: 1500.00
+                  Mean action noise std: 0.43
+--------------------------------------------------------------------------------
+                         Iteration time: 1.46s
+                           Time elapsed: 00:02:32
+                                    ETA: 00:02:45
+
+################################################################################
+[1m                           Learning iteration 96/200                            [0m 
+
+                            Total steps: 297984 
+                       Steps per second: 1729 
+                        Collection time: 1.503s 
+                          Learning time: 0.273s 
+                        Mean value loss: 0.0028
+                    Mean surrogate loss: -0.0149
+                      Mean entropy loss: 6.9627
+                            Mean reward: -4.24
+                    Mean episode length: 1500.00
+                  Mean action noise std: 0.43
+--------------------------------------------------------------------------------
+                         Iteration time: 1.78s
+                           Time elapsed: 00:02:34
+                                    ETA: 00:02:44
+
+################################################################################
+[1m                           Learning iteration 97/200                            [0m 
+
+                            Total steps: 301056 
+                       Steps per second: 1796 
+                        Collection time: 1.429s 
+                          Learning time: 0.281s 
+                        Mean value loss: 0.0028
+                    Mean surrogate loss: -0.0128
+                      Mean entropy loss: 6.9555
+                            Mean reward: -4.24
+                    Mean episode length: 1500.00
+                  Mean action noise std: 0.43
+--------------------------------------------------------------------------------
+                         Iteration time: 1.71s
+                           Time elapsed: 00:02:36
+                                    ETA: 00:02:42
+
+################################################################################
+[1m                           Learning iteration 98/200                            [0m 
+
+                            Total steps: 304128 
+                       Steps per second: 1914 
+                        Collection time: 1.314s 
+                          Learning time: 0.290s 
+                        Mean value loss: 0.0027
+                    Mean surrogate loss: -0.0121
+                      Mean entropy loss: 6.9490
+                            Mean reward: -4.24
+                    Mean episode length: 1500.00
+                  Mean action noise std: 0.43
+--------------------------------------------------------------------------------
+                         Iteration time: 1.60s
+                           Time elapsed: 00:02:37
+                                    ETA: 00:02:41
+
+################################################################################
+[1m                           Learning iteration 99/200                            [0m 
+
+                            Total steps: 307200 
+                       Steps per second: 1927 
+                        Collection time: 1.319s 
+                          Learning time: 0.274s 
+                        Mean value loss: 0.0036
+                    Mean surrogate loss: -0.0138
+                      Mean entropy loss: 6.9435
+                            Mean reward: -4.24
+                    Mean episode length: 1500.00
+                  Mean action noise std: 0.43
+--------------------------------------------------------------------------------
+                         Iteration time: 1.59s
+                           Time elapsed: 00:02:39
+                                    ETA: 00:02:39
+
+################################################################################
+[1m                           Learning iteration 100/200                           [0m 
+
+                            Total steps: 310272 
+                       Steps per second: 1826 
+                        Collection time: 1.337s 
+                          Learning time: 0.346s 
+                        Mean value loss: 0.0038
+                    Mean surrogate loss: -0.0116
+                      Mean entropy loss: 6.9388
+                            Mean reward: -4.24
+                    Mean episode length: 1500.00
+                  Mean action noise std: 0.43
+--------------------------------------------------------------------------------
+                         Iteration time: 1.68s
+                           Time elapsed: 00:02:41
+                                    ETA: 00:02:38
+
+################################################################################
+[1m                           Learning iteration 101/200                           [0m 
+
+                            Total steps: 313344 
+                       Steps per second: 1947 
+                        Collection time: 1.301s 
+                          Learning time: 0.276s 
+                        Mean value loss: 0.0048
+                    Mean surrogate loss: -0.0148
+                      Mean entropy loss: 6.9344
+                            Mean reward: -4.24
+                    Mean episode length: 1500.00
+                  Mean action noise std: 0.43
+--------------------------------------------------------------------------------
+                         Iteration time: 1.58s
+                           Time elapsed: 00:02:42
+                                    ETA: 00:02:36
+
+################################################################################
+[1m                           Learning iteration 102/200                           [0m 
+
+                            Total steps: 316416 
+                       Steps per second: 1910 
+                        Collection time: 1.331s 
+                          Learning time: 0.276s 
+                        Mean value loss: 0.0071
+                    Mean surrogate loss: -0.0160
+                      Mean entropy loss: 6.9267
+                            Mean reward: -4.24
+                    Mean episode length: 1500.00
+                  Mean action noise std: 0.43
+--------------------------------------------------------------------------------
+                         Iteration time: 1.61s
+                           Time elapsed: 00:02:44
+                                    ETA: 00:02:34
+
+################################################################################
+[1m                           Learning iteration 103/200                           [0m 
+
+                            Total steps: 319488 
+                       Steps per second: 1678 
+                        Collection time: 1.521s 
+                          Learning time: 0.309s 
+                        Mean value loss: 0.0052
+                    Mean surrogate loss: -0.0174
+                      Mean entropy loss: 6.9198
+                            Mean reward: -4.24
+                    Mean episode length: 1500.00
+                  Mean action noise std: 0.43
+--------------------------------------------------------------------------------
+                         Iteration time: 1.83s
+                           Time elapsed: 00:02:46
+                                    ETA: 00:02:33
+
+################################################################################
+[1m                           Learning iteration 104/200                           [0m 
+
+                            Total steps: 322560 
+                       Steps per second: 1782 
+                        Collection time: 1.380s 
+                          Learning time: 0.344s 
+                        Mean value loss: 0.0061
+                    Mean surrogate loss: -0.0184
+                      Mean entropy loss: 6.9114
+                            Mean reward: -4.24
+                    Mean episode length: 1500.00
+                  Mean action noise std: 0.43
+--------------------------------------------------------------------------------
+                         Iteration time: 1.72s
+                           Time elapsed: 00:02:47
+                                    ETA: 00:02:31
+
+################################################################################
+[1m                           Learning iteration 105/200                           [0m 
+
+                            Total steps: 325632 
+                       Steps per second: 1905 
+                        Collection time: 1.332s 
+                          Learning time: 0.280s 
+                        Mean value loss: 0.0057
+                    Mean surrogate loss: -0.0087
+                      Mean entropy loss: 6.9068
+                            Mean reward: -4.24
+                    Mean episode length: 1500.00
+                  Mean action noise std: 0.43
+--------------------------------------------------------------------------------
+                         Iteration time: 1.61s
+                           Time elapsed: 00:02:49
+                                    ETA: 00:02:30
+
+################################################################################
+[1m                           Learning iteration 106/200                           [0m 
+
+                            Total steps: 328704 
+                       Steps per second: 2042 
+                        Collection time: 1.241s 
+                          Learning time: 0.263s 
+                        Mean value loss: 0.0054
+                    Mean surrogate loss: -0.0122
+                      Mean entropy loss: 6.9023
+                            Mean reward: -4.24
+                    Mean episode length: 1500.00
+                  Mean action noise std: 0.43
+--------------------------------------------------------------------------------
+                         Iteration time: 1.50s
+                           Time elapsed: 00:02:51
+                                    ETA: 00:02:28
+
+################################################################################
+[1m                           Learning iteration 107/200                           [0m 
+
+                            Total steps: 331776 
+                       Steps per second: 1706 
+                        Collection time: 1.540s 
+                          Learning time: 0.261s 
+                        Mean value loss: 0.0047
+                    Mean surrogate loss: -0.0175
+                      Mean entropy loss: 6.8969
+                            Mean reward: -4.24
+                    Mean episode length: 1500.00
+                  Mean action noise std: 0.43
+--------------------------------------------------------------------------------
+                         Iteration time: 1.80s
+                           Time elapsed: 00:02:52
+                                    ETA: 00:02:27
+
+################################################################################
+[1m                           Learning iteration 108/200                           [0m 
+
+                            Total steps: 334848 
+                       Steps per second: 2023 
+                        Collection time: 1.219s 
+                          Learning time: 0.299s 
+                        Mean value loss: 0.0048
+                    Mean surrogate loss: -0.0158
+                      Mean entropy loss: 6.8926
+                            Mean reward: -4.24
+                    Mean episode length: 1500.00
+                  Mean action noise std: 0.43
+--------------------------------------------------------------------------------
+                         Iteration time: 1.52s
+                           Time elapsed: 00:02:54
+                                    ETA: 00:02:25
+
+################################################################################
+[1m                           Learning iteration 109/200                           [0m 
+
+                            Total steps: 337920 
+                       Steps per second: 1807 
+                        Collection time: 1.410s 
+                          Learning time: 0.290s 
+                        Mean value loss: 0.0046
+                    Mean surrogate loss: -0.0143
+                      Mean entropy loss: 6.8866
+                            Mean reward: -4.24
+                    Mean episode length: 1500.00
+                  Mean action noise std: 0.43
+--------------------------------------------------------------------------------
+                         Iteration time: 1.70s
+                           Time elapsed: 00:02:56
+                                    ETA: 00:02:24
+
+################################################################################
+[1m                           Learning iteration 110/200                           [0m 
+
+                            Total steps: 340992 
+                       Steps per second: 1931 
+                        Collection time: 1.304s 
+                          Learning time: 0.286s 
+                        Mean value loss: 0.0053
+                    Mean surrogate loss: -0.0162
+                      Mean entropy loss: 6.8802
+                            Mean reward: -4.24
+                    Mean episode length: 1500.00
+                  Mean action noise std: 0.43
+--------------------------------------------------------------------------------
+                         Iteration time: 1.59s
+                           Time elapsed: 00:02:57
+                                    ETA: 00:02:22
+
+################################################################################
+[1m                           Learning iteration 111/200                           [0m 
+
+                            Total steps: 344064 
+                       Steps per second: 2215 
+                        Collection time: 1.196s 
+                          Learning time: 0.190s 
+                        Mean value loss: 0.0052
+                    Mean surrogate loss: -0.0185
+                      Mean entropy loss: 6.8676
+                            Mean reward: -4.24
+                    Mean episode length: 1500.00
+                  Mean action noise std: 0.43
+--------------------------------------------------------------------------------
+                         Iteration time: 1.39s
+                           Time elapsed: 00:02:59
+                                    ETA: 00:02:20
+
+################################################################################
+[1m                           Learning iteration 112/200                           [0m 
+
+                            Total steps: 347136 
+                       Steps per second: 1971 
+                        Collection time: 1.296s 
+                          Learning time: 0.262s 
+                        Mean value loss: 0.0037
+                    Mean surrogate loss: -0.0169
+                      Mean entropy loss: 6.8596
+                            Mean reward: -4.24
+                    Mean episode length: 1500.00
+                  Mean action noise std: 0.43
+--------------------------------------------------------------------------------
+                         Iteration time: 1.56s
+                           Time elapsed: 00:03:00
+                                    ETA: 00:02:19
+
+################################################################################
+[1m                           Learning iteration 113/200                           [0m 
+
+                            Total steps: 350208 
+                       Steps per second: 1842 
+                        Collection time: 1.366s 
+                          Learning time: 0.302s 
+                        Mean value loss: 0.0069
+                    Mean surrogate loss: -0.0177
+                      Mean entropy loss: 6.8527
+                            Mean reward: -4.24
+                    Mean episode length: 1500.00
+                  Mean action noise std: 0.43
+--------------------------------------------------------------------------------
+                         Iteration time: 1.67s
+                           Time elapsed: 00:03:02
+                                    ETA: 00:02:17
+
+################################################################################
+[1m                           Learning iteration 114/200                           [0m 
+
+                            Total steps: 353280 
+                       Steps per second: 1826 
+                        Collection time: 1.379s 
+                          Learning time: 0.303s 
+                        Mean value loss: 0.0074
+                    Mean surrogate loss: -0.0127
+                      Mean entropy loss: 6.8494
+                            Mean reward: -4.24
+                    Mean episode length: 1500.00
+                  Mean action noise std: 0.43
+--------------------------------------------------------------------------------
+                         Iteration time: 1.68s
+                           Time elapsed: 00:03:03
+                                    ETA: 00:02:15
+
+################################################################################
+[1m                           Learning iteration 115/200                           [0m 
+
+                            Total steps: 356352 
+                       Steps per second: 1761 
+                        Collection time: 1.477s 
+                          Learning time: 0.267s 
+                        Mean value loss: 0.0077
+                    Mean surrogate loss: -0.0173
+                      Mean entropy loss: 6.8466
+                            Mean reward: -4.24
+                    Mean episode length: 1500.00
+                  Mean action noise std: 0.43
+--------------------------------------------------------------------------------
+                         Iteration time: 1.74s
+                           Time elapsed: 00:03:05
+                                    ETA: 00:02:14
+
+################################################################################
+[1m                           Learning iteration 116/200                           [0m 
+
+                            Total steps: 359424 
+                       Steps per second: 1943 
+                        Collection time: 1.336s 
+                          Learning time: 0.244s 
+                        Mean value loss: 0.0054
+                    Mean surrogate loss: -0.0182
+                      Mean entropy loss: 6.8410
+                            Mean reward: -4.24
+                    Mean episode length: 1500.00
+                  Mean action noise std: 0.43
+--------------------------------------------------------------------------------
+                         Iteration time: 1.58s
+                           Time elapsed: 00:03:07
+                                    ETA: 00:02:12
+
+################################################################################
+[1m                           Learning iteration 117/200                           [0m 
+
+                            Total steps: 362496 
+                       Steps per second: 2166 
+                        Collection time: 1.167s 
+                          Learning time: 0.251s 
+                        Mean value loss: 0.0048
+                    Mean surrogate loss: -0.0204
+                      Mean entropy loss: 6.8324
+                            Mean reward: -4.24
+                    Mean episode length: 1500.00
+                  Mean action noise std: 0.43
+--------------------------------------------------------------------------------
+                         Iteration time: 1.42s
+                           Time elapsed: 00:03:08
+                                    ETA: 00:02:11
+
+################################################################################
+[1m                           Learning iteration 118/200                           [0m 
+
+                            Total steps: 365568 
+                       Steps per second: 2031 
+                        Collection time: 1.247s 
+                          Learning time: 0.265s 
+                        Mean value loss: 0.0046
+                    Mean surrogate loss: -0.0229
+                      Mean entropy loss: 6.8221
+                            Mean reward: -4.24
+                    Mean episode length: 1500.00
+                  Mean action noise std: 0.43
+--------------------------------------------------------------------------------
+                         Iteration time: 1.51s
+                           Time elapsed: 00:03:10
+                                    ETA: 00:02:09
+
+################################################################################
+[1m                           Learning iteration 119/200                           [0m 
+
+                            Total steps: 368640 
+                       Steps per second: 1790 
+                        Collection time: 1.430s 
+                          Learning time: 0.286s 
+                        Mean value loss: 0.0038
+                    Mean surrogate loss: -0.0194
+                      Mean entropy loss: 6.8164
+                            Mean reward: -4.24
+                    Mean episode length: 1500.00
+                  Mean action noise std: 0.43
+--------------------------------------------------------------------------------
+                         Iteration time: 1.72s
+                           Time elapsed: 00:03:11
+                                    ETA: 00:02:07
+
+################################################################################
+[1m                           Learning iteration 120/200                           [0m 
+
+                            Total steps: 371712 
+                       Steps per second: 1945 
+                        Collection time: 1.237s 
+                          Learning time: 0.342s 
+                        Mean value loss: 0.0036
+                    Mean surrogate loss: -0.0165
+                      Mean entropy loss: 6.8099
+                            Mean reward: -4.24
+                    Mean episode length: 1500.00
+                  Mean action noise std: 0.43
+--------------------------------------------------------------------------------
+                         Iteration time: 1.58s
+                           Time elapsed: 00:03:13
+                                    ETA: 00:02:06
+
+################################################################################
+[1m                           Learning iteration 121/200                           [0m 
+
+                            Total steps: 374784 
+                       Steps per second: 1928 
+                        Collection time: 1.263s 
+                          Learning time: 0.331s 
+                        Mean value loss: 0.0033
+                    Mean surrogate loss: -0.0215
+                      Mean entropy loss: 6.7979
+                            Mean reward: -4.24
+                    Mean episode length: 1500.00
+                  Mean action noise std: 0.43
+--------------------------------------------------------------------------------
+                         Iteration time: 1.59s
+                           Time elapsed: 00:03:15
+                                    ETA: 00:02:04
+
+################################################################################
+[1m                           Learning iteration 122/200                           [0m 
+
+                            Total steps: 377856 
+                       Steps per second: 2015 
+                        Collection time: 1.237s 
+                          Learning time: 0.287s 
+                        Mean value loss: 0.0029
+                    Mean surrogate loss: -0.0162
+                      Mean entropy loss: 6.7898
+                            Mean reward: -4.24
+                    Mean episode length: 1500.00
+                  Mean action noise std: 0.43
+--------------------------------------------------------------------------------
+                         Iteration time: 1.52s
+                           Time elapsed: 00:03:16
+                                    ETA: 00:02:03
+
+################################################################################
+[1m                           Learning iteration 123/200                           [0m 
+
+                            Total steps: 380928 
+                       Steps per second: 1948 
+                        Collection time: 1.287s 
+                          Learning time: 0.290s 
+                        Mean value loss: 0.0033
+                    Mean surrogate loss: -0.0186
+                      Mean entropy loss: 6.7803
+                            Mean reward: -4.24
+                    Mean episode length: 1500.00
+                  Mean action noise std: 0.43
+--------------------------------------------------------------------------------
+                         Iteration time: 1.58s
+                           Time elapsed: 00:03:18
+                                    ETA: 00:02:01
+
+################################################################################
+[1m                           Learning iteration 124/200                           [0m 
+
+                            Total steps: 384000 
+                       Steps per second: 1936 
+                        Collection time: 1.306s 
+                          Learning time: 0.280s 
+                        Mean value loss: 0.0029
+                    Mean surrogate loss: -0.0172
+                      Mean entropy loss: 6.7703
+                            Mean reward: 14.38
+                    Mean episode length: 1500.00
+                  Mean action noise std: 0.43
+--------------------------------------------------------------------------------
+                         Iteration time: 1.59s
+                           Time elapsed: 00:03:19
+                                    ETA: 00:01:59
+
+################################################################################
+[1m                           Learning iteration 125/200                           [0m 
+
+                            Total steps: 387072 
+                       Steps per second: 2000 
+                        Collection time: 1.247s 
+                          Learning time: 0.289s 
+                        Mean value loss: 0.0031
+                    Mean surrogate loss: -0.0181
+                      Mean entropy loss: 6.7620
+                            Mean reward: 14.38
+                    Mean episode length: 1500.00
+                  Mean action noise std: 0.43
+--------------------------------------------------------------------------------
+                         Iteration time: 1.54s
+                           Time elapsed: 00:03:21
+                                    ETA: 00:01:58
+
+################################################################################
+[1m                           Learning iteration 126/200                           [0m 
+
+                            Total steps: 390144 
+                       Steps per second: 2116 
+                        Collection time: 1.176s 
+                          Learning time: 0.275s 
+                        Mean value loss: 0.0037
+                    Mean surrogate loss: -0.0173
+                      Mean entropy loss: 6.7564
+                            Mean reward: 14.38
+                    Mean episode length: 1500.00
+                  Mean action noise std: 0.42
+--------------------------------------------------------------------------------
+                         Iteration time: 1.45s
+                           Time elapsed: 00:03:22
+                                    ETA: 00:01:56
+
+################################################################################
+[1m                           Learning iteration 127/200                           [0m 
+
+                            Total steps: 393216 
+                       Steps per second: 2042 
+                        Collection time: 1.231s 
+                          Learning time: 0.273s 
+                        Mean value loss: 0.0025
+                    Mean surrogate loss: -0.0129
+                      Mean entropy loss: 6.7506
+                            Mean reward: 14.38
+                    Mean episode length: 1500.00
+                  Mean action noise std: 0.42
+--------------------------------------------------------------------------------
+                         Iteration time: 1.50s
+                           Time elapsed: 00:03:24
+                                    ETA: 00:01:54
+
+################################################################################
+[1m                           Learning iteration 128/200                           [0m 
+
+                            Total steps: 396288 
+                       Steps per second: 1838 
+                        Collection time: 1.347s 
+                          Learning time: 0.323s 
+                        Mean value loss: 0.0029
+                    Mean surrogate loss: -0.0136
+                      Mean entropy loss: 6.7461
+                            Mean reward: 14.38
+                    Mean episode length: 1500.00
+                  Mean action noise std: 0.42
+--------------------------------------------------------------------------------
+                         Iteration time: 1.67s
+                           Time elapsed: 00:03:25
+                                    ETA: 00:01:53
+
+################################################################################
+[1m                           Learning iteration 129/200                           [0m 
+
+                            Total steps: 399360 
+                       Steps per second: 1944 
+                        Collection time: 1.282s 
+                          Learning time: 0.298s 
+                        Mean value loss: 0.0029
+                    Mean surrogate loss: -0.0133
+                      Mean entropy loss: 6.7398
+                            Mean reward: 14.38
+                    Mean episode length: 1500.00
+                  Mean action noise std: 0.42
+--------------------------------------------------------------------------------
+                         Iteration time: 1.58s
+                           Time elapsed: 00:03:27
+                                    ETA: 00:01:51
+
+################################################################################
+[1m                           Learning iteration 130/200                           [0m 
+
+                            Total steps: 402432 
+                       Steps per second: 2140 
+                        Collection time: 1.172s 
+                          Learning time: 0.263s 
+                        Mean value loss: 0.0028
+                    Mean surrogate loss: -0.0222
+                      Mean entropy loss: 6.7203
+                            Mean reward: 14.38
+                    Mean episode length: 1500.00
+                  Mean action noise std: 0.42
+--------------------------------------------------------------------------------
+                         Iteration time: 1.44s
+                           Time elapsed: 00:03:28
+                                    ETA: 00:01:50
+
+################################################################################
+[1m                           Learning iteration 131/200                           [0m 
+
+                            Total steps: 405504 
+                       Steps per second: 2068 
+                        Collection time: 1.160s 
+                          Learning time: 0.325s 
+                        Mean value loss: 0.0028
+                    Mean surrogate loss: -0.0200
+                      Mean entropy loss: 6.7021
+                            Mean reward: 14.38
+                    Mean episode length: 1500.00
+                  Mean action noise std: 0.42
+--------------------------------------------------------------------------------
+                         Iteration time: 1.48s
+                           Time elapsed: 00:03:30
+                                    ETA: 00:01:48
+
+################################################################################
+[1m                           Learning iteration 132/200                           [0m 
+
+                            Total steps: 408576 
+                       Steps per second: 1922 
+                        Collection time: 1.340s 
+                          Learning time: 0.258s 
+                        Mean value loss: 0.0030
+                    Mean surrogate loss: -0.0175
+                      Mean entropy loss: 6.6917
+                            Mean reward: 14.38
+                    Mean episode length: 1500.00
+                  Mean action noise std: 0.42
+--------------------------------------------------------------------------------
+                         Iteration time: 1.60s
+                           Time elapsed: 00:03:32
+                                    ETA: 00:01:46
+
+################################################################################
+[1m                           Learning iteration 133/200                           [0m 
+
+                            Total steps: 411648 
+                       Steps per second: 1994 
+                        Collection time: 1.251s 
+                          Learning time: 0.289s 
+                        Mean value loss: 0.0027
+                    Mean surrogate loss: -0.0195
+                      Mean entropy loss: 6.6791
+                            Mean reward: 14.38
+                    Mean episode length: 1500.00
+                  Mean action noise std: 0.42
+--------------------------------------------------------------------------------
+                         Iteration time: 1.54s
+                           Time elapsed: 00:03:33
+                                    ETA: 00:01:45
+
+################################################################################
+[1m                           Learning iteration 134/200                           [0m 
+
+                            Total steps: 414720 
+                       Steps per second: 1793 
+                        Collection time: 1.417s 
+                          Learning time: 0.295s 
+                        Mean value loss: 0.0026
+                    Mean surrogate loss: -0.0221
+                      Mean entropy loss: 6.6607
+                            Mean reward: 14.38
+                    Mean episode length: 1500.00
+                  Mean action noise std: 0.42
+--------------------------------------------------------------------------------
+                         Iteration time: 1.71s
+                           Time elapsed: 00:03:35
+                                    ETA: 00:01:43
+
+################################################################################
+[1m                           Learning iteration 135/200                           [0m 
+
+                            Total steps: 417792 
+                       Steps per second: 2053 
+                        Collection time: 1.193s 
+                          Learning time: 0.303s 
+                        Mean value loss: 0.0023
+                    Mean surrogate loss: -0.0227
+                      Mean entropy loss: 6.6422
+                            Mean reward: 14.38
+                    Mean episode length: 1500.00
+                  Mean action noise std: 0.42
+--------------------------------------------------------------------------------
+                         Iteration time: 1.50s
+                           Time elapsed: 00:03:36
+                                    ETA: 00:01:42
+
+################################################################################
+[1m                           Learning iteration 136/200                           [0m 
+
+                            Total steps: 420864 
+                       Steps per second: 1970 
+                        Collection time: 1.279s 
+                          Learning time: 0.280s 
+                        Mean value loss: 0.0021
+                    Mean surrogate loss: -0.0223
+                      Mean entropy loss: 6.6232
+                            Mean reward: 14.38
+                    Mean episode length: 1500.00
+                  Mean action noise std: 0.42
+--------------------------------------------------------------------------------
+                         Iteration time: 1.56s
+                           Time elapsed: 00:03:38
+                                    ETA: 00:01:40
+
+################################################################################
+[1m                           Learning iteration 137/200                           [0m 
+
+                            Total steps: 423936 
+                       Steps per second: 1808 
+                        Collection time: 1.420s 
+                          Learning time: 0.279s 
+                        Mean value loss: 0.0022
+                    Mean surrogate loss: -0.0128
+                      Mean entropy loss: 6.6132
+                            Mean reward: 14.38
+                    Mean episode length: 1500.00
+                  Mean action noise std: 0.42
+--------------------------------------------------------------------------------
+                         Iteration time: 1.70s
+                           Time elapsed: 00:03:40
+                                    ETA: 00:01:38
+
+################################################################################
+[1m                           Learning iteration 138/200                           [0m 
+
+                            Total steps: 427008 
+                       Steps per second: 2243 
+                        Collection time: 1.117s 
+                          Learning time: 0.252s 
+                        Mean value loss: 0.0025
+                    Mean surrogate loss: -0.0135
+                      Mean entropy loss: 6.6062
+                            Mean reward: 14.38
+                    Mean episode length: 1500.00
+                  Mean action noise std: 0.42
+--------------------------------------------------------------------------------
+                         Iteration time: 1.37s
+                           Time elapsed: 00:03:41
+                                    ETA: 00:01:37
+
+################################################################################
+[1m                           Learning iteration 139/200                           [0m 
+
+                            Total steps: 430080 
+                       Steps per second: 2196 
+                        Collection time: 1.132s 
+                          Learning time: 0.266s 
+                        Mean value loss: 0.0026
+                    Mean surrogate loss: -0.0137
+                      Mean entropy loss: 6.5986
+                            Mean reward: 14.38
+                    Mean episode length: 1500.00
+                  Mean action noise std: 0.42
+--------------------------------------------------------------------------------
+                         Iteration time: 1.40s
+                           Time elapsed: 00:03:42
+                                    ETA: 00:01:35
+
+################################################################################
+[1m                           Learning iteration 140/200                           [0m 
+
+                            Total steps: 433152 
+                       Steps per second: 2075 
+                        Collection time: 1.242s 
+                          Learning time: 0.238s 
+                        Mean value loss: 0.0032
+                    Mean surrogate loss: -0.0089
+                      Mean entropy loss: 6.5900
+                            Mean reward: 14.38
+                    Mean episode length: 1500.00
+                  Mean action noise std: 0.42
+--------------------------------------------------------------------------------
+                         Iteration time: 1.48s
+                           Time elapsed: 00:03:44
+                                    ETA: 00:01:33
+
+################################################################################
+[1m                           Learning iteration 141/200                           [0m 
+
+                            Total steps: 436224 
+                       Steps per second: 2066 
+                        Collection time: 1.264s 
+                          Learning time: 0.222s 
+                        Mean value loss: 0.0038
+                    Mean surrogate loss: -0.0124
+                      Mean entropy loss: 6.5839
+                            Mean reward: 14.38
+                    Mean episode length: 1500.00
+                  Mean action noise std: 0.42
+--------------------------------------------------------------------------------
+                         Iteration time: 1.49s
+                           Time elapsed: 00:03:45
+                                    ETA: 00:01:32
+
+################################################################################
+[1m                           Learning iteration 142/200                           [0m 
+
+                            Total steps: 439296 
+                       Steps per second: 2112 
+                        Collection time: 1.170s 
+                          Learning time: 0.284s 
+                        Mean value loss: 0.0053
+                    Mean surrogate loss: -0.0160
+                      Mean entropy loss: 6.5777
+                            Mean reward: 14.38
+                    Mean episode length: 1500.00
+                  Mean action noise std: 0.42
+--------------------------------------------------------------------------------
+                         Iteration time: 1.45s
+                           Time elapsed: 00:03:47
+                                    ETA: 00:01:30
+
+################################################################################
+[1m                           Learning iteration 143/200                           [0m 
+
+                            Total steps: 442368 
+                       Steps per second: 1915 
+                        Collection time: 1.336s 
+                          Learning time: 0.268s 
+                        Mean value loss: 0.0062
+                    Mean surrogate loss: -0.0145
+                      Mean entropy loss: 6.5709
+                            Mean reward: 14.38
+                    Mean episode length: 1500.00
+                  Mean action noise std: 0.42
+--------------------------------------------------------------------------------
+                         Iteration time: 1.60s
+                           Time elapsed: 00:03:48
+                                    ETA: 00:01:28
+
+################################################################################
+[1m                           Learning iteration 144/200                           [0m 
+
+                            Total steps: 445440 
+                       Steps per second: 2046 
+                        Collection time: 1.199s 
+                          Learning time: 0.302s 
+                        Mean value loss: 0.0066
+                    Mean surrogate loss: -0.0225
+                      Mean entropy loss: 6.5583
+                            Mean reward: 14.38
+                    Mean episode length: 1500.00
+                  Mean action noise std: 0.42
+--------------------------------------------------------------------------------
+                         Iteration time: 1.50s
+                           Time elapsed: 00:03:50
+                                    ETA: 00:01:27
+
+################################################################################
+[1m                           Learning iteration 145/200                           [0m 
+
+                            Total steps: 448512 
+                       Steps per second: 1861 
+                        Collection time: 1.321s 
+                          Learning time: 0.329s 
+                        Mean value loss: 0.0069
+                    Mean surrogate loss: -0.0176
+                      Mean entropy loss: 6.5523
+                            Mean reward: 14.38
+                    Mean episode length: 1500.00
+                  Mean action noise std: 0.42
+--------------------------------------------------------------------------------
+                         Iteration time: 1.65s
+                           Time elapsed: 00:03:51
+                                    ETA: 00:01:25
+
+################################################################################
+[1m                           Learning iteration 146/200                           [0m 
+
+                            Total steps: 451584 
+                       Steps per second: 2137 
+                        Collection time: 1.148s 
+                          Learning time: 0.289s 
+                        Mean value loss: 0.0062
+                    Mean surrogate loss: -0.0197
+                      Mean entropy loss: 6.5440
+                            Mean reward: 14.38
+                    Mean episode length: 1500.00
+                  Mean action noise std: 0.42
+--------------------------------------------------------------------------------
+                         Iteration time: 1.44s
+                           Time elapsed: 00:03:53
+                                    ETA: 00:01:24
+
+################################################################################
+[1m                           Learning iteration 147/200                           [0m 
+
+                            Total steps: 454656 
+                       Steps per second: 1829 
+                        Collection time: 1.396s 
+                          Learning time: 0.283s 
+                        Mean value loss: 0.0070
+                    Mean surrogate loss: -0.0208
+                      Mean entropy loss: 6.5369
+                            Mean reward: 14.38
+                    Mean episode length: 1500.00
+                  Mean action noise std: 0.42
+--------------------------------------------------------------------------------
+                         Iteration time: 1.68s
+                           Time elapsed: 00:03:55
+                                    ETA: 00:01:22
+
+################################################################################
+[1m                           Learning iteration 148/200                           [0m 
+
+                            Total steps: 457728 
+                       Steps per second: 2018 
+                        Collection time: 1.230s 
+                          Learning time: 0.292s 
+                        Mean value loss: 0.0058
+                    Mean surrogate loss: -0.0246
+                      Mean entropy loss: 6.5224
+                            Mean reward: 14.38
+                    Mean episode length: 1500.00
+                  Mean action noise std: 0.42
+--------------------------------------------------------------------------------
+                         Iteration time: 1.52s
+                           Time elapsed: 00:03:56
+                                    ETA: 00:01:20
+
+################################################################################
+[1m                           Learning iteration 149/200                           [0m 
+
+                            Total steps: 460800 
+                       Steps per second: 1830 
+                        Collection time: 1.395s 
+                          Learning time: 0.283s 
+                        Mean value loss: 0.0047
+                    Mean surrogate loss: -0.0176
+                      Mean entropy loss: 6.5128
+                            Mean reward: 14.38
+                    Mean episode length: 1500.00
+                  Mean action noise std: 0.42
+--------------------------------------------------------------------------------
+                         Iteration time: 1.68s
+                           Time elapsed: 00:03:58
+                                    ETA: 00:01:19
+
+################################################################################
+[1m                           Learning iteration 150/200                           [0m 
+
+                            Total steps: 463872 
+                       Steps per second: 1905 
+                        Collection time: 1.321s 
+                          Learning time: 0.292s 
+                        Mean value loss: 0.0043
+                    Mean surrogate loss: -0.0179
+                      Mean entropy loss: 6.5056
+                            Mean reward: 14.38
+                    Mean episode length: 1500.00
+                  Mean action noise std: 0.42
+--------------------------------------------------------------------------------
+                         Iteration time: 1.61s
+                           Time elapsed: 00:03:59
+                                    ETA: 00:01:17
+
+################################################################################
+[1m                           Learning iteration 151/200                           [0m 
+
+                            Total steps: 466944 
+                       Steps per second: 1644 
+                        Collection time: 1.532s 
+                          Learning time: 0.336s 
+                        Mean value loss: 0.0040
+                    Mean surrogate loss: -0.0234
+                      Mean entropy loss: 6.4924
+                            Mean reward: 14.38
+                    Mean episode length: 1500.00
+                  Mean action noise std: 0.42
+--------------------------------------------------------------------------------
+                         Iteration time: 1.87s
+                           Time elapsed: 00:04:01
+                                    ETA: 00:01:16
+
+################################################################################
+[1m                           Learning iteration 152/200                           [0m 
+
+                            Total steps: 470016 
+                       Steps per second: 1910 
+                        Collection time: 1.361s 
+                          Learning time: 0.247s 
+                        Mean value loss: 0.0038
+                    Mean surrogate loss: -0.0194
+                      Mean entropy loss: 6.4802
+                            Mean reward: 14.38
+                    Mean episode length: 1500.00
+                  Mean action noise std: 0.42
+--------------------------------------------------------------------------------
+                         Iteration time: 1.61s
+                           Time elapsed: 00:04:03
+                                    ETA: 00:01:14
+
+################################################################################
+[1m                           Learning iteration 153/200                           [0m 
+
+                            Total steps: 473088 
+                       Steps per second: 2198 
+                        Collection time: 1.133s 
+                          Learning time: 0.264s 
+                        Mean value loss: 0.0038
+                    Mean surrogate loss: -0.0192
+                      Mean entropy loss: 6.4705
+                            Mean reward: 14.38
+                    Mean episode length: 1500.00
+                  Mean action noise std: 0.41
+--------------------------------------------------------------------------------
+                         Iteration time: 1.40s
+                           Time elapsed: 00:04:04
+                                    ETA: 00:01:13
+
+################################################################################
+[1m                           Learning iteration 154/200                           [0m 
+
+                            Total steps: 476160 
+                       Steps per second: 2013 
+                        Collection time: 1.234s 
+                          Learning time: 0.292s 
+                        Mean value loss: 0.0038
+                    Mean surrogate loss: -0.0219
+                      Mean entropy loss: 6.4495
+                            Mean reward: 14.38
+                    Mean episode length: 1500.00
+                  Mean action noise std: 0.41
+--------------------------------------------------------------------------------
+                         Iteration time: 1.53s
+                           Time elapsed: 00:04:06
+                                    ETA: 00:01:11
+
+################################################################################
+[1m                           Learning iteration 155/200                           [0m 
+
+                            Total steps: 479232 
+                       Steps per second: 1961 
+                        Collection time: 1.291s 
+                          Learning time: 0.275s 
+                        Mean value loss: 0.0032
+                    Mean surrogate loss: -0.0224
+                      Mean entropy loss: 6.4296
+                            Mean reward: 14.38
+                    Mean episode length: 1500.00
+                  Mean action noise std: 0.41
+--------------------------------------------------------------------------------
+                         Iteration time: 1.57s
+                           Time elapsed: 00:04:07
+                                    ETA: 00:01:09
+
+################################################################################
+[1m                           Learning iteration 156/200                           [0m 
+
+                            Total steps: 482304 
+                       Steps per second: 2104 
+                        Collection time: 1.218s 
+                          Learning time: 0.241s 
+                        Mean value loss: 0.0035
+                    Mean surrogate loss: -0.0169
+                      Mean entropy loss: 6.4180
+                            Mean reward: 14.38
+                    Mean episode length: 1500.00
+                  Mean action noise std: 0.41
+--------------------------------------------------------------------------------
+                         Iteration time: 1.46s
+                           Time elapsed: 00:04:09
+                                    ETA: 00:01:08
+
+################################################################################
+[1m                           Learning iteration 157/200                           [0m 
+
+                            Total steps: 485376 
+                       Steps per second: 2091 
+                        Collection time: 1.173s 
+                          Learning time: 0.296s 
+                        Mean value loss: 0.0032
+                    Mean surrogate loss: -0.0183
+                      Mean entropy loss: 6.4004
+                            Mean reward: 14.38
+                    Mean episode length: 1500.00
+                  Mean action noise std: 0.41
+--------------------------------------------------------------------------------
+                         Iteration time: 1.47s
+                           Time elapsed: 00:04:10
+                                    ETA: 00:01:06
+
+################################################################################
+[1m                           Learning iteration 158/200                           [0m 
+
+                            Total steps: 488448 
+                       Steps per second: 1859 
+                        Collection time: 1.382s 
+                          Learning time: 0.270s 
+                        Mean value loss: 0.0035
+                    Mean surrogate loss: -0.0170
+                      Mean entropy loss: 6.3834
+                            Mean reward: 14.38
+                    Mean episode length: 1500.00
+                  Mean action noise std: 0.41
+--------------------------------------------------------------------------------
+                         Iteration time: 1.65s
+                           Time elapsed: 00:04:12
+                                    ETA: 00:01:05
+
+################################################################################
+[1m                           Learning iteration 159/200                           [0m 
+
+                            Total steps: 491520 
+                       Steps per second: 2011 
+                        Collection time: 1.249s 
+                          Learning time: 0.279s 
+                        Mean value loss: 0.0035
+                    Mean surrogate loss: -0.0180
+                      Mean entropy loss: 6.3732
+                            Mean reward: 14.38
+                    Mean episode length: 1500.00
+                  Mean action noise std: 0.41
+--------------------------------------------------------------------------------
+                         Iteration time: 1.53s
+                           Time elapsed: 00:04:13
+                                    ETA: 00:01:03
+
+################################################################################
+[1m                           Learning iteration 160/200                           [0m 
+
+                            Total steps: 494592 
+                       Steps per second: 1954 
+                        Collection time: 1.320s 
+                          Learning time: 0.252s 
+                        Mean value loss: 0.0045
+                    Mean surrogate loss: -0.0217
+                      Mean entropy loss: 6.3538
+                            Mean reward: 14.38
+                    Mean episode length: 1500.00
+                  Mean action noise std: 0.41
+--------------------------------------------------------------------------------
+                         Iteration time: 1.57s
+                           Time elapsed: 00:04:15
+                                    ETA: 00:01:01
+
+################################################################################
+[1m                           Learning iteration 161/200                           [0m 
+
+                            Total steps: 497664 
+                       Steps per second: 1794 
+                        Collection time: 1.429s 
+                          Learning time: 0.282s 
+                        Mean value loss: 0.0050
+                    Mean surrogate loss: -0.0188
+                      Mean entropy loss: 6.3397
+                            Mean reward: 14.38
+                    Mean episode length: 1500.00
+                  Mean action noise std: 0.41
+--------------------------------------------------------------------------------
+                         Iteration time: 1.71s
+                           Time elapsed: 00:04:17
+                                    ETA: 00:01:00
+
+################################################################################
+[1m                           Learning iteration 162/200                           [0m 
+
+                            Total steps: 500736 
+                       Steps per second: 1913 
+                        Collection time: 1.326s 
+                          Learning time: 0.279s 
+                        Mean value loss: 0.0055
+                    Mean surrogate loss: -0.0247
+                      Mean entropy loss: 6.3284
+                            Mean reward: 14.38
+                    Mean episode length: 1500.00
+                  Mean action noise std: 0.41
+--------------------------------------------------------------------------------
+                         Iteration time: 1.61s
+                           Time elapsed: 00:04:18
+                                    ETA: 00:00:58
+
+################################################################################
+[1m                           Learning iteration 163/200                           [0m 
+
+                            Total steps: 503808 
+                       Steps per second: 2120 
+                        Collection time: 1.205s 
+                          Learning time: 0.243s 
+                        Mean value loss: 0.0071
+                    Mean surrogate loss: -0.0189
+                      Mean entropy loss: 6.3216
+                            Mean reward: 14.38
+                    Mean episode length: 1500.00
+                  Mean action noise std: 0.41
+--------------------------------------------------------------------------------
+                         Iteration time: 1.45s
+                           Time elapsed: 00:04:20
+                                    ETA: 00:00:57
+
+################################################################################
+[1m                           Learning iteration 164/200                           [0m 
+
+                            Total steps: 506880 
+                       Steps per second: 2325 
+                        Collection time: 1.047s 
+                          Learning time: 0.274s 
+                        Mean value loss: 0.0074
+                    Mean surrogate loss: -0.0161
+                      Mean entropy loss: 6.3195
+                            Mean reward: 14.38
+                    Mean episode length: 1500.00
+                  Mean action noise std: 0.41
+--------------------------------------------------------------------------------
+                         Iteration time: 1.32s
+                           Time elapsed: 00:04:21
+                                    ETA: 00:00:55
+
+################################################################################
+[1m                           Learning iteration 165/200                           [0m 
+
+                            Total steps: 509952 
+                       Steps per second: 2073 
+                        Collection time: 1.229s 
+                          Learning time: 0.252s 
+                        Mean value loss: 0.0080
+                    Mean surrogate loss: -0.0141
+                      Mean entropy loss: 6.3165
+                            Mean reward: 14.38
+                    Mean episode length: 1500.00
+                  Mean action noise std: 0.41
+--------------------------------------------------------------------------------
+                         Iteration time: 1.48s
+                           Time elapsed: 00:04:23
+                                    ETA: 00:00:53
+
+################################################################################
+[1m                           Learning iteration 166/200                           [0m 
+
+                            Total steps: 513024 
+                       Steps per second: 2114 
+                        Collection time: 1.178s 
+                          Learning time: 0.275s 
+                        Mean value loss: 0.0073
+                    Mean surrogate loss: -0.0138
+                      Mean entropy loss: 6.3126
+                            Mean reward: 14.38
+                    Mean episode length: 1500.00
+                  Mean action noise std: 0.41
+--------------------------------------------------------------------------------
+                         Iteration time: 1.45s
+                           Time elapsed: 00:04:24
+                                    ETA: 00:00:52
+
+################################################################################
+[1m                           Learning iteration 167/200                           [0m 
+
+                            Total steps: 516096 
+                       Steps per second: 1951 
+                        Collection time: 1.293s 
+                          Learning time: 0.282s 
+                        Mean value loss: 0.0075
+                    Mean surrogate loss: -0.0096
+                      Mean entropy loss: 6.3089
+                            Mean reward: 14.38
+                    Mean episode length: 1500.00
+                  Mean action noise std: 0.41
+--------------------------------------------------------------------------------
+                         Iteration time: 1.57s
+                           Time elapsed: 00:04:26
+                                    ETA: 00:00:50
+
+################################################################################
+[1m                           Learning iteration 168/200                           [0m 
+
+                            Total steps: 519168 
+                       Steps per second: 1930 
+                        Collection time: 1.332s 
+                          Learning time: 0.259s 
+                        Mean value loss: 0.0065
+                    Mean surrogate loss: -0.0157
+                      Mean entropy loss: 6.3041
+                            Mean reward: 14.37
+                    Mean episode length: 1495.40
+                  Mean action noise std: 0.41
+--------------------------------------------------------------------------------
+                         Iteration time: 1.59s
+                           Time elapsed: 00:04:27
+                                    ETA: 00:00:49
+
+################################################################################
+[1m                           Learning iteration 169/200                           [0m 
+
+                            Total steps: 522240 
+                       Steps per second: 1871 
+                        Collection time: 1.342s 
+                          Learning time: 0.300s 
+                        Mean value loss: 0.0050
+                    Mean surrogate loss: -0.0221
+                      Mean entropy loss: 6.2932
+                            Mean reward: 14.37
+                    Mean episode length: 1495.40
+                  Mean action noise std: 0.41
+--------------------------------------------------------------------------------
+                         Iteration time: 1.64s
+                           Time elapsed: 00:04:29
+                                    ETA: 00:00:47
+
+################################################################################
+[1m                           Learning iteration 170/200                           [0m 
+
+                            Total steps: 525312 
+                       Steps per second: 1835 
+                        Collection time: 1.373s 
+                          Learning time: 0.301s 
+                        Mean value loss: 0.0047
+                    Mean surrogate loss: -0.0183
+                      Mean entropy loss: 6.2836
+                            Mean reward: 14.37
+                    Mean episode length: 1495.40
+                  Mean action noise std: 0.41
+--------------------------------------------------------------------------------
+                         Iteration time: 1.67s
+                           Time elapsed: 00:04:31
+                                    ETA: 00:00:45
+
+################################################################################
+[1m                           Learning iteration 171/200                           [0m 
+
+                            Total steps: 528384 
+                       Steps per second: 1702 
+                        Collection time: 1.493s 
+                          Learning time: 0.311s 
+                        Mean value loss: 0.0053
+                    Mean surrogate loss: -0.0169
+                      Mean entropy loss: 6.2754
+                            Mean reward: 14.37
+                    Mean episode length: 1495.40
+                  Mean action noise std: 0.41
+--------------------------------------------------------------------------------
+                         Iteration time: 1.80s
+                           Time elapsed: 00:04:32
+                                    ETA: 00:00:44
+
+################################################################################
+[1m                           Learning iteration 172/200                           [0m 
+
+                            Total steps: 531456 
+                       Steps per second: 1735 
+                        Collection time: 1.427s 
+                          Learning time: 0.343s 
+                        Mean value loss: 0.0057
+                    Mean surrogate loss: -0.0163
+                      Mean entropy loss: 6.2687
+                            Mean reward: 14.40
+                    Mean episode length: 1491.74
+                  Mean action noise std: 0.41
+--------------------------------------------------------------------------------
+                         Iteration time: 1.77s
+                           Time elapsed: 00:04:34
+                                    ETA: 00:00:42
+
+################################################################################
+[1m                           Learning iteration 173/200                           [0m 
+
+                            Total steps: 534528 
+                       Steps per second: 1892 
+                        Collection time: 1.336s 
+                          Learning time: 0.287s 
+                        Mean value loss: 0.0048
+                    Mean surrogate loss: -0.0167
+                      Mean entropy loss: 6.2624
+                            Mean reward: 14.40
+                    Mean episode length: 1491.74
+                  Mean action noise std: 0.41
+--------------------------------------------------------------------------------
+                         Iteration time: 1.62s
+                           Time elapsed: 00:04:36
+                                    ETA: 00:00:41
+
+################################################################################
+[1m                           Learning iteration 174/200                           [0m 
+
+                            Total steps: 537600 
+                       Steps per second: 2063 
+                        Collection time: 1.203s 
+                          Learning time: 0.285s 
+                        Mean value loss: 0.0046
+                    Mean surrogate loss: -0.0161
+                      Mean entropy loss: 6.2542
+                            Mean reward: 14.40
+                    Mean episode length: 1491.74
+                  Mean action noise std: 0.41
+--------------------------------------------------------------------------------
+                         Iteration time: 1.49s
+                           Time elapsed: 00:04:37
+                                    ETA: 00:00:39
+
+################################################################################
+[1m                           Learning iteration 175/200                           [0m 
+
+                            Total steps: 540672 
+                       Steps per second: 1870 
+                        Collection time: 1.385s 
+                          Learning time: 0.257s 
+                        Mean value loss: 0.0058
+                    Mean surrogate loss: -0.0120
+                      Mean entropy loss: 6.2469
+                            Mean reward: 14.40
+                    Mean episode length: 1491.74
+                  Mean action noise std: 0.41
+--------------------------------------------------------------------------------
+                         Iteration time: 1.64s
+                           Time elapsed: 00:04:39
+                                    ETA: 00:00:38
+
+################################################################################
+[1m                           Learning iteration 176/200                           [0m 
+
+                            Total steps: 543744 
+                       Steps per second: 1991 
+                        Collection time: 1.252s 
+                          Learning time: 0.291s 
+                        Mean value loss: 0.0055
+                    Mean surrogate loss: -0.0132
+                      Mean entropy loss: 6.2417
+                            Mean reward: 14.40
+                    Mean episode length: 1491.74
+                  Mean action noise std: 0.41
+--------------------------------------------------------------------------------
+                         Iteration time: 1.54s
+                           Time elapsed: 00:04:40
+                                    ETA: 00:00:36
+
+################################################################################
+[1m                           Learning iteration 177/200                           [0m 
+
+                            Total steps: 546816 
+                       Steps per second: 1955 
+                        Collection time: 1.296s 
+                          Learning time: 0.275s 
+                        Mean value loss: 0.0061
+                    Mean surrogate loss: -0.0159
+                      Mean entropy loss: 6.2367
+                            Mean reward: 14.40
+                    Mean episode length: 1491.74
+                  Mean action noise std: 0.41
+--------------------------------------------------------------------------------
+                         Iteration time: 1.57s
+                           Time elapsed: 00:04:42
+                                    ETA: 00:00:34
+
+################################################################################
+[1m                           Learning iteration 178/200                           [0m 
+
+                            Total steps: 549888 
+                       Steps per second: 2018 
+                        Collection time: 1.255s 
+                          Learning time: 0.267s 
+                        Mean value loss: 0.0058
+                    Mean surrogate loss: -0.0211
+                      Mean entropy loss: 6.2244
+                            Mean reward: 14.40
+                    Mean episode length: 1491.74
+                  Mean action noise std: 0.41
+--------------------------------------------------------------------------------
+                         Iteration time: 1.52s
+                           Time elapsed: 00:04:44
+                                    ETA: 00:00:33
+
+################################################################################
+[1m                           Learning iteration 179/200                           [0m 
+
+                            Total steps: 552960 
+                       Steps per second: 1802 
+                        Collection time: 1.405s 
+                          Learning time: 0.300s 
+                        Mean value loss: 0.0064
+                    Mean surrogate loss: -0.0198
+                      Mean entropy loss: 6.2157
+                            Mean reward: 14.40
+                    Mean episode length: 1491.74
+                  Mean action noise std: 0.41
+--------------------------------------------------------------------------------
+                         Iteration time: 1.70s
+                           Time elapsed: 00:04:45
+                                    ETA: 00:00:31
+
+################################################################################
+[1m                           Learning iteration 180/200                           [0m 
+
+                            Total steps: 556032 
+                       Steps per second: 2104 
+                        Collection time: 1.289s 
+                          Learning time: 0.170s 
+                        Mean value loss: 0.0050
+                    Mean surrogate loss: -0.0198
+                      Mean entropy loss: 6.2051
+                            Mean reward: 14.40
+                    Mean episode length: 1491.74
+                  Mean action noise std: 0.41
+--------------------------------------------------------------------------------
+                         Iteration time: 1.46s
+                           Time elapsed: 00:04:47
+                                    ETA: 00:00:30
+
+################################################################################
+[1m                           Learning iteration 181/200                           [0m 
+
+                            Total steps: 559104 
+                       Steps per second: 1878 
+                        Collection time: 1.348s 
+                          Learning time: 0.287s 
+                        Mean value loss: 0.0043
+                    Mean surrogate loss: -0.0175
+                      Mean entropy loss: 6.1943
+                            Mean reward: 14.40
+                    Mean episode length: 1491.74
+                  Mean action noise std: 0.41
+--------------------------------------------------------------------------------
+                         Iteration time: 1.64s
+                           Time elapsed: 00:04:48
+                                    ETA: 00:00:28
+
+################################################################################
+[1m                           Learning iteration 182/200                           [0m 
+
+                            Total steps: 562176 
+                       Steps per second: 2128 
+                        Collection time: 1.194s 
+                          Learning time: 0.249s 
+                        Mean value loss: 0.0046
+                    Mean surrogate loss: -0.0144
+                      Mean entropy loss: 6.1872
+                            Mean reward: 14.40
+                    Mean episode length: 1491.74
+                  Mean action noise std: 0.41
+--------------------------------------------------------------------------------
+                         Iteration time: 1.44s
+                           Time elapsed: 00:04:50
+                                    ETA: 00:00:26
+
+################################################################################
+[1m                           Learning iteration 183/200                           [0m 
+
+                            Total steps: 565248 
+                       Steps per second: 1968 
+                        Collection time: 1.267s 
+                          Learning time: 0.293s 
+                        Mean value loss: 0.0035
+                    Mean surrogate loss: -0.0161
+                      Mean entropy loss: 6.1801
+                            Mean reward: 14.40
+                    Mean episode length: 1491.74
+                  Mean action noise std: 0.41
+--------------------------------------------------------------------------------
+                         Iteration time: 1.56s
+                           Time elapsed: 00:04:51
+                                    ETA: 00:00:25
+
+################################################################################
+[1m                           Learning iteration 184/200                           [0m 
+
+                            Total steps: 568320 
+                       Steps per second: 1956 
+                        Collection time: 1.311s 
+                          Learning time: 0.259s 
+                        Mean value loss: 0.0050
+                    Mean surrogate loss: -0.0195
+                      Mean entropy loss: 6.1671
+                            Mean reward: 14.40
+                    Mean episode length: 1491.74
+                  Mean action noise std: 0.40
+--------------------------------------------------------------------------------
+                         Iteration time: 1.57s
+                           Time elapsed: 00:04:53
+                                    ETA: 00:00:23
+
+################################################################################
+[1m                           Learning iteration 185/200                           [0m 
+
+                            Total steps: 571392 
+                       Steps per second: 1703 
+                        Collection time: 1.490s 
+                          Learning time: 0.313s 
+                        Mean value loss: 0.0050
+                    Mean surrogate loss: -0.0137
+                      Mean entropy loss: 6.1595
+                            Mean reward: 14.54
+                    Mean episode length: 1490.64
+                  Mean action noise std: 0.40
+--------------------------------------------------------------------------------
+                         Iteration time: 1.80s
+                           Time elapsed: 00:04:55
+                                    ETA: 00:00:22
+
+################################################################################
+[1m                           Learning iteration 186/200                           [0m 
+
+                            Total steps: 574464 
+                       Steps per second: 2177 
+                        Collection time: 1.115s 
+                          Learning time: 0.295s 
+                        Mean value loss: 0.0085
+                    Mean surrogate loss: -0.0168
+                      Mean entropy loss: 6.1490
+                            Mean reward: 14.63
+                    Mean episode length: 1490.38
+                  Mean action noise std: 0.40
+--------------------------------------------------------------------------------
+                         Iteration time: 1.41s
+                           Time elapsed: 00:04:56
+                                    ETA: 00:00:20
+
+################################################################################
+[1m                           Learning iteration 187/200                           [0m 
+
+                            Total steps: 577536 
+                       Steps per second: 1932 
+                        Collection time: 1.307s 
+                          Learning time: 0.283s 
+                        Mean value loss: 0.0075
+                    Mean surrogate loss: -0.0152
+                      Mean entropy loss: 6.1401
+                            Mean reward: 23.96
+                    Mean episode length: 1500.00
+                  Mean action noise std: 0.40
+--------------------------------------------------------------------------------
+                         Iteration time: 1.59s
+                           Time elapsed: 00:04:58
+                                    ETA: 00:00:19
+
+################################################################################
+[1m                           Learning iteration 188/200                           [0m 
+
+                            Total steps: 580608 
+                       Steps per second: 2111 
+                        Collection time: 1.205s 
+                          Learning time: 0.250s 
+                        Mean value loss: 0.0093
+                    Mean surrogate loss: -0.0139
+                      Mean entropy loss: 6.1335
+                            Mean reward: 23.96
+                    Mean episode length: 1500.00
+                  Mean action noise std: 0.40
+--------------------------------------------------------------------------------
+                         Iteration time: 1.45s
+                           Time elapsed: 00:04:59
+                                    ETA: 00:00:17
+
+################################################################################
+[1m                           Learning iteration 189/200                           [0m 
+
+                            Total steps: 583680 
+                       Steps per second: 1769 
+                        Collection time: 1.440s 
+                          Learning time: 0.295s 
+                        Mean value loss: 0.0057
+                    Mean surrogate loss: -0.0163
+                      Mean entropy loss: 6.1271
+                            Mean reward: 23.96
+                    Mean episode length: 1500.00
+                  Mean action noise std: 0.40
+--------------------------------------------------------------------------------
+                         Iteration time: 1.74s
+                           Time elapsed: 00:05:01
+                                    ETA: 00:00:15
+
+################################################################################
+[1m                           Learning iteration 190/200                           [0m 
+
+                            Total steps: 586752 
+                       Steps per second: 2147 
+                        Collection time: 1.207s 
+                          Learning time: 0.223s 
+                        Mean value loss: 0.0043
+                    Mean surrogate loss: -0.0127
+                      Mean entropy loss: 6.1222
+                            Mean reward: 23.96
+                    Mean episode length: 1500.00
+                  Mean action noise std: 0.40
+--------------------------------------------------------------------------------
+                         Iteration time: 1.43s
+                           Time elapsed: 00:05:02
+                                    ETA: 00:00:14
+
+################################################################################
+[1m                           Learning iteration 191/200                           [0m 
+
+                            Total steps: 589824 
+                       Steps per second: 2110 
+                        Collection time: 1.153s 
+                          Learning time: 0.302s 
+                        Mean value loss: 0.0038
+                    Mean surrogate loss: -0.0102
+                      Mean entropy loss: 6.1163
+                            Mean reward: 23.96
+                    Mean episode length: 1500.00
+                  Mean action noise std: 0.40
+--------------------------------------------------------------------------------
+                         Iteration time: 1.46s
+                           Time elapsed: 00:05:04
+                                    ETA: 00:00:12
+
+################################################################################
+[1m                           Learning iteration 192/200                           [0m 
+
+                            Total steps: 592896 
+                       Steps per second: 1863 
+                        Collection time: 1.391s 
+                          Learning time: 0.258s 
+                        Mean value loss: 0.0037
+                    Mean surrogate loss: -0.0140
+                      Mean entropy loss: 6.1099
+                            Mean reward: 23.96
+                    Mean episode length: 1500.00
+                  Mean action noise std: 0.40
+--------------------------------------------------------------------------------
+                         Iteration time: 1.65s
+                           Time elapsed: 00:05:05
+                                    ETA: 00:00:11
+
+################################################################################
+[1m                           Learning iteration 193/200                           [0m 
+
+                            Total steps: 595968 
+                       Steps per second: 1930 
+                        Collection time: 1.287s 
+                          Learning time: 0.304s 
+                        Mean value loss: 0.0036
+                    Mean surrogate loss: -0.0224
+                      Mean entropy loss: 6.0925
+                            Mean reward: 23.96
+                    Mean episode length: 1500.00
+                  Mean action noise std: 0.40
+--------------------------------------------------------------------------------
+                         Iteration time: 1.59s
+                           Time elapsed: 00:05:07
+                                    ETA: 00:00:09
+
+################################################################################
+[1m                           Learning iteration 194/200                           [0m 
+
+                            Total steps: 599040 
+                       Steps per second: 1997 
+                        Collection time: 1.277s 
+                          Learning time: 0.261s 
+                        Mean value loss: 0.0033
+                    Mean surrogate loss: -0.0133
+                      Mean entropy loss: 6.0800
+                            Mean reward: 23.96
+                    Mean episode length: 1500.00
+                  Mean action noise std: 0.40
+--------------------------------------------------------------------------------
+                         Iteration time: 1.54s
+                           Time elapsed: 00:05:09
+                                    ETA: 00:00:07
+
+################################################################################
+[1m                           Learning iteration 195/200                           [0m 
+
+                            Total steps: 602112 
+                       Steps per second: 2039 
+                        Collection time: 1.204s 
+                          Learning time: 0.303s 
+                        Mean value loss: 0.0033
+                    Mean surrogate loss: -0.0143
+                      Mean entropy loss: 6.0734
+                            Mean reward: 23.96
+                    Mean episode length: 1500.00
+                  Mean action noise std: 0.40
+--------------------------------------------------------------------------------
+                         Iteration time: 1.51s
+                           Time elapsed: 00:05:10
+                                    ETA: 00:00:06
+
+################################################################################
+[1m                           Learning iteration 196/200                           [0m 
+
+                            Total steps: 605184 
+                       Steps per second: 1962 
+                        Collection time: 1.291s 
+                          Learning time: 0.275s 
+                        Mean value loss: 0.0041
+                    Mean surrogate loss: -0.0195
+                      Mean entropy loss: 6.0565
+                            Mean reward: 23.96
+                    Mean episode length: 1500.00
+                  Mean action noise std: 0.40
+--------------------------------------------------------------------------------
+                         Iteration time: 1.57s
+                           Time elapsed: 00:05:12
+                                    ETA: 00:00:04
+
+################################################################################
+[1m                           Learning iteration 197/200                           [0m 
+
+                            Total steps: 608256 
+                       Steps per second: 2129 
+                        Collection time: 1.145s 
+                          Learning time: 0.297s 
+                        Mean value loss: 0.0042
+                    Mean surrogate loss: -0.0155
+                      Mean entropy loss: 6.0469
+                            Mean reward: 23.96
+                    Mean episode length: 1500.00
+                  Mean action noise std: 0.40
+--------------------------------------------------------------------------------
+                         Iteration time: 1.44s
+                           Time elapsed: 00:05:13
+                                    ETA: 00:00:03
+
+################################################################################
+[1m                           Learning iteration 198/200                           [0m 
+
+                            Total steps: 611328 
+                       Steps per second: 2093 
+                        Collection time: 1.186s 
+                          Learning time: 0.281s 
+                        Mean value loss: 0.0044
+                    Mean surrogate loss: -0.0115
+                      Mean entropy loss: 6.0385
+                            Mean reward: 23.96
+                    Mean episode length: 1500.00
+                  Mean action noise std: 0.40
+--------------------------------------------------------------------------------
+                         Iteration time: 1.47s
+                           Time elapsed: 00:05:15
+                                    ETA: 00:00:01
+
+################################################################################
+[1m                           Learning iteration 199/200                           [0m 
+
+                            Total steps: 614400 
+                       Steps per second: 1927 
+                        Collection time: 1.307s 
+                          Learning time: 0.288s 
+                        Mean value loss: 0.0075
+                    Mean surrogate loss: -0.0102
+                      Mean entropy loss: 6.0322
+                            Mean reward: 23.96
+                    Mean episode length: 1500.00
+                  Mean action noise std: 0.40
+--------------------------------------------------------------------------------
+                         Iteration time: 1.59s
+                           Time elapsed: 00:05:16
+                                    ETA: 00:00:00
+
+Training completed

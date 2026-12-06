@@ -1,0 +1,73 @@
+{
+  "checks": {
+    "A_distance": true,
+    "A_command_limit": true,
+    "A_stop_zero": true,
+    "A_continuous_standing": true,
+    "A_success": true,
+    "A_checkpoint_unchanged": true,
+    "A_parameter_log": true,
+    "A_duration": true,
+    "A_same_seed_env": true,
+    "B_distance": true,
+    "B_command_limit": true,
+    "B_stop_zero": true,
+    "B_continuous_standing": true,
+    "B_success": true,
+    "B_checkpoint_unchanged": true,
+    "B_parameter_log": true,
+    "B_duration": true,
+    "B_same_seed_env": true,
+    "cfg_only_slow_radius_differs": true,
+    "same_initial_base": true,
+    "same_initial_joints": true,
+    "new_processes": true,
+    "same_checkpoint_path": true,
+    "same_duration": true,
+    "restored": true,
+    "source_restored_to_task": true,
+    "temporary_print_removed": true,
+    "checkpoint_current": true
+  },
+  "all_checks_pass": true,
+  "outcomes": {
+    "A": {
+      "arrivals_s": {
+        "A": 5.12,
+        "B": 10.620000000000001,
+        "C": null
+      },
+      "final_xy": [
+        0.585160493850708,
+        1.9792609214782715
+      ],
+      "min_distance_to_A": 0.15005923588083678,
+      "max_waypoints_completed": 2,
+      "max_stand_seconds": 0.0,
+      "success": false,
+      "terminated_count": 0,
+      "mean_vx": 0.3567006289958954,
+      "mean_command_vx": 0.46571314334869385
+    },
+    "B": {
+      "arrivals_s": {
+        "A": 5.24,
+        "B": 10.82,
+        "C": null
+      },
+      "final_xy": [
+        0.6724297404289246,
+        2.0223751068115234
+      ],
+      "min_distance_to_A": 0.13439488651490744,
+      "max_waypoints_completed": 2,
+      "max_stand_seconds": 0.0,
+      "success": false,
+      "terminated_count": 0,
+      "mean_vx": 0.35434988141059875,
+      "mean_command_vx": 0.355794757604599
+    }
+  },
+  "checkpoint": "/home/ubuntu/Desktop/-MotrixLab/week7/runs/go1-waypoint-flat/rslrl/torch/ppo/26-12-06_18-16-18-788964/checkpoints/latest.pt",
+  "checkpoint_sha256": "14c40c2ed53adad0e1bfbba70fcb7dec233f673f43376b85a16ba81e12243570"
+}

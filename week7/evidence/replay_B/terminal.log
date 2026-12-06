@@ -1,0 +1,49 @@
+Motphys profiler initialized: disabled
+Using specified policy: /home/ubuntu/Desktop/-MotrixLab/week7/runs/go1-waypoint-flat/rslrl/torch/ppo/26-12-06_18-16-18-788964/checkpoints/latest.pt
+Using policy metadata: rslrl.ppo (torch)
+2026-12-06T10:22:55.696072Z  WARN mjcf_parser: These fields are not support yet, will be ignored:
+In file: /home/ubuntu/Desktop/-MotrixLab/week7/source/motrix_robots/src/motrix_robots/assets/go1/go1.xml :
+  option@integrator at line: 4
+  flag@eulerdamp at line: 5
+2026-12-06T10:22:55.696854Z  WARN mjcf2msd::compile::body::camera: Camera mode 'trackcom' is not supported yet, fallback to 'track'
+2026-12-06T10:22:55.696909Z  WARN mjcf2msd::compile::body::camera: Camera mode 'trackcom' is not supported yet, fallback to 'track'
+2026-12-06T10:22:55.696920Z  WARN mjcf2msd::compile::body::camera: Camera mode 'trackcom' is not supported yet, fallback to 'track'
+[slow-radius-check] 1.6
+[EVIDENCE] group=B seed=42 num_envs=1 slow_radius=1.6 pid=6977
+[EVIDENCE] checkpoint=/home/ubuntu/Desktop/-MotrixLab/week7/runs/go1-waypoint-flat/rslrl/torch/ppo/26-12-06_18-16-18-788964/checkpoints/latest.pt
+[EVIDENCE] sha256=14c40c2ed53adad0e1bfbba70fcb7dec233f673f43376b85a16ba81e12243570
+2026-12-06T10:22:57.447036Z  WARN bevy_asset::server::loaders: Duplicate AssetLoader registered for Asset type `bevy_image::image::Image` with extensions `["png", "jpg", "jpeg"]`. Loader must be specified in a .meta file in order to load assets of this type with these extensions.
+--------------------------------------------------------------------------------
+Resolved observation sets: 
+	 actor :  ['policy']
+	 critic :  ['value']
+--------------------------------------------------------------------------------
+Actor Model: MLPModel(
+  (obs_normalizer): EmpiricalNormalization()
+  (mlp): MLP(
+    (0): Linear(in_features=49, out_features=512, bias=True)
+    (1): ELU(alpha=1.0)
+    (2): Linear(in_features=512, out_features=256, bias=True)
+    (3): ELU(alpha=1.0)
+    (4): Linear(in_features=256, out_features=128, bias=True)
+    (5): ELU(alpha=1.0)
+    (6): Linear(in_features=128, out_features=12, bias=True)
+  )
+)
+Critic Model: MLPModel(
+  (obs_normalizer): EmpiricalNormalization()
+  (mlp): MLP(
+    (0): Linear(in_features=52, out_features=512, bias=True)
+    (1): ELU(alpha=1.0)
+    (2): Linear(in_features=512, out_features=256, bias=True)
+    (3): ELU(alpha=1.0)
+    (4): Linear(in_features=256, out_features=128, bias=True)
+    (5): ELU(alpha=1.0)
+    (6): Linear(in_features=128, out_features=1, bias=True)
+  )
+)
+Loading policy from /home/ubuntu/Desktop/-MotrixLab/week7/runs/go1-waypoint-flat/rslrl/torch/ppo/26-12-06_18-16-18-788964/checkpoints/latest.pt
+Starting evaluation loop...
+Press Ctrl+C to stop
+2026-12-06T10:22:58.444053Z  WARN bevy_time: time_system did not receive the time from the render world! Calculations depending on the time may be incorrect.
+[EVIDENCE] {"group": "B", "slow_radius": 1.6, "steps": 750, "final_xy": [0.6724297404289246, 2.0223751068115234], "max_waypoints_completed": 2, "max_stand_steps": 0, "success_steps": 0, "terminated_count": 0}

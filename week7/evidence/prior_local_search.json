@@ -1,0 +1,38 @@
+{
+  "scope": [
+    "week1–week6 answers and READMEs",
+    "prior assignment PDFs and archived Feishu blocks",
+    "week5 and week6 task/source directories",
+    "local Git history and tracked file names",
+    "week5 vendor ZIP and prior submission ZIPs",
+    "three cached source ZIPs and readable source tarballs",
+    "/opt/motrix/MotrixLab"
+  ],
+  "target_identifiers": [
+    "go1_waypoint",
+    "go1-waypoint-flat",
+    "WaypointTaskCfg",
+    "Go1WaypointFlatTask",
+    "slow_radius",
+    "route_markers.xml"
+  ],
+  "target_implementation_found": false,
+  "incidental_mentions": [
+    {
+      "path": "week6/原始作业要求.txt",
+      "line": 26,
+      "context": "go1-waypoint-flat appears as a multiple-choice distractor, not an implementation"
+    }
+  ],
+  "reusable_files": [
+    "week5/vendor/MotrixLab-v0.4.0b1-go1.zip",
+    "week5/source/motrix_envs/src/motrix_envs/locomotion/quadruped/go1.py",
+    "week6/task/go1_slope_platform.py",
+    "week6/code/record_play.py",
+    "week6/code/run_ab.py"
+  ],
+  "limitations": [
+    "Two cached tarballs (motrixlab-main.tar.gz, motrixlab-complete.tar.gz) are truncated and could not be fully inspected. Readable v0.3.0 and v0.4.0b1 snapshots were checked.",
+    "Reusing earlier tasks requires implementing missing route/state/slowdown logic; this does not recover the course original."
+  ]
+}

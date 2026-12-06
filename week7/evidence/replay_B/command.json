@@ -1,0 +1,12 @@
+[
+  "/home/ubuntu/Desktop/-MotrixLab/week7/.venv/bin/python",
+  "/home/ubuntu/Desktop/-MotrixLab/week7/code/record_play.py",
+  "env=go1-waypoint-flat",
+  "policy=/home/ubuntu/Desktop/-MotrixLab/week7/runs/go1-waypoint-flat/rslrl/torch/ppo/26-12-06_18-16-18-788964/checkpoints/latest.pt",
+  "num_envs=1",
+  "seed=42",
+  "record_video=true",
+  "record_seconds=15.0",
+  "record_width=960",
+  "record_height=640"
+]

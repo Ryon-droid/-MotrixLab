@@ -1,0 +1,10 @@
+<mujoco model="reconstructed_route">
+  <worldbody><body name="route_root">
+    <geom name="A" type="cylinder" pos="2 0 0.006" size="0.30 0.005" rgba="0.1 0.75 0.2 0.5" contype="0" conaffinity="0" mass="0"/>
+    <geom name="B" type="cylinder" pos="2 2 0.006" size="0.30 0.005" rgba="0.1 0.4 1 0.5" contype="0" conaffinity="0" mass="0"/>
+    <geom name="C" type="cylinder" pos="0 2 0.006" size="0.30 0.005" rgba="1 0.6 0.1 0.5" contype="0" conaffinity="0" mass="0"/>
+    <geom name="start_A" type="capsule" fromto="0 0 0.01 2 0 0.01" size="0.015" rgba="0.2 0.8 0.3 0.6" contype="0" conaffinity="0" mass="0"/>
+    <geom name="A_B" type="capsule" fromto="2 0 0.01 2 2 0.01" size="0.015" rgba="0.2 0.5 1 0.6" contype="0" conaffinity="0" mass="0"/>
+    <geom name="B_C" type="capsule" fromto="2 2 0.01 0 2 0.01" size="0.015" rgba="1 0.6 0.1 0.6" contype="0" conaffinity="0" mass="0"/>
+  </body></worldbody>
+</mujoco>

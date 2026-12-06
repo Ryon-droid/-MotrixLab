@@ -1,0 +1,23 @@
+{
+  "all_pass": true,
+  "checks": {
+    "task_rules_pass": true,
+    "ab_checks_pass": true,
+    "training_exit_0": true,
+    "training_finished": true,
+    "python_syntax": true,
+    "report_links": true,
+    "pdf_readable": true,
+    "reconstruction_disclosed": true,
+    "zip_integrity": true,
+    "zip_same_checkpoint": true,
+    "zip_current_report": true,
+    "zip_required_evidence": true,
+    "A_video_15s": true,
+    "B_video_15s": true,
+    "deliverable_hashes": true
+  },
+  "pdf_pages": 9,
+  "date": "2026-12-06",
+  "zip_bytes": 29906331
+}
