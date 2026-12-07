@@ -1,143 +1,54 @@
-# 第八周：VBot 越障导航结营作业
+# 第八周：VBot 步态修正版
 
-**已实际完成：START → 中央笑脸 → 中央 GO → 2026 平台，17.36 秒，未摔倒或越界。** 模型从随机权重开始，选定训练链累计 500 次 PPO 更新、3,072,000 环境步。未使用课程现成权重作为提交模型。
+原导航模型虽能到达平台，但步态异常，**不能作为完整合格提交**。当前入口已替换为独立训练的参考对角步态＋有界残差 PPO，终点使用明确的对称站立控制。方法及局限在报告中说明。
 
-[完整答题卡](answer.md) · [提交 PDF](第八周作业.pdf) · [提交材料 ZIP](第八周提交材料.zip) · [连续视频](videos/VBot_START_得分区_2026平台.mp4) · [自训练模型](models/vbot_week8.pt)
+[作业 PDF](第八周作业.pdf) · [近景步态视频](videos/VBot_步态修正版_近景.mp4) · [原生连续全景](videos/VBot_步态修正版_连续原始.mp4) · [新模型](models/vbot_week8_gait.pt) · [提交包](第八周提交材料.zip) · [完整说明](answer.md)
 
-**优化补充：** [双视角状态视频](videos/VBot_双视角_状态展示.mp4) 展示同一实际轨迹延长到 30 秒的全景、跟随近景和测量状态；20.20 秒确认连续停稳 3 秒。原始录像保留。21 组起点位置/朝向扰动中，18 组完成两区进入和平台到达，13 组同时满足更严格停稳要求；降速至 0.5 m/s 的对照仅 14/21 完成，因此保留 0.6 m/s。
+- 6.30 s 进入笑脸，17.08 s 进入 GO，27.38 s 确认平台到达，31.92 s 确认停稳 3 秒。
+- 实测支撑脚位移速度估计均值从 0.297 降到 0.089 m/s；终点四脚均持续接触。它是差分估计，不代表零滑移。
+- 新模型链累计 500 次 PPO 更新、1,843,200 环境步，从随机新权重开始；未使用旧导航模型或课程预训练权重。
+- 新模型仅验证标准起点和一组扰动，不沿用旧模型的成功率。旧模型、旧录像及诊断在历史材料中保留，不能混作新版结果。
 
-| 事件 | 视频/轨迹时间 |
-| --- | --- |
-| 中央笑脸区域进入 | 4.08 s |
-| 中央 GO 区域进入 | 11.54 s |
-| 四脚在平台内并连续支撑 1 秒 | 17.36 s |
+## 环境与复现
 
-记录为作业简化要求下的有效区域进入，不是正式比赛积分。一个连续视频同时证明两部分要求。
-
-## 环境与官方来源
-
-- 主仓库：`https://github.com/Motphys/MotrixLab`，分支 `MotrixArena-S1`，commit `51f5189aef359247e09d559967a5e96083bcb4f0`。
-- 官方资源：`https://dist.bj.bcebos.com/motphys-arena/starter_kit.zip`。
-- `navigation2/navigation/vbot_0218/navigation_vbot.zip` 为比赛机器人与场景来源；与单独飞书更新包的 885 个资源文件一致。
-- 越障第一阶段场景为 `scene_section011.xml`。本地只给原先无名的地形碰撞几何体加名称，另加固定录像相机；碰撞参数不变。
-- 官方锁定版本：Python 3.10、MotrixSim 0.5.0b2、SKRL 1.4.3、PyTorch 2.7.0+cu128、Gymnasium 1.1.1。
-
-新机器解压本提交包后，在 `week8/` 目录执行：
+官方分支 `MotrixArena-S1`，commit `51f5189aef359247e09d559967a5e96083bcb4f0`。依赖 MotrixSim 0.5.0b2、SKRL 1.4.3、Torch 2.7.0+cu128；原始资产来自官方 starter kit，与飞书更新包逐文件一致。
 
 ```bash
 python3 code/prepare.py
 cd source
-UV_HTTP_TIMEOUT=600 UV_CONCURRENT_DOWNLOADS=4 \
-  uv sync --frozen --all-packages --extra skrl-torch
+UV_HTTP_TIMEOUT=600 uv sync --frozen --all-packages --extra skrl-torch
 cd ..
 uv pip install --python source/.venv/bin/python imageio-ffmpeg==0.6.0
 source code/env.sh
+source/.venv/bin/python code/evaluate.py --gait \
+  --checkpoint models/vbot_week8_gait.pt --mode score --speed .35 \
+  --seconds 45 --minimum-seconds 38 --video --output evidence/reproduced_gait
 ```
 
-本机首次从 PyPI 下载超时，后来用镜像安装**相同版本**依赖；版本清单为 `requirements.lock.txt`，安装实录为 `evidence/environment_install_mirror.log`。如需使用相同回退：
+权重必须配合 `--gait`，它与原 48 维导航权重不兼容。相位参考和有界残差共同控制限矩关节，机身只受真实物理作用。停止分支不依赖 PPO 学出的站立姿态，详见 `code/gait_task.py`。
 
 ```bash
-cd source
-UV_HTTP_TIMEOUT=120 uv pip install --python .venv/bin/python \
-  --index-strategy unsafe-best-match \
-  --index https://download.pytorch.org/whl/cu128 \
-  --default-index https://mirrors.aliyun.com/pypi/simple \
-  -r ../requirements.lock.txt -e ./motrix_envs -e ./motrix_rl
-cd ..
+# 独立重算本次已保存的完整回放
+source/.venv/bin/python code/verify_gait_final.py
+source/.venv/bin/python code/audit_gait.py evidence/gait_final/trajectory.npz \
+  --output evidence/gait_final_audit.json
+
+# 历史训练必须加载对应实现，不能用当前实现冒充历史参数
+source/.venv/bin/python code/reproduce_gait_stage.py --historical-stage 0 -- \
+  --updates 100 --num-envs 256 --stage 0
+# 其余阶段使用 historical-stage 1/2/3，按 evidence/gait_training_selection.json 续训
+
+# 重新生成近景（同一真实轨迹、正常速度；原片另附）
+source/.venv/bin/python code/render_gait_review.py evidence/gait_final/trajectory.npz \
+  --output videos/VBot_步态修正版_近景.mp4 --seconds 38 --label 步态修正版
 ```
 
-提交包不重复包含 534 MB 官方资源包、虚拟环境和课程示例权重；准备脚本按官方地址下载比赛资产，源码快照 `assets/official-source.tar.gz` 已随包提供。
+模型 SHA-256：`03ec9ed17d8b5f86b950f4512441de7897aa8b0acaf0acc58c908d2e6fdab490`。
 
-## 回放与独立核验
+## 材料和历史更正
 
-```bash
-source code/env.sh
-source/.venv/bin/python code/evaluate.py \
-  --checkpoint models/vbot_week8.pt --mode score --seconds 35 \
-  --video --output evidence/reproduced_replay
+`evidence/gait_final/` 为当前真实录像、轨迹与事件；`gait_final_verification.json` 为 18 项独立检查；`gait_training_selection.json` 保存本次四阶段 checkpoint 来源。当前近景检查覆盖平地、坑洼、斜坡、四脚站立，不声称完美自然步态或广泛鲁棒性。
 
-# 核验本次已保存的原始回放
-source/.venv/bin/python code/verify_task.py
-source/.venv/bin/python code/summarize.py
-```
+`models/vbot_week8.pt`、旧的双视角视频、17.36 秒结果及旧 21 组扰动实验是**步态有缺陷的历史版本**，不作为当前提交。复核过程见 `evidence/gait_review/REVIEW.md`。新模型与新录像文件名均有 `gait` 或“步态修正版”，请勿混用。
 
-原生录像使用固定相机、1280×960、25 fps，435 帧，17.40 秒；控制轨迹时长 17.36 秒。`evidence/final_replay/` 保留原视频、原始物理状态、事件与命令参数。录像程序在摔倒时结束，不用重置或位置修正拼接成功画面。
-
-机身进入路点 0.35 m 范围、至少一脚真实接触、姿态直立后，登记一次进入并切换目标。平台到达要求四脚处于官方平台范围、机身高度和姿态达标、至少两脚接触，连续保持 1 秒。任务检查 14 项、回放检查 13 项均通过。
-
-模型 SHA-256：`a7a9b256cb1e8e029601b70840c7939371d2e1808d185af7cc4bbbb998a071e2`。
-
-## 自训练与历史阶段
-
-实际命令见 `evidence/commands.txt`。训练分三阶段，选中 checkpoint 的更新数为 100、200、200；命令的 `--updates` 是预算上限，并未全部耗尽。在模型保存后人工停止训练、调整后续阶段，最终因原始赛道验证成功而停止继续训练，停止退出码为 143。
-
-| 阶段 | 原始 run | 选中 checkpoint | 保留的实现 |
-| --- | --- | --- | --- |
-| 随机权重初训 | `26-12-07_11-12-41-309857_PPO` | `agent_2400.pt` | `evidence/training_v1/` |
-| 扩大地形课程 | `26-12-07_11-16-56-818642_PPO` | `agent_4800.pt` | `evidence/training_v2/` |
-| 增加前进奖励 | `26-12-07_11-22-40-926193_PPO` | `agent_4800.pt` | `code/` |
-
-阶段代码有变化，历史命令须配合对应源码快照。可用以下入口加载历史版本，在新 run 中训练相同数量的更新；续训参数中的时间目录需替换为新产生的实际 run。
-
-```bash
-source code/env.sh
-source/.venv/bin/python code/prepare_training_terrain.py
-
-# 阶段 1：从头训练 100 次更新
-source/.venv/bin/python code/reproduce_stage.py --stage 1 -- \
-  --num-envs 256 --updates 100 --seed 42
-
-# 阶段 2：使用本包阶段 1 的选中模型，训练 200 次更新
-source/.venv/bin/python code/reproduce_stage.py --stage 2 -- \
-  --num-envs 256 --updates 200 --seed 42 --training-lod --curriculum-start 2400 \
-  --resume runs/vbot-week8-arena/26-12-07_11-12-41-309857_PPO/checkpoints/agent_2400.pt
-
-# 阶段 3：使用本包阶段 2 的选中模型，训练 200 次更新
-source/.venv/bin/python code/reproduce_stage.py --stage 3 -- \
-  --num-envs 256 --updates 200 --seed 42 --training-lod --curriculum-start -4800 \
-  --resume runs/vbot-week8-arena/26-12-07_11-16-56-818642_PPO/checkpoints/agent_4800.pt
-```
-
-第二、三阶段为提高训练速度使用 512×182 的高度图，原始分辨率为 3060×1090；最终验证和视频用原始高度图。坡道、平台、围墙和机器人几何保持不变。求解器 20 次迭代、容差 1e-5，物理步长 0.01 s、控制步长 0.02 s。训练改动、早期失败回放和来源记录均可查阅 `evidence/`。
-
-## 重新生成提交物
-
-```bash
-uv pip install --python source/.venv/bin/python -r requirements-tools.txt
-source/.venv/bin/python code/make_figures.py
-source/.venv/bin/python code/build_report.py
-```
-
-`capture_evidence.py` 还需要本机桌面工具 Konsole、xdotool、wmctrl 和运行于 6010 端口的 TensorBoard。现有截图均已保留，无需为了回放重装这些工具。
-
-## 优化验证与双视角视频
-
-新增验证保持提交模型、官方原始地形和动力学参数一致。平均动作推理是确定性的，因此不同 seed 本身不代表不同扰动；`robustness.py` 明确设置不同的起点坐标和朝向。测试范围为原 START 中心 x/y 各 ±0.15 m、朝向 ±8°，共原起点 1 组、边界组合 8 组、预先生成的随机起点 12 组，全部结果保留。
-
-| 速度上限 | 两区进入且到达平台、无失败 | 同时连续停稳 3 秒 |
-| --- | --- | --- |
-| 0.6 m/s（保留） | 18/21（85.7%） | 13/21 |
-| 0.5 m/s（对照） | 14/21（66.7%） | 11/21 |
-
-这是给定扰动集合的实测通过率，不代表所有部署条件。原速度下的 3 个失败案例全部在坑洼区域，见 `evidence/robustness/summary.json`。两批共 42 次回放的 304 项轨迹一致性检查通过；完整协议、日志、状态文件均随包提供。
-
-更严格停稳要求四脚在平台内、至少三脚真实接触、机身高度与姿态达标、实际三维线速度 ≤0.1 m/s、角速度范数 ≤0.2 rad/s，连续 3 秒。原起点在 20.20 秒首次确认，30 秒内最长连续满足 12.80 秒。区域附加验证要求机身距原路点 <0.35 m、存在距路点 <0.65 m 的真实支撑脚、无机身接触，连续 ≥0.10 秒；笑脸和 GO 最长分别满足 0.64 和 0.96 秒。这些是本地补充检查，不是官方比赛区域边界或计分规则。
-
-```bash
-source code/env.sh
-# 延长原起点的连续物理回放，保留速度、角速度和接触原始状态
-source/.venv/bin/python code/evaluate.py --checkpoint models/vbot_week8.pt \
-  --mode score --seconds 35 --minimum-seconds 30 --output evidence/optimized_baseline
-source/.venv/bin/python code/optimization_audit.py
-
-# 复现完整扰动测试及速度对照
-source/.venv/bin/python code/robustness.py
-source/.venv/bin/python code/robustness.py --speed .5 --output evidence/robustness_speed05
-source/.venv/bin/python code/verify_robustness.py
-
-# 生成同一轨迹的双视角展示，不重新进行物理仿真
-python3 code/prepare.py
-source/.venv/bin/python code/presentation_video.py
-```
-
-双视角展示为 1920×1080、25 fps，左侧全景、右侧原生跟随相机，两者使用相同时间点的已保存真实 link poses。相机仅增加到独立的渲染 XML，不改变机器人或地形；每帧对应的轨迹索引、哈希记录于 `evidence/presentation_manifest.json`。界面明确标注“真实轨迹逐帧重渲染”，原始直接录制的连续视频仍作为基础实操证据。优化前的说明与 PDF 保存于 `evidence/before_optimization/`。
+紧凑 ZIP 包含当前提交所需文件和源码快照，官方大资产及虚拟环境通过准备脚本恢复。生成报告需安装 `requirements-tools.txt`，执行 `code/write_gait_report.py`、`code/gait_figures.py`、`code/build_report.py`。

@@ -1,32 +1,31 @@
-Object count 1458 exceeds defined trailer size 1453
 {
-  "files": 287,
-  "pdf_pages": 9,
+  "files": 95,
+  "pdf_pages": 7,
   "zip_integrity": "passed",
   "deliverables": {
     "第八周作业.pdf": {
-      "bytes": 3409682,
-      "sha256": "c0545b7af9f102c2459554ef3ed12b3c4fa5046efdd3f28eda9a72973005ff21"
+      "bytes": 2764683,
+      "sha256": "585a8b42316bee50407d11fa106f522c1ce90248bdfada1920a18d2bd169e0d2"
     },
     "第八周作业.html": {
-      "bytes": 3274339,
-      "sha256": "2e37aae0cec457c08923a13d9936d503bd5d339c821275517b343c303ca02e02"
+      "bytes": 2301344,
+      "sha256": "a6e4cf643355ec2cbf6a9820fc760849acc01b7ca303f64f956c9da46e144dd8"
     },
     "第八周提交材料.zip": {
-      "bytes": 94883943,
-      "sha256": "6632eb807603eac6ce3a0f6dec455239c1a5a791c274a922b6598341ffb21a0f"
+      "bytes": 32398384,
+      "sha256": "a4a88ae5310b3ea9eacf05b00f687a031233518e27a706be33e56e2aa4d0c5b0"
     },
-    "models/vbot_week8.pt": {
-      "bytes": 1324853,
-      "sha256": "a7a9b256cb1e8e029601b70840c7939371d2e1808d185af7cc4bbbb998a071e2"
+    "models/vbot_week8_gait.pt": {
+      "bytes": 1337141,
+      "sha256": "03ec9ed17d8b5f86b950f4512441de7897aa8b0acaf0acc58c908d2e6fdab490"
     },
-    "videos/VBot_START_得分区_2026平台.mp4": {
-      "bytes": 564457,
-      "sha256": "545f263b9822a0961c5962a3c8aaf5b8875bbfeecd6d1cef31177f77cbb30a34"
+    "videos/VBot_步态修正版_连续原始.mp4": {
+      "bytes": 972663,
+      "sha256": "c63318e841d438cefa0c99f43a8728d08f40dcf1b62e31870cd4cc888b839db2"
     },
-    "videos/VBot_双视角_状态展示.mp4": {
-      "bytes": 7113246,
-      "sha256": "fe70614ddd013aae48aa7b62ed3b1464ce312ba386acd20c8fc6cd4871be82e4"
+    "videos/VBot_步态修正版_近景.mp4": {
+      "bytes": 8401999,
+      "sha256": "c32a01a06e6d0899ba73a92dd6e17da9a95209cbae81dfe6faba4d162aab68b1"
     }
   }
 }

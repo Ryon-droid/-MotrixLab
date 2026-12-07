@@ -1,0 +1,20 @@
+VBot gait correction | actual self-trained checkpoint chain
+Method: diagonal trot reference + bounded residual PPO
+No old navigation or course checkpoint initialization.
+
+flat           envs=256 updates=100 env_steps= 614400 26-12-07_12-19-41-528295_PPO
+terrain        envs=128 updates=250 env_steps= 768000 26-12-07_12-24-59-753316_PPO
+attitude       envs=128 updates=100 env_steps= 307200 26-12-07_12-39-01-869817_PPO
+final_control  envs=128 updates= 50 env_steps= 153600 26-12-07_12-45-06-272267_PPO
+
+Selected total: 500 PPO updates / 1843200 environment steps.
+Final training command:
+source/.venv/bin/python -u code/train_gait.py --updates 50 --num-envs 128 --stage 3
+  --resume runs/vbot-week8-gait/26-12-07_12-39-01-869817_PPO/checkpoints/agent_2400.pt
+
+Actual final-stage stdout tail:
+100%|█████████▉| 1197/1200 [01:17<00:00, 19.26it/s]
+100%|█████████▉| 1199/1200 [01:17<00:00, 19.22it/s]
+100%|██████████| 1200/1200 [01:17<00:00, 15.44it/s]
+[skrl:INFO] Closing environment
+[skrl:INFO] Environment closed

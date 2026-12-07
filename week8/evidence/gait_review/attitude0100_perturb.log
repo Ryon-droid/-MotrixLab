@@ -1,0 +1,128 @@
+Motphys profiler initialized: disabled
+[33;20m[skrl:WARNING] Using `from skrl.envs.torch import ...` is deprecated and will be removed in future versions.[0m
+[33;20m[skrl:WARNING]  - Import loaders using `from skrl.envs.loaders.torch import ...`[0m
+[33;20m[skrl:WARNING]  - Import wrappers using `from skrl.envs.wrappers.torch import ...`[0m
+{"t": 0.02, "position": [0.09986434876918793, -2.499356746673584, 0.3185769319534302], "target": 0, "contacts": 1, "on_platform": false}
+{"t": 5.0200000000000005, "position": [0.1635436862707138, -0.6534484028816223, 0.3855578899383545], "target": 0, "contacts": 3, "on_platform": false}
+{"t": 10.02, "position": [-0.3684265613555908, 0.11023358255624771, 0.3530814051628113], "target": 1, "contacts": 3, "on_platform": false}
+{"t": 15.02, "position": [-0.45430490374565125, 1.3198926448822021, 0.3274160921573639], "target": 1, "contacts": 2, "on_platform": false}
+{"t": 20.02, "position": [0.1112268939614296, 3.4818615913391113, 0.7064437866210938], "target": 1, "contacts": 3, "on_platform": false}
+{"t": 25.02, "position": [0.4158032238483429, 5.7464799880981445, 1.3125333786010742], "target": 2, "contacts": 3, "on_platform": false}
+{"t": 30.02, "position": [0.22309525310993195, 7.6182861328125, 1.6125144958496094], "target": 2, "contacts": 3, "on_platform": true}
+{"t": 35.02, "position": [0.2546849250793457, 7.597900867462158, 1.6053271293640137], "target": 2, "contacts": 4, "on_platform": true}
+{
+  "checkpoint": "/home/ubuntu/Desktop/-MotrixLab/week8/runs/vbot-week8-gait/26-12-07_12-39-01-869817_PPO/checkpoints/agent_2400.pt",
+  "checkpoint_sha256": "0fcc9fba592554d18cacca483542cd373af511bab3689104795c6f56a6614667",
+  "mode": "score",
+  "cfg": {
+    "model_file": "/home/ubuntu/Desktop/-MotrixLab/week8/assets/vbot_official/vbot/xmls/scene_week8_replay.xml",
+    "sim_dt": 0.005,
+    "max_episode_seconds": 46.0,
+    "ctrl_dt": 0.02,
+    "render_spacing": 12.0,
+    "training": false,
+    "max_speed": 0.35,
+    "action_scale": 0.18,
+    "kp": 80.0,
+    "kd": 3.0,
+    "solver_iterations": 40,
+    "solver_tolerance": 1e-05,
+    "replay_x": 0.1,
+    "replay_y": -2.5,
+    "replay_yaw_offset": 0.08726646259971647,
+    "gait_period": 0.5,
+    "stance_ratio": 0.6,
+    "foot_clearance": 0.1,
+    "standing_height": 0.3,
+    "terrain_aware": false,
+    "pitch_feedback_sign": -1.0,
+    "stop_radius": 0.3,
+    "stand_residual_scale": 0.0
+  },
+  "route": [
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      4.300000190734863
+    ],
+    [
+      0.0,
+      7.75
+    ]
+  ],
+  "seed": 42,
+  "controller": "diagonal trot reference + bounded residual PPO",
+  "motrixsim": "0.5.0b2",
+  "torch": "2.7.0+cu128",
+  "initial_position": [
+    0.10000000149011612,
+    -2.5,
+    0.3199999928474426
+  ],
+  "final_position": [
+    0.25612929463386536,
+    7.598981857299805,
+    1.6054661273956299
+  ],
+  "simulated_seconds": 38.0,
+  "platform_reached": true,
+  "failure": false,
+  "scoring_regions_entered": 2,
+  "events": [
+    {
+      "time": 5.9,
+      "event": "scoring_region_entered",
+      "region": "central_smile",
+      "position": [
+        0.04669651389122009,
+        -0.3451653718948364,
+        0.35644930601119995
+      ],
+      "confirmed_contacts": 2,
+      "formal_competition_score": null
+    },
+    {
+      "time": 21.14,
+      "event": "scoring_region_entered",
+      "region": "central_GO",
+      "position": [
+        0.17002800107002258,
+        4.003495693206787,
+        0.8516879677772522
+      ],
+      "confirmed_contacts": 2,
+      "formal_competition_score": null
+    },
+    {
+      "time": 28.86,
+      "event": "platform_arrival_confirmed",
+      "position": [
+        0.2240085005760193,
+        7.575534820556641,
+        1.6054924726486206
+      ],
+      "consecutive_support_seconds": 1.0
+    },
+    {
+      "time": 37.800000000000004,
+      "event": "strict_standing_confirmed",
+      "consecutive_seconds": 3.0
+    }
+  ],
+  "video_frames": 0,
+  "strict_standing": {
+    "reached_3s": true,
+    "confirmed_time": 37.800000000000004,
+    "longest_seconds": 3.2,
+    "criteria": {
+      "minimum_contacts": 3,
+      "max_linear_speed_mps": 0.1,
+      "max_angular_speed_radps": 0.2,
+      "hold_seconds": 3.0
+    }
+  },
+  "note": "Entry records are for the homework simplification, not formal competition scores. Replay has no resets or pose corrections."
+}

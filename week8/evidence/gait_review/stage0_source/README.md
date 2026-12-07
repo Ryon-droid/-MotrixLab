@@ -1,0 +1,1 @@
+Preserved implementation for the selected stage0 training process. Historical evaluator variants changed reference feedback/turn/stop logic; each evaluation summary records its actual configuration. Final stage 3 uses current code/gait_task.py.

@@ -1,0 +1,103 @@
+Motphys profiler initialized: disabled
+[33;20m[skrl:WARNING] Using `from skrl.envs.torch import ...` is deprecated and will be removed in future versions.[0m
+[33;20m[skrl:WARNING]  - Import loaders using `from skrl.envs.loaders.torch import ...`[0m
+[33;20m[skrl:WARNING]  - Import wrappers using `from skrl.envs.wrappers.torch import ...`[0m
+{"t": 0.02, "position": [8.185820479411632e-05, -2.4995839595794678, 0.3187122941017151], "target": 0, "contacts": 1, "on_platform": false}
+{"t": 5.0200000000000005, "position": [0.667529821395874, -0.7780868411064148, 0.3654016852378845], "target": 0, "contacts": 3, "on_platform": false}
+{"t": 10.02, "position": [0.07754639536142349, 0.08844985067844391, 0.3077239394187927], "target": 1, "contacts": 4, "on_platform": false}
+{"t": 15.02, "position": [-0.6996690034866333, 0.9322249889373779, 0.32588472962379456], "target": 1, "contacts": 2, "on_platform": false}
+{
+  "checkpoint": "/home/ubuntu/Desktop/-MotrixLab/week8/runs/vbot-week8-gait/26-12-07_12-24-59-753316_PPO/checkpoints/agent_4800.pt",
+  "checkpoint_sha256": "0d152da9b39d473713abe3f841021aa0f5ba50277a812fe4169d7cdc92e72be5",
+  "mode": "score",
+  "cfg": {
+    "model_file": "/home/ubuntu/Desktop/-MotrixLab/week8/assets/vbot_official/vbot/xmls/scene_week8_replay.xml",
+    "sim_dt": 0.005,
+    "max_episode_seconds": 46.0,
+    "ctrl_dt": 0.02,
+    "render_spacing": 12.0,
+    "training": false,
+    "max_speed": 0.35,
+    "action_scale": 0.18,
+    "kp": 80.0,
+    "kd": 3.0,
+    "solver_iterations": 40,
+    "solver_tolerance": 1e-05,
+    "replay_x": 0.0,
+    "replay_y": -2.5,
+    "replay_yaw_offset": 0.0,
+    "gait_period": 0.5,
+    "stance_ratio": 0.6,
+    "foot_clearance": 0.1,
+    "standing_height": 0.3,
+    "terrain_aware": true
+  },
+  "route": [
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      4.300000190734863
+    ],
+    [
+      0.0,
+      7.75
+    ]
+  ],
+  "seed": 42,
+  "controller": "diagonal trot reference + bounded residual PPO",
+  "motrixsim": "0.5.0b2",
+  "torch": "2.7.0+cu128",
+  "initial_position": [
+    0.0,
+    -2.5,
+    0.3199999928474426
+  ],
+  "final_position": [
+    -0.4020506739616394,
+    1.0558043718338013,
+    0.3325452506542206
+  ],
+  "simulated_seconds": 16.1,
+  "platform_reached": false,
+  "failure": true,
+  "scoring_regions_entered": 1,
+  "events": [
+    {
+      "time": 9.200000000000001,
+      "event": "scoring_region_entered",
+      "region": "central_smile",
+      "position": [
+        0.32676374912261963,
+        -0.11259206384420395,
+        0.36426010727882385
+      ],
+      "confirmed_contacts": 2,
+      "formal_competition_score": null
+    },
+    {
+      "time": 16.1,
+      "event": "fallen_or_out_of_bounds",
+      "position": [
+        -0.4020506739616394,
+        1.0558043718338013,
+        0.3325452506542206
+      ]
+    }
+  ],
+  "video_frames": 0,
+  "strict_standing": {
+    "reached_3s": false,
+    "confirmed_time": null,
+    "longest_seconds": 0.0,
+    "criteria": {
+      "minimum_contacts": 3,
+      "max_linear_speed_mps": 0.1,
+      "max_angular_speed_radps": 0.2,
+      "hold_seconds": 3.0
+    }
+  },
+  "note": "Entry records are for the homework simplification, not formal competition scores. Replay has no resets or pose corrections."
+}

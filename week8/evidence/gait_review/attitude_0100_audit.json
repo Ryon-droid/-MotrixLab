@@ -1,0 +1,35 @@
+{
+  "trajectory": "evidence/gait_review/attitude_0100/trajectory.npz",
+  "metrics": {
+    "moving_samples": 721,
+    "moving_contact_duty": {
+      "FR": 0.5589459084604715,
+      "FL": 0.5090152565880721,
+      "RR": 0.5686546463245492,
+      "RL": 0.6380027739251041
+    },
+    "moving_contact_slip_mean_mps": 0.11252044886350632,
+    "moving_contact_slip_fraction_above_02": 0.12482662968099861,
+    "moving_flight_fraction": 0.008321775312066574,
+    "moving_longest_flight_seconds": 0.03999999999999915,
+    "standing_samples": 1382,
+    "standing_contact_duty": {
+      "FR": 0.9862518089725036,
+      "FL": 0.992040520984081,
+      "RR": 0.9384949348769899,
+      "RL": 0.9725036179450073
+    },
+    "raw_action_peak": 3.5178122520446777,
+    "physical_contact_velocity_mean_mps": 0.5757256746292114,
+    "physical_contact_velocity_fraction_above_02": 0.926829268292683,
+    "applied_action_peak": 1.0
+  },
+  "checks": {
+    "contact_slide_mean_below_015": true,
+    "all_feet_participate_in_standing": true,
+    "no_sustained_flight": true
+  },
+  "numeric_review_pass": true,
+  "review_status": "requires human visual review; navigation success alone is insufficient",
+  "slip_estimator": "finite difference of saved world-space foot positions during consecutive contact samples"
+}

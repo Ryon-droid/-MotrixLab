@@ -1,0 +1,51 @@
+{
+  "method": "diagonal trot IK reference + bounded residual PPO; deterministic symmetric standing when navigation stop is commanded",
+  "initialization": "random new policy; old navigation weights not loaded",
+  "stages": [
+    {
+      "stage": "flat",
+      "num_envs": 256,
+      "run": "26-12-07_12-19-41-528295_PPO",
+      "checkpoint": "runs/vbot-week8-gait/26-12-07_12-19-41-528295_PPO/checkpoints/agent_2400.pt",
+      "batched_steps": 2400,
+      "updates": 100,
+      "environment_steps": 614400,
+      "sha256": "809bf7bf136f9809b0ae4a57dbb968d3b940fb0b138e50a33bc43f37ac5a470b"
+    },
+    {
+      "stage": "terrain",
+      "num_envs": 128,
+      "run": "26-12-07_12-24-59-753316_PPO",
+      "checkpoint": "runs/vbot-week8-gait/26-12-07_12-24-59-753316_PPO/checkpoints/agent_6000.pt",
+      "batched_steps": 6000,
+      "updates": 250,
+      "environment_steps": 768000,
+      "sha256": "c32d752190475244039408773b9f0cf07c2a4486025c05ff29863031ab5dfb11"
+    },
+    {
+      "stage": "attitude",
+      "num_envs": 128,
+      "run": "26-12-07_12-39-01-869817_PPO",
+      "checkpoint": "runs/vbot-week8-gait/26-12-07_12-39-01-869817_PPO/checkpoints/agent_2400.pt",
+      "batched_steps": 2400,
+      "updates": 100,
+      "environment_steps": 307200,
+      "sha256": "0fcc9fba592554d18cacca483542cd373af511bab3689104795c6f56a6614667"
+    },
+    {
+      "stage": "final_control",
+      "num_envs": 128,
+      "run": "26-12-07_12-45-06-272267_PPO",
+      "checkpoint": "runs/vbot-week8-gait/26-12-07_12-45-06-272267_PPO/checkpoints/agent_1200.pt",
+      "batched_steps": 1200,
+      "updates": 50,
+      "environment_steps": 153600,
+      "sha256": "03ec9ed17d8b5f86b950f4512441de7897aa8b0acaf0acc58c908d2e6fdab490"
+    }
+  ],
+  "total_selected_updates": 500,
+  "total_selected_environment_steps": 1843200,
+  "model": "models/vbot_week8_gait.pt",
+  "sha256": "03ec9ed17d8b5f86b950f4512441de7897aa8b0acaf0acc58c908d2e6fdab490",
+  "status": "Final selected policy recorded on original terrain; independent replay and local numeric gait checks passed. Close-view review included flat, rough, ramp, and four-foot stop."
+}

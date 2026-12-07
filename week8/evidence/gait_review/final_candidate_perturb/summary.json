@@ -1,0 +1,116 @@
+{
+  "checkpoint": "/home/ubuntu/Desktop/-MotrixLab/week8/runs/vbot-week8-gait/26-12-07_12-45-06-272267_PPO/checkpoints/agent_1200.pt",
+  "checkpoint_sha256": "03ec9ed17d8b5f86b950f4512441de7897aa8b0acaf0acc58c908d2e6fdab490",
+  "mode": "score",
+  "cfg": {
+    "model_file": "/home/ubuntu/Desktop/-MotrixLab/week8/assets/vbot_official/vbot/xmls/scene_week8_replay.xml",
+    "sim_dt": 0.005,
+    "max_episode_seconds": 56.0,
+    "ctrl_dt": 0.02,
+    "render_spacing": 12.0,
+    "training": false,
+    "max_speed": 0.35,
+    "action_scale": 0.18,
+    "kp": 80.0,
+    "kd": 3.0,
+    "solver_iterations": 40,
+    "solver_tolerance": 1e-05,
+    "replay_x": -0.1,
+    "replay_y": -2.5,
+    "replay_yaw_offset": -0.08726646259971647,
+    "gait_period": 0.5,
+    "stance_ratio": 0.6,
+    "foot_clearance": 0.1,
+    "standing_height": 0.3,
+    "terrain_aware": false,
+    "pitch_feedback_sign": -1.0,
+    "stop_radius": 0.3,
+    "stand_residual_scale": 0.0
+  },
+  "route": [
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      4.300000190734863
+    ],
+    [
+      0.0,
+      7.75
+    ]
+  ],
+  "seed": 42,
+  "controller": "diagonal trot reference + bounded residual PPO",
+  "motrixsim": "0.5.0b2",
+  "torch": "2.7.0+cu128",
+  "initial_position": [
+    -0.10000000149011612,
+    -2.5,
+    0.3199999928474426
+  ],
+  "final_position": [
+    0.17030009627342224,
+    7.5228681564331055,
+    1.6043494939804077
+  ],
+  "simulated_seconds": 42.0,
+  "platform_reached": true,
+  "failure": false,
+  "scoring_regions_entered": 2,
+  "events": [
+    {
+      "time": 6.58,
+      "event": "scoring_region_entered",
+      "region": "central_smile",
+      "position": [
+        0.3174765408039093,
+        -0.1395815908908844,
+        0.3690643906593323
+      ],
+      "confirmed_contacts": 2,
+      "formal_competition_score": null
+    },
+    {
+      "time": 18.18,
+      "event": "scoring_region_entered",
+      "region": "central_GO",
+      "position": [
+        0.1719682663679123,
+        3.9952006340026855,
+        0.8538393974304199
+      ],
+      "confirmed_contacts": 2,
+      "formal_competition_score": null
+    },
+    {
+      "time": 25.580000000000002,
+      "event": "platform_arrival_confirmed",
+      "position": [
+        0.17356501519680023,
+        7.5177998542785645,
+        1.6032259464263916
+      ],
+      "consecutive_support_seconds": 1.0
+    },
+    {
+      "time": 28.46,
+      "event": "strict_standing_confirmed",
+      "consecutive_seconds": 3.0
+    }
+  ],
+  "video_frames": 0,
+  "strict_standing": {
+    "reached_3s": true,
+    "confirmed_time": 28.46,
+    "longest_seconds": 16.54,
+    "criteria": {
+      "minimum_contacts": 3,
+      "max_linear_speed_mps": 0.1,
+      "max_angular_speed_radps": 0.2,
+      "hold_seconds": 3.0
+    }
+  },
+  "note": "Entry records are for the homework simplification, not formal competition scores. Replay has no resets or pose corrections."
+}

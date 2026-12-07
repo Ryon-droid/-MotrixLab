@@ -1,0 +1,31 @@
+{
+  "trajectory": "evidence/optimized_baseline/trajectory.npz",
+  "metrics": {
+    "moving_samples": 744,
+    "moving_contact_duty": {
+      "FR": 0.28897849462365593,
+      "FL": 0.4475806451612903,
+      "RR": 0.5779569892473119,
+      "RL": 0.5120967741935484
+    },
+    "moving_contact_slip_mean_mps": 0.32135799527168274,
+    "moving_contact_slip_fraction_above_02": 0.40556660039761433,
+    "moving_flight_fraction": 0.04973118279569892,
+    "moving_longest_flight_seconds": 0.05999999999999872,
+    "standing_contact_duty": {
+      "FR": 1.0,
+      "FL": 1.0,
+      "RR": 1.0,
+      "RL": 0.0
+    },
+    "raw_action_peak": 5.228407859802246
+  },
+  "checks": {
+    "contact_slide_mean_below_015": false,
+    "all_feet_participate_in_standing": false,
+    "no_sustained_flight": true
+  },
+  "numeric_review_pass": false,
+  "review_status": "requires human visual review; navigation success alone is insufficient",
+  "slip_estimator": "finite difference of saved world-space foot positions during consecutive contact samples"
+}

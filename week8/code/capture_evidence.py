@@ -10,8 +10,8 @@ from playwright.sync_api import sync_playwright
 ROOT = Path(__file__).resolve().parents[1]
 
 
-def terminal():
-    command = """#!/bin/bash
+def terminal(name="training_terminal",commands=None):
+    command = commands or """#!/bin/bash
 set -e
 printf 'WEEK 8 | ACTUAL TRAINING AND SAVED CHECKPOINT\n\n'
 cat evidence/training_terminal_excerpt.txt
@@ -39,7 +39,7 @@ source/.venv/bin/python -c 'import json; d=json.load(open("evidence/final_replay
             values = subprocess.check_output(["xdotool", "getwindowgeometry", "--shell", window], text=True)
             geometry = dict(line.split("=", 1) for line in values.splitlines())
             x, y, w, h = (int(geometry[k]) for k in ("X", "Y", "WIDTH", "HEIGHT"))
-            ImageGrab.grab(xdisplay=":20").crop((x, y, x + w, y + h)).save(ROOT / "evidence/training_terminal.png")
+            ImageGrab.grab(xdisplay=":20").crop((x, y, x + w, y + h)).save(ROOT / "evidence" / (name+".png"))
         finally:
             process.terminate()
             process.wait(timeout=10)

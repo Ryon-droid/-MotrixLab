@@ -38,7 +38,7 @@ def main():
     p:has(>img) {break-inside:avoid} li {margin:4pt 0} ol,ul {padding-left:18pt}
     @media screen {body {max-width:1000px;margin:32px auto;padding:0 24px}}
     """
-    markup = f'<!doctype html><html lang="zh-CN"><meta charset="utf-8"><title>第八周作业：VBot 越障导航</title><style>{css}</style><body>{body}</body></html>'
+    markup = f'<!doctype html><html lang="zh-CN"><meta charset="utf-8"><title>第八周作业：VBot 步态修正版</title><style>{css}</style><body>{body}</body></html>'
     for src in re.findall(r'<img[^>]+src="([^"]+)"', markup):
         path = ROOT / src
         if not path.is_file():
@@ -67,16 +67,39 @@ def main():
             uri = str(action.get("/URI", ""))
             if uri.startswith(ROOT.as_uri() + "/"):
                 action[NameObject("/URI")] = TextStringObject(unquote(uri[len(ROOT.as_uri()) + 1:]))
-    writer.add_metadata({"/Title": "第八周结营作业：VBot 越障导航"})
+    writer.add_metadata({"/Title": "第八周结营作业：VBot 步态修正版"})
     with pdf.open("wb") as f:
         writer.write(f)
 
     files = {"第八周作业.pdf", "第八周作业.html", "answer.md", "README.md", "requirements.lock.txt", "requirements-tools.txt", ".gitignore", "assets/official-source.tar.gz"}
-    for folder in ("code", "evidence", "videos", "models"):
-        for path in (ROOT / folder).rglob("*"):
-            if path.is_file() and "__pycache__" not in path.parts and path.name not in {"deliverable_manifest.json", "build_report.log"}:
-                files.add(str(path.relative_to(ROOT)))
-    selection = json.loads((ROOT / "evidence/training_selection.json").read_text())
+    for path in (ROOT/'code').glob('*'):
+        if path.is_file():files.add(str(path.relative_to(ROOT)))
+    # Current, reviewable submission only. Superseded navigation and abandoned
+    # experiments remain in the repository, but must not masquerade as final.
+    for folder in ('evidence/gait_final','evidence/gait_review/final_candidate',
+                   'evidence/gait_review/final_candidate_perturb',
+                   'evidence/gait_review/stage0_source','evidence/gait_review/stage1_source',
+                   'evidence/gait_review/stage2_source'):
+        for path in (ROOT/folder).rglob('*'):
+            if path.is_file() and '__pycache__' not in path.parts:files.add(str(path.relative_to(ROOT)))
+    files.update([
+        'models/vbot_week8_gait.pt','videos/VBot_步态修正版_近景.mp4','videos/VBot_步态修正版_连续原始.mp4',
+        'evidence/gait_training_selection.json','evidence/gait_training_terminal_excerpt.txt',
+        'evidence/gait_training_terminal.png','evidence/gait_final_verification.json',
+        'evidence/gait_final_verification.log','evidence/gait_close_video_manifest.json',
+        'evidence/gait_review/REVIEW.md','evidence/gait_review/old_physical_audit.json',
+        'evidence/gait_review/old_model_physical_velocities/trajectory.npz',
+        'evidence/gait_review/old_model_physical_velocities/summary.json',
+        'evidence/gait_review/final_gait_measurements.png','evidence/gait_review/final_gait_keyframes.png',
+        'evidence/source_manifest.json','evidence/collision_names.json',
+        'evidence/updated_asset_comparison.json','evidence/training_terrain.json',
+        'evidence/installed_versions.txt','evidence/environment_install_mirror.log',
+        'evidence/course/作业要求.full.txt','evidence/course/结营作业布置.full.txt',
+    ])
+    for stage in range(4):
+        files.add(f'evidence/gait_review/training_stage{stage}.json')
+        files.add(f'evidence/gait_review/train_stage{stage}.log')
+    selection = json.loads((ROOT / "evidence/gait_training_selection.json").read_text())
     for stage in selection["stages"]:
         files.add(stage["checkpoint"])
         run = ROOT / stage["checkpoint"]
@@ -93,7 +116,7 @@ def main():
         if bad:
             raise RuntimeError(bad)
     result = {"files": len(files), "pdf_pages": len(writer.pages), "zip_integrity": "passed",
-              "deliverables": {name: {"bytes": (ROOT / name).stat().st_size, "sha256": hashlib.sha256((ROOT / name).read_bytes()).hexdigest()} for name in [pdf.name, html.name, archive.name, "models/vbot_week8.pt", "videos/VBot_START_得分区_2026平台.mp4", "videos/VBot_双视角_状态展示.mp4"]}}
+              "deliverables": {name: {"bytes": (ROOT / name).stat().st_size, "sha256": hashlib.sha256((ROOT / name).read_bytes()).hexdigest()} for name in [pdf.name, html.name, archive.name, "models/vbot_week8_gait.pt", "videos/VBot_步态修正版_连续原始.mp4", "videos/VBot_步态修正版_近景.mp4"]}}
     (ROOT / "evidence/deliverable_manifest.json").write_text(json.dumps(result, ensure_ascii=False, indent=2))
     print(json.dumps(result, ensure_ascii=False, indent=2))
 

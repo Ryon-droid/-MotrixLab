@@ -1,0 +1,102 @@
+{
+  "checks": {
+    "model_hash_matches": true,
+    "starts_at_START": true,
+    "timestamps_continuous": true,
+    "no_failure_or_reset": true,
+    "no_body_contact": true,
+    "no_pose_discontinuity": true,
+    "remains_in_bounds": true,
+    "two_ordered_region_entries": true,
+    "platform_reached": true,
+    "three_second_standing_recomputed": true,
+    "standing_trace_matches": true,
+    "actual_residual_bounded": true,
+    "physical_torque_limits": true,
+    "phase_and_normal_joint_action_observations": true,
+    "gait_numeric_review": true,
+    "central_smile_entry_recomputed": true,
+    "central_GO_entry_recomputed": true,
+    "video_run_reproduces_selected_trace": true
+  },
+  "all_checks_pass": true,
+  "gait_audit": {
+    "trajectory": "/home/ubuntu/Desktop/-MotrixLab/week8/evidence/gait_final/trajectory.npz",
+    "metrics": {
+      "moving_samples": 1317,
+      "moving_contact_duty": {
+        "FR": 0.5034168564920274,
+        "FL": 0.5261958997722096,
+        "RR": 0.6355353075170843,
+        "RL": 0.6089597570235383
+      },
+      "moving_contact_slip_mean_mps": 0.08892419934272766,
+      "moving_contact_slip_fraction_above_02": 0.10273715785526809,
+      "moving_flight_fraction": 0.002277904328018223,
+      "moving_longest_flight_seconds": 0.03999999999999915,
+      "standing_samples": 443,
+      "standing_contact_duty": {
+        "FR": 0.9954853273137697,
+        "FL": 0.9954853273137697,
+        "RR": 1.0,
+        "RL": 0.9954853273137697
+      },
+      "raw_action_peak": 3.7902770042419434,
+      "physical_contact_velocity_mean_mps": 0.5513138771057129,
+      "physical_contact_velocity_fraction_above_02": 0.9078464106844741,
+      "applied_action_peak": 1.0
+    },
+    "checks": {
+      "contact_slide_mean_below_015": true,
+      "all_feet_participate_in_standing": true,
+      "no_sustained_flight": true
+    },
+    "numeric_review_pass": true,
+    "review_status": "requires human visual review; navigation success alone is insufficient",
+    "slip_estimator": "finite difference of saved world-space foot positions during consecutive contact samples"
+  },
+  "model_sha256": "03ec9ed17d8b5f86b950f4512441de7897aa8b0acaf0acc58c908d2e6fdab490",
+  "events": [
+    {
+      "time": 6.3,
+      "event": "scoring_region_entered",
+      "region": "central_smile",
+      "position": [
+        0.2922630310058594,
+        -0.18560579419136047,
+        0.3434686064720154
+      ],
+      "confirmed_contacts": 4,
+      "formal_competition_score": null
+    },
+    {
+      "time": 17.080000000000002,
+      "event": "scoring_region_entered",
+      "region": "central_GO",
+      "position": [
+        0.20345057547092438,
+        4.016493320465088,
+        0.8662184476852417
+      ],
+      "confirmed_contacts": 1,
+      "formal_competition_score": null
+    },
+    {
+      "time": 27.38,
+      "event": "platform_arrival_confirmed",
+      "position": [
+        0.25762152671813965,
+        7.598705768585205,
+        1.6056288480758667
+      ],
+      "consecutive_support_seconds": 1.0
+    },
+    {
+      "time": 31.92,
+      "event": "strict_standing_confirmed",
+      "consecutive_seconds": 3.0
+    }
+  ],
+  "visual_review": "Close camera reviewed at normal playback speed on flat, rough, ramp and final stance. No claim of zero slip or universal gait robustness.",
+  "method": "Hybrid reference trot + own trained residual PPO. Final stop transitions to deterministic symmetric joint posture; no body teleportation or extra forces."
+}

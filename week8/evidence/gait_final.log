@@ -1,0 +1,136 @@
+Motphys profiler initialized: disabled
+[33;20m[skrl:WARNING] Using `from skrl.envs.torch import ...` is deprecated and will be removed in future versions.[0m
+[33;20m[skrl:WARNING]  - Import loaders using `from skrl.envs.loaders.torch import ...`[0m
+[33;20m[skrl:WARNING]  - Import wrappers using `from skrl.envs.wrappers.torch import ...`[0m
+2026-12-07T04:48:43.298283Z  WARN wgpu_hal::vulkan::instance: Unable to find extension: VK_EXT_physical_device_drm
+ALSA lib dlmisc.c:287:(snd1_dlobj_cache_get) Cannot open shared library /usr/lib64/alsa-lib/libasound_module_pcm_pipewire.so ((null): /usr/lib64/alsa-lib/libasound_module_pcm_pipewire.so: cannot open shared object file: No such file or directory)
+ALSA lib dlmisc.c:287:(snd1_dlobj_cache_get) Cannot open shared library /usr/lib64/alsa-lib/libasound_module_pcm_jack.so ((null): /usr/lib64/alsa-lib/libasound_module_pcm_jack.so: cannot open shared object file: No such file or directory)
+ALSA lib dlmisc.c:287:(snd1_dlobj_cache_get) Cannot open shared library /usr/lib64/alsa-lib/libasound_module_pcm_jack.so ((null): /usr/lib64/alsa-lib/libasound_module_pcm_jack.so: cannot open shared object file: No such file or directory)
+ALSA lib dlmisc.c:287:(snd1_dlobj_cache_get) Cannot open shared library /usr/lib64/alsa-lib/libasound_module_pcm_pipewire.so ((null): /usr/lib64/alsa-lib/libasound_module_pcm_pipewire.so: cannot open shared object file: No such file or directory)
+ALSA lib dlmisc.c:287:(snd1_dlobj_cache_get) Cannot open shared library /usr/lib64/alsa-lib/libasound_module_pcm_pipewire.so ((null): /usr/lib64/alsa-lib/libasound_module_pcm_pipewire.so: cannot open shared object file: No such file or directory)
+2026-12-07T04:48:43.639258Z  WARN bevy_audio::audio_output: No audio device found.
+2026-12-07T04:48:43.643398Z  WARN bevy_asset::server::loaders: Duplicate AssetLoader registered for Asset type `bevy_image::image::Image` with extensions `["png", "jpg", "jpeg"]`. Loader must be specified in a .meta file in order to load assets of this type with these extensions.
+{"t": 0.02, "position": [-8.479457028442994e-05, -2.4993138313293457, 0.31860798597335815], "target": 0, "contacts": 2, "on_platform": false}
+{"t": 5.0200000000000005, "position": [0.28574255108833313, -0.3933344781398773, 0.3500003516674042], "target": 0, "contacts": 4, "on_platform": false}
+{"t": 10.02, "position": [0.19828642904758453, 1.0705575942993164, 0.3565724492073059], "target": 1, "contacts": 3, "on_platform": false}
+{"t": 15.02, "position": [0.3780346214771271, 3.02199125289917, 0.5874971151351929], "target": 1, "contacts": 3, "on_platform": false}
+{"t": 20.02, "position": [0.30938804149627686, 5.440499782562256, 1.2367475032806396], "target": 2, "contacts": 3, "on_platform": false}
+{"t": 25.02, "position": [0.23551343381404877, 7.56781005859375, 1.6090666055679321], "target": 2, "contacts": 3, "on_platform": true}
+{"t": 30.02, "position": [0.26565954089164734, 7.656447410583496, 1.604533314704895], "target": 2, "contacts": 4, "on_platform": true}
+{"t": 35.02, "position": [0.26552581787109375, 7.65627908706665, 1.604455590248108], "target": 2, "contacts": 4, "on_platform": true}
+{
+  "checkpoint": "/home/ubuntu/Desktop/-MotrixLab/week8/models/vbot_week8_gait.pt",
+  "checkpoint_sha256": "03ec9ed17d8b5f86b950f4512441de7897aa8b0acaf0acc58c908d2e6fdab490",
+  "mode": "score",
+  "cfg": {
+    "model_file": "/home/ubuntu/Desktop/-MotrixLab/week8/assets/vbot_official/vbot/xmls/scene_week8_replay.xml",
+    "sim_dt": 0.005,
+    "max_episode_seconds": 46.0,
+    "ctrl_dt": 0.02,
+    "render_spacing": 12.0,
+    "training": false,
+    "max_speed": 0.35,
+    "action_scale": 0.18,
+    "kp": 80.0,
+    "kd": 3.0,
+    "solver_iterations": 40,
+    "solver_tolerance": 1e-05,
+    "replay_x": 0.0,
+    "replay_y": -2.5,
+    "replay_yaw_offset": 0.0,
+    "gait_period": 0.5,
+    "stance_ratio": 0.6,
+    "foot_clearance": 0.1,
+    "standing_height": 0.3,
+    "terrain_aware": false,
+    "pitch_feedback_sign": -1.0,
+    "stop_radius": 0.3,
+    "stand_residual_scale": 0.0
+  },
+  "route": [
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      4.300000190734863
+    ],
+    [
+      0.0,
+      7.75
+    ]
+  ],
+  "seed": 42,
+  "controller": "diagonal trot reference + bounded residual PPO",
+  "motrixsim": "0.5.0b2",
+  "torch": "2.7.0+cu128",
+  "initial_position": [
+    0.0,
+    -2.5,
+    0.3199999928474426
+  ],
+  "final_position": [
+    0.26552581787109375,
+    7.65627908706665,
+    1.6044121980667114
+  ],
+  "simulated_seconds": 38.0,
+  "platform_reached": true,
+  "failure": false,
+  "scoring_regions_entered": 2,
+  "events": [
+    {
+      "time": 6.3,
+      "event": "scoring_region_entered",
+      "region": "central_smile",
+      "position": [
+        0.2922630310058594,
+        -0.18560579419136047,
+        0.3434686064720154
+      ],
+      "confirmed_contacts": 4,
+      "formal_competition_score": null
+    },
+    {
+      "time": 17.080000000000002,
+      "event": "scoring_region_entered",
+      "region": "central_GO",
+      "position": [
+        0.20345057547092438,
+        4.016493320465088,
+        0.8662184476852417
+      ],
+      "confirmed_contacts": 1,
+      "formal_competition_score": null
+    },
+    {
+      "time": 27.38,
+      "event": "platform_arrival_confirmed",
+      "position": [
+        0.25762152671813965,
+        7.598705768585205,
+        1.6056288480758667
+      ],
+      "consecutive_support_seconds": 1.0
+    },
+    {
+      "time": 31.92,
+      "event": "strict_standing_confirmed",
+      "consecutive_seconds": 3.0
+    }
+  ],
+  "video_frames": 951,
+  "strict_standing": {
+    "reached_3s": true,
+    "confirmed_time": 31.92,
+    "longest_seconds": 9.08,
+    "criteria": {
+      "minimum_contacts": 3,
+      "max_linear_speed_mps": 0.1,
+      "max_angular_speed_radps": 0.2,
+      "hold_seconds": 3.0
+    }
+  },
+  "note": "Entry records are for the homework simplification, not formal competition scores. Replay has no resets or pose corrections."
+}

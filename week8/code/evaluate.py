@@ -65,6 +65,7 @@ class Recorder:
 
 
 def main():
+    global task
     p = argparse.ArgumentParser()
     p.add_argument("--checkpoint", type=Path, required=True)
     p.add_argument("--mode", choices=("direct", "score"), default="score")
@@ -77,7 +78,12 @@ def main():
     p.add_argument("--spawn-y", type=float, default=-2.5)
     p.add_argument("--yaw-offset-deg", type=float, default=0.)
     p.add_argument("--minimum-seconds", type=float, default=0.)
+    p.add_argument("--gait", action="store_true", help="Evaluate the separate 50-observation hybrid gait candidate")
+    p.add_argument("--terrain-aware", action="store_true", help="Disclosed geometric height-map feedforward in the gait candidate only")
+    p.add_argument("--legacy-pitch-feedback", action="store_true", help="Reproduce the early gait candidate's discarded feedback sign")
     args = p.parse_args()
+    if args.gait:
+        import gait_task as task
     args.output.mkdir(parents=True, exist_ok=True)
     args.checkpoint = args.checkpoint.resolve()
     np.random.seed(args.seed)
@@ -88,6 +94,12 @@ def main():
                         replay_x=args.spawn_x, replay_y=args.spawn_y, replay_yaw_offset=np.deg2rad(args.yaw_offset_deg),
                         model_file=str(task.XML / "scene_week8_replay.xml"))
     env = task.ArenaEnv(cfg, 1)
+    if args.terrain_aware:
+        if not args.gait:raise ValueError('--terrain-aware requires --gait')
+        env.cfg.terrain_aware=True
+    if args.legacy_pitch_feedback:
+        if not args.gait:raise ValueError('--legacy-pitch-feedback requires --gait')
+        env.cfg.pitch_feedback_sign=1.
     route = np.array([[0., 0.], [0., 4.3], [0., 7.75]] if args.mode == "score" else [[0., 7.75]], dtype=np.float32)
     env.waypoints = route
     wrapper = wrap_env(env, False)
@@ -101,7 +113,7 @@ def main():
     # Preserve terminal states and end the recording on failure; no replay resets.
     env._reset_done_envs = lambda: None
     recorder = Recorder(env, args.output) if args.video else None
-    rows = {k: [] for k in ("time", "qpos", "qvel", "link_poses", "pose", "feet", "contacts", "actions", "commands", "target_index", "terminated", "on_platform", "base_contact", "linear_velocity", "angular_velocity", "strict_standing")}
+    rows = {k: [] for k in ("time", "qpos", "qvel", "link_poses", "pose", "feet", "foot_velocity", "contacts", "actions", "applied_actions", "actuator_torques", "commands", "target_index", "terminated", "on_platform", "base_contact", "linear_velocity", "angular_velocity", "strict_standing")}
     events = []
     index = 0
     platform_steps = 0
@@ -115,6 +127,7 @@ def main():
     def log(t, action, terminated=False):
         pose = env.pose(env.state.data)[0]
         feet = np.array([f.get_position(env.state.data)[0] for f in foot_links])
+        foot_velocity = np.array([f.get_linear_velocity(env.state.data)[0] for f in foot_links])
         base_contact, contacts = env.contacts(env.state.data)
         q = pose[3:7]
         upright = 1 - 2 * (q[0] ** 2 + q[1] ** 2)
@@ -125,7 +138,10 @@ def main():
         standing = bool(platform and contacts.sum() >= 3 and np.linalg.norm(linear_velocity) <= .1 and np.linalg.norm(angular_velocity) <= .2)
         values = dict(time=t, qpos=env.state.data.dof_pos[0].copy(), qvel=env.state.data.dof_vel[0].copy(),
                       link_poses=env.model.get_link_poses(env.state.data)[0].copy(), pose=pose.copy(), feet=feet,
-                      contacts=contacts[0].copy(), actions=action.copy(), commands=env.commands(env.state.data, env.state.info)[0],
+                      contacts=contacts[0].copy(), actions=action.copy(),
+                      applied_actions=getattr(env,'applied_residual',env.state.info['actions'])[0].copy(),
+                      actuator_torques=env.state.data.actuator_ctrls[0].copy(),foot_velocity=foot_velocity,
+                      commands=env.commands(env.state.data, env.state.info)[0],
                       target_index=index, terminated=terminated, on_platform=platform,
                       base_contact=bool(base_contact[0]), linear_velocity=linear_velocity,
                       angular_velocity=angular_velocity, strict_standing=standing)
@@ -176,6 +192,7 @@ def main():
         "checkpoint": str(args.checkpoint), "checkpoint_sha256": hashlib.sha256(args.checkpoint.read_bytes()).hexdigest(),
         "mode": args.mode, "cfg": dataclasses.asdict(cfg), "route": route.tolist(),
         "seed": args.seed,
+        "controller": "diagonal trot reference + bounded residual PPO" if args.gait else "original navigation PPO",
         "motrixsim": importlib.metadata.version("motrixsim"), "torch": torch.__version__,
         "initial_position": rows["pose"][0][:3].tolist(), "final_position": rows["pose"][-1][:3].tolist(),
         "simulated_seconds": rows["time"][-1], "platform_reached": success, "failure": failure,

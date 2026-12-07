@@ -1,0 +1,34 @@
+{
+  "trajectory": "evidence/gait_review/turn_fix_0250/trajectory.npz",
+  "metrics": {
+    "moving_samples": 644,
+    "moving_contact_duty": {
+      "FR": 0.5667701863354038,
+      "FL": 0.4968944099378882,
+      "RR": 0.5139751552795031,
+      "RL": 0.6071428571428571
+    },
+    "moving_contact_slip_mean_mps": 0.1474667340517044,
+    "moving_contact_slip_fraction_above_02": 0.19329896907216496,
+    "moving_flight_fraction": 0.010869565217391304,
+    "moving_longest_flight_seconds": 0.019999999999999574,
+    "standing_contact_duty": {
+      "FR": 0.45858761987794244,
+      "FL": 0.3295553618134263,
+      "RR": 0.6652136006974717,
+      "RL": 0.6460331299040977
+    },
+    "raw_action_peak": 3.4269096851348877,
+    "physical_contact_velocity_mean_mps": 0.6352783441543579,
+    "physical_contact_velocity_fraction_above_02": 0.906183368869936,
+    "applied_action_peak": 1.0
+  },
+  "checks": {
+    "contact_slide_mean_below_015": true,
+    "all_feet_participate_in_standing": false,
+    "no_sustained_flight": true
+  },
+  "numeric_review_pass": false,
+  "review_status": "requires human visual review; navigation success alone is insufficient",
+  "slip_estimator": "finite difference of saved world-space foot positions during consecutive contact samples"
+}

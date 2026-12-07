@@ -1,0 +1,35 @@
+{
+  "trajectory": "evidence/gait_review/stand_gate_0250/trajectory.npz",
+  "metrics": {
+    "moving_samples": 631,
+    "moving_contact_duty": {
+      "FR": 0.5832012678288431,
+      "FL": 0.5213946117274167,
+      "RR": 0.47385103011093505,
+      "RL": 0.6608557844690967
+    },
+    "moving_contact_slip_mean_mps": 0.16974599659442902,
+    "moving_contact_slip_fraction_above_02": 0.2222222222222222,
+    "moving_flight_fraction": 0.009508716323296355,
+    "moving_longest_flight_seconds": 0.019999999999999574,
+    "standing_samples": 484,
+    "standing_contact_duty": {
+      "FR": 1.0,
+      "FL": 1.0,
+      "RR": 1.0,
+      "RL": 1.0
+    },
+    "raw_action_peak": 3.45377516746521,
+    "physical_contact_velocity_mean_mps": 0.6176278591156006,
+    "physical_contact_velocity_fraction_above_02": 0.9179051663128096,
+    "applied_action_peak": 1.0
+  },
+  "checks": {
+    "contact_slide_mean_below_015": false,
+    "all_feet_participate_in_standing": true,
+    "no_sustained_flight": true
+  },
+  "numeric_review_pass": false,
+  "review_status": "requires human visual review; navigation success alone is insufficient",
+  "slip_estimator": "finite difference of saved world-space foot positions during consecutive contact samples"
+}

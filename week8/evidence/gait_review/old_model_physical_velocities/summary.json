@@ -1,0 +1,108 @@
+{
+  "checkpoint": "/home/ubuntu/Desktop/-MotrixLab/week8/models/vbot_week8.pt",
+  "checkpoint_sha256": "a7a9b256cb1e8e029601b70840c7939371d2e1808d185af7cc4bbbb998a071e2",
+  "mode": "score",
+  "cfg": {
+    "model_file": "/home/ubuntu/Desktop/-MotrixLab/week8/assets/vbot_official/vbot/xmls/scene_week8_replay.xml",
+    "sim_dt": 0.01,
+    "max_episode_seconds": 31.0,
+    "ctrl_dt": 0.02,
+    "render_spacing": 12.0,
+    "training": false,
+    "max_speed": 0.6,
+    "action_scale": 0.5,
+    "kp": 40.0,
+    "kd": 1.5,
+    "solver_iterations": 20,
+    "solver_tolerance": 1e-05,
+    "replay_x": 0.0,
+    "replay_y": -2.5,
+    "replay_yaw_offset": 0.0
+  },
+  "route": [
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      4.300000190734863
+    ],
+    [
+      0.0,
+      7.75
+    ]
+  ],
+  "seed": 42,
+  "controller": "original navigation PPO",
+  "motrixsim": "0.5.0b2",
+  "torch": "2.7.0+cu128",
+  "initial_position": [
+    0.0,
+    -2.5,
+    0.3199999928474426
+  ],
+  "final_position": [
+    0.12000089138746262,
+    7.573273658752441,
+    1.5784577131271362
+  ],
+  "simulated_seconds": 30.0,
+  "platform_reached": true,
+  "failure": false,
+  "scoring_regions_entered": 2,
+  "events": [
+    {
+      "time": 4.08,
+      "event": "scoring_region_entered",
+      "region": "central_smile",
+      "position": [
+        -0.09126804023981094,
+        -0.3356444835662842,
+        0.3103874623775482
+      ],
+      "confirmed_contacts": 1,
+      "formal_competition_score": null
+    },
+    {
+      "time": 11.540000000000001,
+      "event": "scoring_region_entered",
+      "region": "central_GO",
+      "position": [
+        0.060171663761138916,
+        3.9553756713867188,
+        0.7902920842170715
+      ],
+      "confirmed_contacts": 2,
+      "formal_competition_score": null
+    },
+    {
+      "time": 17.36,
+      "event": "platform_arrival_confirmed",
+      "position": [
+        0.11039339005947113,
+        7.545872688293457,
+        1.5787097215652466
+      ],
+      "consecutive_support_seconds": 1.0
+    },
+    {
+      "time": 20.2,
+      "event": "strict_standing_confirmed",
+      "consecutive_seconds": 3.0
+    }
+  ],
+  "video_frames": 0,
+  "strict_standing": {
+    "reached_3s": true,
+    "confirmed_time": 20.2,
+    "longest_seconds": 12.8,
+    "criteria": {
+      "minimum_contacts": 3,
+      "max_linear_speed_mps": 0.1,
+      "max_angular_speed_radps": 0.2,
+      "hold_seconds": 3.0
+    }
+  },
+  "note": "Entry records are for the homework simplification, not formal competition scores. Replay has no resets or pose corrections."
+}

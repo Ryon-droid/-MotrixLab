@@ -1,0 +1,11 @@
+{
+  "args": {
+    "updates": 400,
+    "num_envs": 128,
+    "stage": 2,
+    "resume": "runs/vbot-week8-gait/26-12-07_12-24-59-753316_PPO/checkpoints/agent_6000.pt"
+  },
+  "started": 1796618340.5014694,
+  "method": "joint-space diagonal-trot reference + bounded residual PPO, no external forces or body pose corrections",
+  "old_model_unchanged": "a7a9b256cb1e8e029601b70840c7939371d2e1808d185af7cc4bbbb998a071e2"
+}

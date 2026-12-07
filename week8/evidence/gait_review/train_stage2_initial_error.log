@@ -1,0 +1,27 @@
+Motphys profiler initialized: disabled
+[33;20m[skrl:WARNING] Using `from skrl.envs.torch import ...` is deprecated and will be removed in future versions.[0m
+[33;20m[skrl:WARNING]  - Import loaders using `from skrl.envs.loaders.torch import ...`[0m
+[33;20m[skrl:WARNING]  - Import wrappers using `from skrl.envs.wrappers.torch import ...`[0m
+GAIT_ENV_CFG {"model_file": "/home/ubuntu/Desktop/-MotrixLab/week8/assets/vbot_official/vbot/xmls/scene_week8_train.xml", "sim_dt": 0.005, "max_episode_seconds": 20.0, "ctrl_dt": 0.02, "render_spacing": 12.0, "training": true, "max_speed": 0.35, "action_scale": 0.18, "kp": 80.0, "kd": 3.0, "solver_iterations": 40, "solver_tolerance": 1e-05, "replay_x": 0.0, "replay_y": -2.5, "replay_yaw_offset": 0.0, "gait_period": 0.5, "stance_ratio": 0.6, "foot_clearance": 0.1, "standing_height": 0.3, "terrain_aware": false, "pitch_feedback_sign": -1.0}
+[38;20m[skrl:INFO] Seed: 42[0m
+  0%|          | 0/9600 [00:00<?, ?it/s]  0%|          | 0/9600 [00:00<?, ?it/s]
+Traceback (most recent call last):
+  File "/home/ubuntu/Desktop/-MotrixLab/week8/code/train_gait.py", line 52, in <module>
+    if __name__=='__main__':main()
+  File "/home/ubuntu/Desktop/-MotrixLab/week8/code/train_gait.py", line 47, in main
+    trainer.train()
+  File "/home/ubuntu/Desktop/-MotrixLab/week8/source/motrix_rl/src/motrix_rl/skrl/torch/train/ppo.py", line 183, in train
+    trainer.train()
+  File "/home/ubuntu/Desktop/-MotrixLab/week8/source/.venv/lib/python3.10/site-packages/skrl/trainers/torch/sequential.py", line 86, in train
+    self.single_agent_train()
+  File "/home/ubuntu/Desktop/-MotrixLab/week8/source/.venv/lib/python3.10/site-packages/skrl/trainers/torch/base.py", line 196, in single_agent_train
+    next_states, rewards, terminated, truncated, infos = self.env.step(actions)
+  File "/home/ubuntu/Desktop/-MotrixLab/week8/source/motrix_rl/src/motrix_rl/skrl/torch/wrap_np.py", line 53, in step
+    state = self._env.step(actions)
+  File "/home/ubuntu/Desktop/-MotrixLab/week8/source/motrix_envs/src/motrix_envs/np/env.py", line 204, in step
+    self._state = self.update_state(self._state)
+  File "/home/ubuntu/Desktop/-MotrixLab/week8/code/gait_task.py", line 144, in update_state
+    up=Quaternion.rotate(q,np.tile([0.,0.,1.],(self.num_envs,1)))
+AttributeError: type object 'Quaternion' has no attribute 'rotate'
+[38;20m[skrl:INFO] Closing environment[0m
+[38;20m[skrl:INFO] Environment closed[0m

@@ -9,3 +9,8 @@ assets/*.zip
 __pycache__/
 core
 core.*
+evidence/before_gait_fix/
+evidence/gait_review/*_review_*.png
+evidence/gait_review/*_review.mp4
+videos/*_近景_*.png
+runs/vbot-week8-gait/*/checkpoints/*
