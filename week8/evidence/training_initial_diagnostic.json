@@ -1,0 +1,19 @@
+{
+  "args": {
+    "num_envs": 512,
+    "updates": 1000,
+    "seed": 42
+  },
+  "cfg_override": {
+    "num_envs": 512,
+    "max_env_steps": 12288000,
+    "check_point_interval": 2400,
+    "seed": 42
+  },
+  "torch": "2.7.0+cu128",
+  "cuda": true,
+  "device": "NVIDIA GeForce RTX 5090",
+  "started_unix": 1796613017.1978927,
+  "initial_checkpoint": null,
+  "algorithm": "official MotrixArena-S1 motrix_rl.skrl.torch.train.ppo.Trainer"
+}

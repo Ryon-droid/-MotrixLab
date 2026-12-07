@@ -1,0 +1,32 @@
+Object count 1458 exceeds defined trailer size 1453
+{
+  "files": 287,
+  "pdf_pages": 9,
+  "zip_integrity": "passed",
+  "deliverables": {
+    "第八周作业.pdf": {
+      "bytes": 3409682,
+      "sha256": "c0545b7af9f102c2459554ef3ed12b3c4fa5046efdd3f28eda9a72973005ff21"
+    },
+    "第八周作业.html": {
+      "bytes": 3274339,
+      "sha256": "2e37aae0cec457c08923a13d9936d503bd5d339c821275517b343c303ca02e02"
+    },
+    "第八周提交材料.zip": {
+      "bytes": 94883943,
+      "sha256": "6632eb807603eac6ce3a0f6dec455239c1a5a791c274a922b6598341ffb21a0f"
+    },
+    "models/vbot_week8.pt": {
+      "bytes": 1324853,
+      "sha256": "a7a9b256cb1e8e029601b70840c7939371d2e1808d185af7cc4bbbb998a071e2"
+    },
+    "videos/VBot_START_得分区_2026平台.mp4": {
+      "bytes": 564457,
+      "sha256": "545f263b9822a0961c5962a3c8aaf5b8875bbfeecd6d1cef31177f77cbb30a34"
+    },
+    "videos/VBot_双视角_状态展示.mp4": {
+      "bytes": 7113246,
+      "sha256": "fe70614ddd013aae48aa7b62ed3b1464ce312ba386acd20c8fc6cd4871be82e4"
+    }
+  }
+}

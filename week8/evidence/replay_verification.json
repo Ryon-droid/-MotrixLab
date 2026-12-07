@@ -1,0 +1,54 @@
+{
+  "checks": {
+    "checkpoint_hash_matches": true,
+    "starts_at_START": true,
+    "regular_control_timestamps": true,
+    "no_teleport_discontinuity": true,
+    "no_termination_or_reset": true,
+    "remains_in_bounds": true,
+    "upright_throughout": true,
+    "two_entries_independently_confirmed": true,
+    "entry_timestamps_match": true,
+    "targets_advance_monotonically": true,
+    "all_feet_on_platform_for_one_second": true,
+    "platform_outcome_matches": true,
+    "raw_video_present": true
+  },
+  "all_checks_pass": true,
+  "outcomes": {
+    "platform_reached": true,
+    "platform_confirmation_seconds": 17.36,
+    "longest_platform_support_seconds": 1.0,
+    "scoring_regions_entered": 2,
+    "fallen_or_out_of_bounds": false
+  },
+  "entries": [
+    {
+      "region": "central_smile",
+      "time": 4.08,
+      "distance_m": 0.34783196304781044,
+      "supporting_feet": 1,
+      "position": [
+        -0.09126804023981094,
+        -0.3356444835662842,
+        0.3103874623775482
+      ]
+    },
+    {
+      "region": "central_GO",
+      "time": 11.540000000000001,
+      "distance_m": 0.34983790102265694,
+      "supporting_feet": 2,
+      "position": [
+        0.060171663761138916,
+        3.9553756713867188,
+        0.7902920842170715
+      ]
+    }
+  ],
+  "samples": 869,
+  "simulated_seconds": 17.36,
+  "max_per_step_displacement_m": 0.0197455957531929,
+  "minimum_upright_cosine": 0.8973910808563232,
+  "scoring_note": "Homework region-entry records; not official competition points."
+}

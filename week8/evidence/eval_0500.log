@@ -1,0 +1,18 @@
+Motphys profiler initialized: disabled
+[33;20m[skrl:WARNING] Using `from skrl.envs.torch import ...` is deprecated and will be removed in future versions.[0m
+[33;20m[skrl:WARNING]  - Import loaders using `from skrl.envs.loaders.torch import ...`[0m
+[33;20m[skrl:WARNING]  - Import wrappers using `from skrl.envs.wrappers.torch import ...`[0m
+Traceback (most recent call last):
+  File "/home/ubuntu/Desktop/-MotrixLab/week8/code/evaluate.py", line 176, in <module>
+    main()
+  File "/home/ubuntu/Desktop/-MotrixLab/week8/code/evaluate.py", line 95, in main
+    agent.load(str(args.checkpoint))
+  File "/home/ubuntu/Desktop/-MotrixLab/week8/source/.venv/lib/python3.10/site-packages/skrl/agents/torch/base.py", line 387, in load
+    modules = torch.load(path, map_location=self.device, weights_only=False)  # prevent torch:FutureWarning
+  File "/home/ubuntu/Desktop/-MotrixLab/week8/source/.venv/lib/python3.10/site-packages/torch/serialization.py", line 1479, in load
+    with _open_file_like(f, "rb") as opened_file:
+  File "/home/ubuntu/Desktop/-MotrixLab/week8/source/.venv/lib/python3.10/site-packages/torch/serialization.py", line 759, in _open_file_like
+    return _open_file(name_or_buffer, mode)
+  File "/home/ubuntu/Desktop/-MotrixLab/week8/source/.venv/lib/python3.10/site-packages/torch/serialization.py", line 740, in __init__
+    super().__init__(open(name, mode))
+FileNotFoundError: [Errno 2] No such file or directory: '/home/ubuntu/Desktop/-MotrixLab/week8/runs/vbot-week8-arena/26-12-07_11-22-40-926193_PPO/checkpoints/agent_4800.pt'

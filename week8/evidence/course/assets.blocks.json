@@ -1,0 +1,534 @@
+{
+  "data": {
+    "block_map": {
+      "A6r3dZAHToXAKfxc8MHcNcvtnGd": {
+        "id": "A6r3dZAHToXAKfxc8MHcNcvtnGd",
+        "version": 10,
+        "data": {
+          "type": "ordered",
+          "parent_id": "QTGhdNnYHo0MA6xZ7jWcc7PAnde",
+          "comments": [],
+          "revisions": [],
+          "locked": false,
+          "hidden": false,
+          "author": "7519141056718520323",
+          "children": [],
+          "text": {
+            "apool": {
+              "nextNum": 1,
+              "numToAttrib": {
+                "0": [
+                  "author",
+                  "7519141056718520323"
+                ]
+              }
+            },
+            "initialAttributedTexts": {
+              "attribs": {
+                "0": "*0+9"
+              },
+              "text": {
+                "0": "红包等外形完成渲染"
+              }
+            }
+          },
+          "align": "",
+          "folded": false,
+          "seq": "1"
+        }
+      },
+      "AoYJd60JHoqeFhxAyEJcxOdincf": {
+        "id": "AoYJd60JHoqeFhxAyEJcxOdincf",
+        "version": 10,
+        "data": {
+          "type": "ordered",
+          "parent_id": "QTGhdNnYHo0MA6xZ7jWcc7PAnde",
+          "comments": [],
+          "revisions": [],
+          "locked": false,
+          "hidden": false,
+          "author": "7519141056718520323",
+          "children": [],
+          "text": {
+            "apool": {
+              "nextNum": 1,
+              "numToAttrib": {
+                "0": [
+                  "author",
+                  "7519141056718520323"
+                ]
+              }
+            },
+            "initialAttributedTexts": {
+              "attribs": {
+                "0": "*0+d"
+              },
+              "text": {
+                "0": "越障导航的三个阶段完成拼接"
+              }
+            }
+          },
+          "align": "",
+          "folded": false,
+          "seq": "auto"
+        }
+      },
+      "CwLAdTtEooSI4cxCJb2cbnYKnc7": {
+        "id": "CwLAdTtEooSI4cxCJb2cbnYKnc7",
+        "version": 3,
+        "data": {
+          "type": "image",
+          "parent_id": "QTGhdNnYHo0MA6xZ7jWcc7PAnde",
+          "comments": [],
+          "revisions": [],
+          "locked": false,
+          "hidden": false,
+          "author": "7519141056718520323",
+          "align": "center",
+          "image": {
+            "token": "IuB5bQ7AooqjRTxN6lNc3LmXnuh",
+            "mimeType": "image/png",
+            "size": 1776103,
+            "scale": 1,
+            "width": 2202,
+            "height": 1256,
+            "name": "image.png",
+            "crop": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "rotation": 0,
+            "caption": {
+              "text": {
+                "apool": {
+                  "nextNum": 0,
+                  "numToAttrib": null
+                },
+                "initialAttributedTexts": {
+                  "attribs": null,
+                  "text": null
+                }
+              }
+            }
+          },
+          "area_comments": {}
+        }
+      },
+      "HFvKdKPu4oCO7BxObLWcxExtnQQ": {
+        "id": "HFvKdKPu4oCO7BxObLWcxExtnQQ",
+        "version": 1,
+        "data": {
+          "type": "text",
+          "parent_id": "QTGhdNnYHo0MA6xZ7jWcc7PAnde",
+          "comments": [],
+          "revisions": [],
+          "locked": false,
+          "hidden": false,
+          "author": "7519141056718520323",
+          "children": [],
+          "text": {
+            "apool": {
+              "nextNum": 0,
+              "numToAttrib": {}
+            },
+            "initialAttributedTexts": {
+              "attribs": {
+                "0": ""
+              },
+              "text": {
+                "0": ""
+              }
+            }
+          },
+          "align": "",
+          "folded": false
+        }
+      },
+      "IIX2dAEUoo9ze2xK2QkcJUlonYy": {
+        "id": "IIX2dAEUoo9ze2xK2QkcJUlonYy",
+        "version": 1,
+        "data": {
+          "type": "text",
+          "parent_id": "QTGhdNnYHo0MA6xZ7jWcc7PAnde",
+          "comments": [],
+          "revisions": [],
+          "locked": false,
+          "hidden": false,
+          "author": "7519141056718520323",
+          "children": [],
+          "text": {
+            "apool": {
+              "nextNum": 0,
+              "numToAttrib": {}
+            },
+            "initialAttributedTexts": {
+              "attribs": {
+                "0": ""
+              },
+              "text": {
+                "0": ""
+              }
+            }
+          },
+          "align": "",
+          "folded": false
+        }
+      },
+      "IIwwdAoVUozA5CxXBokcSm4Znwf": {
+        "id": "IIwwdAoVUozA5CxXBokcSm4Znwf",
+        "version": 9,
+        "data": {
+          "type": "ordered",
+          "parent_id": "QTGhdNnYHo0MA6xZ7jWcc7PAnde",
+          "comments": [],
+          "revisions": [],
+          "locked": false,
+          "hidden": false,
+          "author": "7519141056718520323",
+          "children": [],
+          "text": {
+            "apool": {
+              "nextNum": 1,
+              "numToAttrib": {
+                "0": [
+                  "author",
+                  "7519141056718520323"
+                ]
+              }
+            },
+            "initialAttributedTexts": {
+              "attribs": {
+                "0": "*0+h"
+              },
+              "text": {
+                "0": "解决机器狗在2026平台处掉落问题"
+              }
+            }
+          },
+          "align": "",
+          "folded": false,
+          "seq": "auto"
+        }
+      },
+      "KNJ1dikAGoAC96xejescl7f8nJf": {
+        "id": "KNJ1dikAGoAC96xejescl7f8nJf",
+        "version": 3,
+        "data": {
+          "type": "image",
+          "parent_id": "QTGhdNnYHo0MA6xZ7jWcc7PAnde",
+          "comments": [],
+          "revisions": [],
+          "locked": false,
+          "hidden": false,
+          "author": "7519141056718520323",
+          "align": "center",
+          "image": {
+            "token": "BxeGbxPa2orRL8x9Aj3cgHDAnxe",
+            "mimeType": "image/png",
+            "size": 26558,
+            "scale": 1,
+            "width": 1074,
+            "height": 369,
+            "name": "da39a9dfed9290165c123f13dc5d7043.png",
+            "crop": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "rotation": 0,
+            "caption": {
+              "text": {
+                "apool": {
+                  "nextNum": 0,
+                  "numToAttrib": null
+                },
+                "initialAttributedTexts": {
+                  "attribs": null,
+                  "text": null
+                }
+              }
+            }
+          },
+          "area_comments": {}
+        }
+      },
+      "Ob1qdw2r3o4R8gxnY8lc5n54nxb": {
+        "id": "Ob1qdw2r3o4R8gxnY8lc5n54nxb",
+        "version": 2,
+        "data": {
+          "type": "view",
+          "parent_id": "QTGhdNnYHo0MA6xZ7jWcc7PAnde",
+          "comments": [],
+          "revisions": [],
+          "locked": false,
+          "hidden": false,
+          "author": "7519141056718520323",
+          "children": [
+            "WV8Fdi7AdokHXDx8eqicGf5YnLf"
+          ],
+          "view_type": "Card"
+        }
+      },
+      "QEZ7dJB2lonOvcxxwf2ceEmznvj": {
+        "id": "QEZ7dJB2lonOvcxxwf2ceEmznvj",
+        "version": 20,
+        "data": {
+          "type": "text",
+          "parent_id": "QTGhdNnYHo0MA6xZ7jWcc7PAnde",
+          "comments": [],
+          "revisions": [],
+          "locked": false,
+          "hidden": false,
+          "author": "7519141056718520323",
+          "children": [],
+          "text": {
+            "apool": {
+              "nextNum": 1,
+              "numToAttrib": {
+                "0": [
+                  "author",
+                  "7519141056718520323"
+                ]
+              }
+            },
+            "initialAttributedTexts": {
+              "attribs": {
+                "0": "*0+15"
+              },
+              "text": {
+                "0": "将如下资产包替换掉navigation2中的navigation下的Vbot文件夹"
+              }
+            }
+          },
+          "align": "",
+          "folded": false
+        }
+      },
+      "QTGhdNnYHo0MA6xZ7jWcc7PAnde": {
+        "id": "QTGhdNnYHo0MA6xZ7jWcc7PAnde",
+        "version": 51,
+        "data": {
+          "type": "page",
+          "parent_id": "",
+          "comments": [],
+          "revisions": [],
+          "locked": false,
+          "hidden": false,
+          "author": "7519141056718520323",
+          "children": [
+            "SAMZdz9kSoqipIxkfHBcue4JnPg",
+            "A6r3dZAHToXAKfxc8MHcNcvtnGd",
+            "AoYJd60JHoqeFhxAyEJcxOdincf",
+            "IIwwdAoVUozA5CxXBokcSm4Znwf",
+            "SEdKd6nv6ofmkNx89RlcpwImnNb",
+            "QEZ7dJB2lonOvcxxwf2ceEmznvj",
+            "Ob1qdw2r3o4R8gxnY8lc5n54nxb",
+            "KNJ1dikAGoAC96xejescl7f8nJf",
+            "CwLAdTtEooSI4cxCJb2cbnYKnc7",
+            "HFvKdKPu4oCO7BxObLWcxExtnQQ",
+            "IIX2dAEUoo9ze2xK2QkcJUlonYy"
+          ],
+          "text": {
+            "apool": {
+              "nextNum": 1,
+              "numToAttrib": {
+                "0": [
+                  "author",
+                  "7519141056718520323"
+                ]
+              }
+            },
+            "initialAttributedTexts": {
+              "attribs": {
+                "0": "*0+d"
+              },
+              "text": {
+                "0": "starter kit更新"
+              }
+            }
+          },
+          "align": "",
+          "doc_info": {
+            "editors": [
+              "7519141056718520323"
+            ],
+            "options": [
+              "editors",
+              "edit_time"
+            ],
+            "deleted_editors": null,
+            "option_modified": null
+          }
+        }
+      },
+      "SAMZdz9kSoqipIxkfHBcue4JnPg": {
+        "id": "SAMZdz9kSoqipIxkfHBcue4JnPg",
+        "version": 17,
+        "data": {
+          "type": "text",
+          "parent_id": "QTGhdNnYHo0MA6xZ7jWcc7PAnde",
+          "comments": [],
+          "revisions": [],
+          "locked": false,
+          "hidden": false,
+          "author": "7519141056718520323",
+          "children": [],
+          "text": {
+            "apool": {
+              "nextNum": 1,
+              "numToAttrib": {
+                "0": [
+                  "author",
+                  "7519141056718520323"
+                ]
+              }
+            },
+            "initialAttributedTexts": {
+              "attribs": {
+                "0": "*0+a"
+              },
+              "text": {
+                "0": "新资产更新如下两点："
+              }
+            }
+          },
+          "align": "",
+          "folded": false
+        }
+      },
+      "SEdKd6nv6ofmkNx89RlcpwImnNb": {
+        "id": "SEdKd6nv6ofmkNx89RlcpwImnNb",
+        "version": 1,
+        "data": {
+          "type": "text",
+          "parent_id": "QTGhdNnYHo0MA6xZ7jWcc7PAnde",
+          "comments": [],
+          "revisions": [],
+          "locked": false,
+          "hidden": false,
+          "author": "7519141056718520323",
+          "children": [],
+          "text": {
+            "apool": {
+              "nextNum": 0,
+              "numToAttrib": {}
+            },
+            "initialAttributedTexts": {
+              "attribs": {
+                "0": ""
+              },
+              "text": {
+                "0": ""
+              }
+            }
+          },
+          "align": "",
+          "folded": false
+        }
+      },
+      "WV8Fdi7AdokHXDx8eqicGf5YnLf": {
+        "id": "WV8Fdi7AdokHXDx8eqicGf5YnLf",
+        "version": 2,
+        "data": {
+          "type": "file",
+          "parent_id": "Ob1qdw2r3o4R8gxnY8lc5n54nxb",
+          "comments": [],
+          "revisions": [],
+          "locked": false,
+          "hidden": false,
+          "author": "7519141056718520323",
+          "align": "",
+          "file": {
+            "token": "SRCwbptEJoh4NIxpgWgcxuL5nmb",
+            "mimeType": "application/x-zip-compressed",
+            "size": 451025716,
+            "name": "vbot_0218.zip",
+            "width": 0,
+            "height": 0,
+            "originWidth": 0,
+            "originHeight": 0
+          }
+        }
+      }
+    },
+    "block_sequence": [
+      "QTGhdNnYHo0MA6xZ7jWcc7PAnde",
+      "SAMZdz9kSoqipIxkfHBcue4JnPg",
+      "A6r3dZAHToXAKfxc8MHcNcvtnGd",
+      "AoYJd60JHoqeFhxAyEJcxOdincf",
+      "IIwwdAoVUozA5CxXBokcSm4Znwf",
+      "SEdKd6nv6ofmkNx89RlcpwImnNb",
+      "QEZ7dJB2lonOvcxxwf2ceEmznvj",
+      "Ob1qdw2r3o4R8gxnY8lc5n54nxb",
+      "WV8Fdi7AdokHXDx8eqicGf5YnLf",
+      "KNJ1dikAGoAC96xejescl7f8nJf",
+      "CwLAdTtEooSI4cxCJb2cbnYKnc7",
+      "HFvKdKPu4oCO7BxObLWcxExtnQQ",
+      "IIX2dAEUoo9ze2xK2QkcJUlonYy"
+    ],
+    "concurrent": true,
+    "cursor": "XmzCgH7DlHnCvl3CoiUbEVnClWEZw7xTBULDkX5METzDqRYKwpwdGR9Kw6TCh8KHwphpLsKDNAchQDHCp8Kkw6VAw73Djgt2Jn3CrMOqwqsBPGcVwrjCg8KpN0rCiWMDw5rDtxfCqhPCmUwxF8KDCXfDp39MDizDunXDk8K5RiHDnjPDlQ",
+    "editor_map": {
+      "7519141056718520323": {
+        "uid": "7519141056718520323",
+        "name": "用户9455",
+        "avatar_url": "https://s3-imfile.feishucdn.com/static-resource/v1/09c2f0c1-c364-4575-b826-3588a51b2e9e~?image_size=72x72&cut_type=default-face&quality=&format=jpeg&sticker_format=.webp",
+        "en_name": "user 9455",
+        "resigned": false,
+        "display_name": {
+          "value": "用户9455",
+          "i18n_value": {
+            "en_us": "user 9455",
+            "ja_jp": "ユーザー 9455",
+            "zh_cn": "用户9455"
+          }
+        },
+        "department_name": {
+          "value": "",
+          "i18n_value": {}
+        },
+        "user_type": 1,
+        "i18n_value": {
+          "en_us": "user 9455",
+          "ja_jp": "ユーザー 9455",
+          "zh_cn": "用户9455"
+        }
+      }
+    },
+    "external_mention_url": null,
+    "has_more": false,
+    "id": "QTGhdNnYHo0MA6xZ7jWcc7PAnde",
+    "mention_page_title": {},
+    "meta_map": {
+      "QTGhdNnYHo0MA6xZ7jWcc7PAnde": {
+        "create_time": "2026-02-05T22:47:42.278+08:00",
+        "creator_id": "7519141056718520323",
+        "edit_time": "2026-02-23T17:00:07.573+08:00",
+        "editor_id": "7519141056718520323",
+        "note_id": "0",
+        "owner_id": "7519141056718520323",
+        "page_id": "QTGhdNnYHo0MA6xZ7jWcc7PAnde",
+        "product_mark": 0,
+        "source": 17,
+        "status": 0,
+        "sub_type": 100,
+        "tenant_id": "7519141021822500867",
+        "title": "starter kit更新",
+        "update_time": "2026-05-25T13:25:51.481+08:00"
+      }
+    },
+    "next_cursors": [],
+    "preloadedImages": null,
+    "skip_blocks": [],
+    "structure_version": 181,
+    "synced_block_url": {},
+    "type": "CLIENT_VARS",
+    "user_map": null
+  },
+  "code": 0,
+  "message": "success",
+  "mode": 7
+}

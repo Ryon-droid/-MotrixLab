@@ -1,0 +1,15 @@
+{
+  "all_checks_pass": true,
+  "batches": [
+    {
+      "batch": "robustness",
+      "checks": 152,
+      "pass": true
+    },
+    {
+      "batch": "robustness_speed05",
+      "checks": 152,
+      "pass": true
+    }
+  ]
+}

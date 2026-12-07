@@ -1,0 +1,52 @@
+{
+  "checkpoint": "/home/ubuntu/Desktop/-MotrixLab/week8/runs/vbot-week8-arena/26-12-07_11-16-56-818642_PPO/checkpoints/agent_4800.pt",
+  "checkpoint_sha256": "735a0c40955d93028b654fa45511d562fc7ef2ff47a93eca1ebd01c70b44a8ca",
+  "mode": "score",
+  "cfg": {
+    "model_file": "/home/ubuntu/Desktop/-MotrixLab/week8/assets/vbot_official/vbot/xmls/scene_week8_replay.xml",
+    "sim_dt": 0.01,
+    "max_episode_seconds": 31.0,
+    "ctrl_dt": 0.02,
+    "render_spacing": 12.0,
+    "training": false,
+    "max_speed": 0.6,
+    "action_scale": 0.5,
+    "kp": 40.0,
+    "kd": 1.5,
+    "solver_iterations": 20,
+    "solver_tolerance": 1e-05
+  },
+  "route": [
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      4.300000190734863
+    ],
+    [
+      0.0,
+      7.75
+    ]
+  ],
+  "motrixsim": "0.5.0b2",
+  "torch": "2.7.0+cu128",
+  "initial_position": [
+    0.0,
+    -2.5,
+    0.3199999928474426
+  ],
+  "final_position": [
+    -0.03991919010877609,
+    -2.382427453994751,
+    0.21159325540065765
+  ],
+  "simulated_seconds": 30.0,
+  "platform_reached": false,
+  "failure": false,
+  "scoring_regions_entered": 0,
+  "events": [],
+  "video_frames": 0,
+  "note": "Entry records are for the homework simplification, not formal competition scores. Replay has no resets or pose corrections."
+}

@@ -1,0 +1,11 @@
+source/
+assets/starter_kit/
+assets/navigation2_original/
+assets/vbot_official/
+assets/champion_reference/
+assets/wheels/
+assets/*.zip
+*.part
+__pycache__/
+core
+core.*

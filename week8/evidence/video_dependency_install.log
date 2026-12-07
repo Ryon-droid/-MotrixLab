@@ -1,0 +1,7 @@
+Using Python 3.10.19 environment at: source/.venv
+Resolved 1 package in 149ms
+Downloading imageio-ffmpeg (28.1MiB)
+ Downloaded imageio-ffmpeg
+Prepared 1 package in 1.36s
+Installed 1 package in 140ms
+ + imageio-ffmpeg==0.6.0

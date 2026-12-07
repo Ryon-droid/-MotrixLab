@@ -1,0 +1,21 @@
+Actual command for selected final phase:
+source/.venv/bin/python -u code/train.py --num-envs 256 --updates 1400 --seed 42
+  --resume runs/vbot-week8-arena/26-12-07_11-16-56-818642_PPO/checkpoints/agent_4800.pt
+  --training-lod --curriculum-start -4800
+
+Saved checkpoints in the selected self-trained chain:
+pilot            100 PPO updates |  614400 environment steps | 26-12-07_11-12-41-309857_PPO
+curriculum       200 PPO updates | 1228800 environment steps | 26-12-07_11-16-56-818642_PPO
+forward_progress 200 PPO updates | 1228800 environment steps | 26-12-07_11-22-40-926193_PPO
+
+Selected total: 500 PPO updates / 3,072,000 environment steps.
+Initialization: random weights. No course checkpoints used.
+
+Actual final phase stdout (last progress records):
+ 19%|█▉        | 6397/33600 [06:18<24:07, 18.80it/s]
+ 19%|█▉        | 6400/33600 [06:18<22:54, 19.79it/s]
+ 19%|█▉        | 6403/33600 [06:18<23:31, 19.27it/s]
+ 19%|█▉        | 6405/33600 [06:18<23:24, 19.36it/s]
+ 19%|█▉        | 6408/33600 [06:18<35:08, 12.90it/s]
+
+Training stopped after successful replay of an already saved checkpoint.

@@ -1,0 +1,2615 @@
+{
+  "data": {
+    "block_map": {
+      "AHNxduqxhoonTYxhuZPcSrprnTb": {
+        "id": "AHNxduqxhoonTYxhuZPcSrprnTb",
+        "version": 1,
+        "data": {
+          "type": "heading3",
+          "parent_id": "EGTrdjXCIofKirxBUnKcfxVlnkh",
+          "comments": [],
+          "revisions": [],
+          "locked": false,
+          "hidden": false,
+          "author": "7524246886203899906",
+          "children": [],
+          "text": {
+            "apool": {
+              "nextNum": 1,
+              "numToAttrib": {
+                "0": [
+                  "author",
+                  "7524246886203899906"
+                ]
+              }
+            },
+            "initialAttributedTexts": {
+              "attribs": {
+                "0": "*0+i"
+              },
+              "text": {
+                "0": "一、到达 2026 平台（60 分）"
+              }
+            }
+          },
+          "align": "",
+          "folded": false
+        }
+      },
+      "B1tqdyz5SoL7FDxDb5nc1nAcnZe": {
+        "id": "B1tqdyz5SoL7FDxDb5nc1nAcnZe",
+        "version": 1,
+        "data": {
+          "type": "text",
+          "parent_id": "EGTrdjXCIofKirxBUnKcfxVlnkh",
+          "comments": [],
+          "revisions": [],
+          "locked": false,
+          "hidden": false,
+          "author": "7524246886203899906",
+          "children": [],
+          "text": {
+            "apool": {
+              "nextNum": 1,
+              "numToAttrib": {
+                "0": [
+                  "author",
+                  "7524246886203899906"
+                ]
+              }
+            },
+            "initialAttributedTexts": {
+              "attribs": {
+                "0": "*0+7"
+              },
+              "text": {
+                "0": "提交以下内容："
+              }
+            }
+          },
+          "align": "",
+          "folded": false
+        }
+      },
+      "BI7Kd92dnoDCzjxGASocd3OanMf": {
+        "id": "BI7Kd92dnoDCzjxGASocd3OanMf",
+        "version": 4,
+        "data": {
+          "type": "text",
+          "parent_id": "EGTrdjXCIofKirxBUnKcfxVlnkh",
+          "comments": [],
+          "revisions": [],
+          "locked": false,
+          "hidden": false,
+          "author": "7524246886203899906",
+          "children": [],
+          "text": {
+            "apool": {
+              "nextNum": 2,
+              "numToAttrib": {
+                "0": [
+                  "author",
+                  "7524246886203899906"
+                ],
+                "1": [
+                  "bold",
+                  "true"
+                ]
+              }
+            },
+            "initialAttributedTexts": {
+              "attribs": {
+                "0": "*0*1+3*0+12"
+              },
+              "text": {
+                "0": "评分： 有效进入得分区的证据及说明 10 分；得分后继续导航并到达平台 10 分。"
+              }
+            }
+          },
+          "align": "",
+          "folded": false
+        }
+      },
+      "Bf9jdEPZLoGBTnxnQ5JcULZYnRd": {
+        "id": "Bf9jdEPZLoGBTnxnQ5JcULZYnRd",
+        "version": 1,
+        "data": {
+          "type": "text",
+          "parent_id": "EGTrdjXCIofKirxBUnKcfxVlnkh",
+          "comments": [],
+          "revisions": [],
+          "locked": false,
+          "hidden": false,
+          "author": "7524246886203899906",
+          "children": [],
+          "text": {
+            "apool": {
+              "nextNum": 3,
+              "numToAttrib": {
+                "0": [
+                  "author",
+                  "7524246886203899906"
+                ],
+                "1": [
+                  "bold",
+                  "true"
+                ],
+                "2": [
+                  "link",
+                  "https%3A%2F%2Fdist.bj.bcebos.com%2Fmotphys-arena%2Fstarter_kit.zip"
+                ]
+              }
+            },
+            "initialAttributedTexts": {
+              "attribs": {
+                "0": "*0*1+5*0+1*0*2+l*0+e"
+              },
+              "text": {
+                "0": "比赛资源： starter_kit.zip 官方资源包，用于准备比赛机器人和场景。"
+              }
+            }
+          },
+          "align": "",
+          "folded": false
+        }
+      },
+      "C44cdep31o7VUVxg0W5ckS7pnwc": {
+        "id": "C44cdep31o7VUVxg0W5ckS7pnwc",
+        "version": 1,
+        "data": {
+          "type": "ordered",
+          "parent_id": "EGTrdjXCIofKirxBUnKcfxVlnkh",
+          "comments": [],
+          "revisions": [],
+          "locked": false,
+          "hidden": false,
+          "author": "7524246886203899906",
+          "children": [],
+          "text": {
+            "apool": {
+              "nextNum": 1,
+              "numToAttrib": {
+                "0": [
+                  "author",
+                  "7524246886203899906"
+                ]
+              }
+            },
+            "initialAttributedTexts": {
+              "attribs": {
+                "0": "*0+11"
+              },
+              "text": {
+                "0": "实际回放命令，以及一段从 START 出发到达 2026 平台的连续视频。"
+              }
+            }
+          },
+          "align": "",
+          "folded": false,
+          "seq": "2"
+        }
+      },
+      "C8LCdiX3ioqYJfxs2DOc1Lmyn6c": {
+        "id": "C8LCdiX3ioqYJfxs2DOc1Lmyn6c",
+        "version": 4,
+        "data": {
+          "type": "heading2",
+          "parent_id": "EGTrdjXCIofKirxBUnKcfxVlnkh",
+          "comments": [],
+          "revisions": [],
+          "locked": false,
+          "hidden": false,
+          "author": "7524246886203899906",
+          "children": [],
+          "text": {
+            "apool": {
+              "nextNum": 1,
+              "numToAttrib": {
+                "0": [
+                  "author",
+                  "7524246886203899906"
+                ]
+              }
+            },
+            "initialAttributedTexts": {
+              "attribs": {
+                "0": "*0+13"
+              },
+              "text": {
+                "0": "作业提交答题卡（大家复制以下内容到另一个飞书文档，把答案和证据填写进去即可。）"
+              }
+            }
+          },
+          "align": "",
+          "folded": false
+        }
+      },
+      "CXmvdnWc3oRllExB9NXc5bPmnJd": {
+        "id": "CXmvdnWc3oRllExB9NXc5bPmnJd",
+        "version": 1,
+        "data": {
+          "type": "bullet",
+          "parent_id": "EGTrdjXCIofKirxBUnKcfxVlnkh",
+          "comments": [],
+          "revisions": [],
+          "locked": false,
+          "hidden": false,
+          "author": "7524246886203899906",
+          "children": [],
+          "text": {
+            "apool": {
+              "nextNum": 1,
+              "numToAttrib": {
+                "0": [
+                  "author",
+                  "7524246886203899906"
+                ]
+              }
+            },
+            "initialAttributedTexts": {
+              "attribs": {
+                "0": "*0+p"
+              },
+              "text": {
+                "0": "实际进入的得分区：________________"
+              }
+            }
+          },
+          "align": "",
+          "folded": false
+        }
+      },
+      "CyaUdKjEroSbRexoMrVcZOIknmc": {
+        "id": "CyaUdKjEroSbRexoMrVcZOIknmc",
+        "version": 1,
+        "data": {
+          "type": "text",
+          "parent_id": "EGTrdjXCIofKirxBUnKcfxVlnkh",
+          "comments": [],
+          "revisions": [],
+          "locked": false,
+          "hidden": false,
+          "author": "7524246886203899906",
+          "children": [],
+          "text": {
+            "apool": {
+              "nextNum": 0,
+              "numToAttrib": {}
+            },
+            "initialAttributedTexts": {
+              "attribs": {
+                "0": ""
+              },
+              "text": {
+                "0": ""
+              }
+            }
+          },
+          "align": "",
+          "folded": false
+        }
+      },
+      "D4nTdcQOOoBBRZx2JwtcAw72nyf": {
+        "id": "D4nTdcQOOoBBRZx2JwtcAw72nyf",
+        "version": 1,
+        "data": {
+          "type": "divider",
+          "parent_id": "EGTrdjXCIofKirxBUnKcfxVlnkh",
+          "comments": [],
+          "revisions": [],
+          "locked": false,
+          "hidden": false,
+          "author": "7524246886203899906"
+        }
+      },
+      "DEBLdVjiToBV2sxlAIKcTccHnfe": {
+        "id": "DEBLdVjiToBV2sxlAIKcTccHnfe",
+        "version": 1,
+        "data": {
+          "type": "divider",
+          "parent_id": "EGTrdjXCIofKirxBUnKcfxVlnkh",
+          "comments": [],
+          "revisions": [],
+          "locked": false,
+          "hidden": false,
+          "author": "7524246886203899906"
+        }
+      },
+      "DI6ld6fyToZLLfxX7U6cLZ7anVg": {
+        "id": "DI6ld6fyToZLLfxX7U6cLZ7anVg",
+        "version": 1,
+        "data": {
+          "type": "bullet",
+          "parent_id": "EGTrdjXCIofKirxBUnKcfxVlnkh",
+          "comments": [],
+          "revisions": [],
+          "locked": false,
+          "hidden": false,
+          "author": "7524246886203899906",
+          "children": [],
+          "text": {
+            "apool": {
+              "nextNum": 1,
+              "numToAttrib": {
+                "0": [
+                  "author",
+                  "7524246886203899906"
+                ]
+              }
+            },
+            "initialAttributedTexts": {
+              "attribs": {
+                "0": "*0+b"
+              },
+              "text": {
+                "0": "我的训练命令：［填写］"
+              }
+            }
+          },
+          "align": "",
+          "folded": false
+        }
+      },
+      "Dbfadrpb8on3qSx0kK5cS16jnCg": {
+        "id": "Dbfadrpb8on3qSx0kK5cS16jnCg",
+        "version": 1,
+        "data": {
+          "type": "text",
+          "parent_id": "EGTrdjXCIofKirxBUnKcfxVlnkh",
+          "comments": [],
+          "revisions": [],
+          "locked": false,
+          "hidden": false,
+          "author": "7524246886203899906",
+          "children": [],
+          "text": {
+            "apool": {
+              "nextNum": 0,
+              "numToAttrib": {}
+            },
+            "initialAttributedTexts": {
+              "attribs": {
+                "0": ""
+              },
+              "text": {
+                "0": ""
+              }
+            }
+          },
+          "align": "",
+          "folded": false
+        }
+      },
+      "DfMGdhCuYodSutxrro7cqMROnhc": {
+        "id": "DfMGdhCuYodSutxrro7cqMROnhc",
+        "version": 1,
+        "data": {
+          "type": "bullet",
+          "parent_id": "EGTrdjXCIofKirxBUnKcfxVlnkh",
+          "comments": [],
+          "revisions": [],
+          "locked": false,
+          "hidden": false,
+          "author": "7524246886203899906",
+          "children": [],
+          "text": {
+            "apool": {
+              "nextNum": 1,
+              "numToAttrib": {
+                "0": [
+                  "author",
+                  "7524246886203899906"
+                ]
+              }
+            },
+            "initialAttributedTexts": {
+              "attribs": {
+                "0": "*0+19"
+              },
+              "text": {
+                "0": "本周目标：综合运用行走训练、爬坡和路点导航，让比赛中的 VBot 机器人完成第一赛段任务。"
+              }
+            }
+          },
+          "align": "",
+          "folded": false
+        }
+      },
+      "Dlb7dupGBozWaKxiaUwclFAhn8L": {
+        "id": "Dlb7dupGBozWaKxiaUwclFAhn8L",
+        "version": 1,
+        "data": {
+          "type": "bullet",
+          "parent_id": "EGTrdjXCIofKirxBUnKcfxVlnkh",
+          "comments": [],
+          "revisions": [],
+          "locked": false,
+          "hidden": false,
+          "author": "7524246886203899906",
+          "children": [],
+          "text": {
+            "apool": {
+              "nextNum": 1,
+              "numToAttrib": {
+                "0": [
+                  "author",
+                  "7524246886203899906"
+                ]
+              }
+            },
+            "initialAttributedTexts": {
+              "attribs": {
+                "0": "*0+b"
+              },
+              "text": {
+                "0": "训练截图：［粘贴截图］"
+              }
+            }
+          },
+          "align": "",
+          "folded": false
+        }
+      },
+      "EGTrdjXCIofKirxBUnKcfxVlnkh": {
+        "id": "EGTrdjXCIofKirxBUnKcfxVlnkh",
+        "version": 20,
+        "data": {
+          "type": "page",
+          "parent_id": "",
+          "comments": [],
+          "revisions": [],
+          "locked": false,
+          "hidden": false,
+          "author": "7687539206989548527",
+          "children": [
+            "OnDXdgYy5ohmLkxR0fFcU5WSn7e",
+            "EbzddseeJojshfxivtUcAn0VnQf",
+            "EZuHdZbqyopx97xOqTaczUrTnQb",
+            "O8NodGqXeorX3lxjXFHcctWbnHg",
+            "NmRmdFiJZo2xe0xoll1cI3SOnpc",
+            "EoAJdkHaPoF0IGxaY2Zc7a1Tnid",
+            "OdHVdMvyvoGERdxRm0zcxzecnEr",
+            "IPxUd4O74ottnzxowoScuyr0njg",
+            "DfMGdhCuYodSutxrro7cqMROnhc",
+            "Pf0sd7zhNod6BnxWJwsclfaqnvf",
+            "D4nTdcQOOoBBRZx2JwtcAw72nyf",
+            "GU9bd8Qo1oqDuGxBNuEcJ0HZnFh",
+            "NU2YdvgmFoNsDOx7elYccwjLnwc",
+            "IDDgdYHsjoPQjhxej5ZcP9GXnZb",
+            "TUladBxM4oeRssxebhScywXLn7n",
+            "Pbqfd4ilJoYlCPxFFiYcxxpVnPM",
+            "Bf9jdEPZLoGBTnxnQ5JcULZYnRd",
+            "Zguod0nOPoXk68xniKychNfJneh",
+            "DEBLdVjiToBV2sxlAIKcTccHnfe",
+            "FCAqdnTBaodVAixHSiYcIxBUnRh",
+            "UTgsdLUFkoJc7oxYEeBcvw0snqg",
+            "WBGJdymAoo6PLLx1w2UcES0Nn9c",
+            "PJ1PdpQuioe3TuxEl9KcDTwenad",
+            "ZxewdxBUZoiKiwxnJVqcZR4Cn0b",
+            "B1tqdyz5SoL7FDxDb5nc1nAcnZe",
+            "ND28d0ZLqodyODxRJ3DcfeOsnnh",
+            "PyvMdo6KToZ2mhxodVacfZqknFb",
+            "C44cdep31o7VUVxg0W5ckS7pnwc",
+            "PPpvdTyfmoGkcIxLFwgcA48Wn3f",
+            "Hz3RdnExooBZWkxDNXycmuuZnEq",
+            "VeEbdrWk7oImW2xDmWfc8WytnRe",
+            "GGk6dTuH3oVPasxZOYJcpPBPnph",
+            "YrnadliesoYLQexIuw1cMqGSnJe",
+            "PvuFdm3cioVNpLxTRmbc8XC0nqc",
+            "Q1jJdmhM3orFJLxNW2BcwLhgnab",
+            "YCbsdj8EdoLr9yxMdbFc4topnXg",
+            "OzsAdebZto60jBxp32uc8GLInq0",
+            "EKjod2EvIoYHIyxTIklccQNsniw",
+            "Dbfadrpb8on3qSx0kK5cS16jnCg",
+            "LZ9ndxuDgohwckxhf9tcRpjpnvb",
+            "Xfd4dDcLUo2uHZxgWt2cHHtMnOh",
+            "CyaUdKjEroSbRexoMrVcZOIknmc",
+            "QKRJdP5t5ot8pZxy6hLcxJn1nJg",
+            "WqK1dlywYoavX3xlJYRcwbgrnHg",
+            "UC2odquDiorGSBxYMn7cgjFlnNg",
+            "BI7Kd92dnoDCzjxGASocd3OanMf",
+            "KKcOdpC6Ko04LzxTJDncB0kenle",
+            "F4ZudLs5RoY9NyxLW9DcXPEpnPd",
+            "QjyDdT4MioEmD8xT3qYc91Brn9g",
+            "C8LCdiX3ioqYJfxs2DOc1Lmyn6c",
+            "LqCrdiCmLoUt3BxixAtc5jnKnVf",
+            "TUxZdNe8QovGE3xDT83cE8KSn8g",
+            "AHNxduqxhoonTYxhuZPcSrprnTb",
+            "OJ0EdHo3CoOYmIx6SPGc0L6nnVf",
+            "DI6ld6fyToZLLfxX7U6cLZ7anVg",
+            "Dlb7dupGBozWaKxiaUwclFAhn8L",
+            "EVfjd8PWpoabtix9webcJSdQnL0",
+            "YVlndLdaxoBiQmxtVtHcLDwcnuc",
+            "G5HQdBHovoQtzoxVg7FcpwODn07",
+            "LIGVdG3jxoNenKxIBROceHxPnFh",
+            "FGYVd85MFoUlkyxDwgIceYK4nMe",
+            "QfvZdqbSpoDfDVxfo6gcL1FBnZe",
+            "CXmvdnWc3oRllExB9NXc5bPmnJd",
+            "GhqSdsGM0om12Oxmtqzcp6JKnMd",
+            "XWCrdLqPEoEc3BxFwENccS2znUg",
+            "S1IDdUo1kofOwgxfQyfcDvkXnFf",
+            "WRWpdur43o14GoxXFsCc0cTjnKd"
+          ],
+          "text": {
+            "apool": {
+              "nextNum": 2,
+              "numToAttrib": {
+                "0": [
+                  "author",
+                  "7610710592545901771"
+                ],
+                "1": [
+                  "author",
+                  "7687539206989548527"
+                ]
+              }
+            },
+            "initialAttributedTexts": {
+              "attribs": {
+                "0": "*0+1*1+3*0+i"
+              },
+              "text": {
+                "0": "(第八周)强化学习与仿真软件第五期实训营作业"
+              }
+            }
+          },
+          "align": "",
+          "doc_info": {
+            "editors": [
+              "7687539206989548527",
+              "7610710592545901771",
+              "7524246886203899906"
+            ],
+            "options": [
+              "editors",
+              "edit_time"
+            ],
+            "deleted_editors": [],
+            "option_modified": null
+          }
+        }
+      },
+      "EKjod2EvIoYHIyxTIklccQNsniw": {
+        "id": "EKjod2EvIoYHIyxTIklccQNsniw",
+        "version": 1,
+        "data": {
+          "type": "text",
+          "parent_id": "EGTrdjXCIofKirxBUnKcfxVlnkh",
+          "comments": [],
+          "revisions": [],
+          "locked": false,
+          "hidden": false,
+          "author": "7524246886203899906",
+          "children": [],
+          "text": {
+            "apool": {
+              "nextNum": 2,
+              "numToAttrib": {
+                "0": [
+                  "author",
+                  "7524246886203899906"
+                ],
+                "1": [
+                  "bold",
+                  "true"
+                ]
+              }
+            },
+            "initialAttributedTexts": {
+              "attribs": {
+                "0": "*0+i*0*1+i*0+18"
+              },
+              "text": {
+                "0": "结合第七周学过的路点导航，安排一条“起点 → 得分区 → 2026 平台”的路线：机器人到达当前得分路点、确认有效进入得分区后，再切换到后续目标，最终到达平台。"
+              }
+            }
+          },
+          "align": "",
+          "folded": false
+        }
+      },
+      "EVfjd8PWpoabtix9webcJSdQnL0": {
+        "id": "EVfjd8PWpoabtix9webcJSdQnL0",
+        "version": 2,
+        "data": {
+          "type": "bullet",
+          "parent_id": "EGTrdjXCIofKirxBUnKcfxVlnkh",
+          "comments": [],
+          "revisions": [],
+          "locked": false,
+          "hidden": false,
+          "author": "7524246886203899906",
+          "children": [],
+          "text": {
+            "apool": {
+              "nextNum": 1,
+              "numToAttrib": {
+                "0": [
+                  "author",
+                  "7524246886203899906"
+                ]
+              }
+            },
+            "initialAttributedTexts": {
+              "attribs": {
+                "0": "*0+h"
+              },
+              "text": {
+                "0": "自己训练的 checkpoint "
+              }
+            }
+          },
+          "align": "",
+          "folded": false
+        }
+      },
+      "EZuHdZbqyopx97xOqTaczUrTnQb": {
+        "id": "EZuHdZbqyopx97xOqTaczUrTnQb",
+        "version": 1,
+        "data": {
+          "type": "text",
+          "parent_id": "EGTrdjXCIofKirxBUnKcfxVlnkh",
+          "comments": [],
+          "revisions": [],
+          "locked": false,
+          "hidden": false,
+          "author": "7524246886203899906",
+          "children": [],
+          "text": {
+            "apool": {
+              "nextNum": 1,
+              "numToAttrib": {
+                "0": [
+                  "author",
+                  "7524246886203899906"
+                ]
+              }
+            },
+            "initialAttributedTexts": {
+              "attribs": {
+                "0": "*0+8"
+              },
+              "text": {
+                "0": "满分 100 分"
+              }
+            }
+          },
+          "align": "",
+          "folded": false
+        }
+      },
+      "EbzddseeJojshfxivtUcAn0VnQf": {
+        "id": "EbzddseeJojshfxivtUcAn0VnQf",
+        "version": 1,
+        "data": {
+          "type": "text",
+          "parent_id": "EGTrdjXCIofKirxBUnKcfxVlnkh",
+          "comments": [],
+          "revisions": [],
+          "locked": false,
+          "hidden": false,
+          "author": "7524246886203899906",
+          "children": [],
+          "text": {
+            "apool": {
+              "nextNum": 0,
+              "numToAttrib": {}
+            },
+            "initialAttributedTexts": {
+              "attribs": {
+                "0": ""
+              },
+              "text": {
+                "0": ""
+              }
+            }
+          },
+          "align": "",
+          "folded": false
+        }
+      },
+      "EoAJdkHaPoF0IGxaY2Zc7a1Tnid": {
+        "id": "EoAJdkHaPoF0IGxaY2Zc7a1Tnid",
+        "version": 1,
+        "data": {
+          "type": "text",
+          "parent_id": "EGTrdjXCIofKirxBUnKcfxVlnkh",
+          "comments": [],
+          "revisions": [],
+          "locked": false,
+          "hidden": false,
+          "author": "7524246886203899906",
+          "children": [],
+          "text": {
+            "apool": {
+              "nextNum": 0,
+              "numToAttrib": {}
+            },
+            "initialAttributedTexts": {
+              "attribs": {
+                "0": ""
+              },
+              "text": {
+                "0": ""
+              }
+            }
+          },
+          "align": "",
+          "folded": false
+        }
+      },
+      "F4ZudLs5RoY9NyxLW9DcXPEpnPd": {
+        "id": "F4ZudLs5RoY9NyxLW9DcXPEpnPd",
+        "version": 1,
+        "data": {
+          "type": "divider",
+          "parent_id": "EGTrdjXCIofKirxBUnKcfxVlnkh",
+          "comments": [],
+          "revisions": [],
+          "locked": false,
+          "hidden": false,
+          "author": "7524246886203899906"
+        }
+      },
+      "FCAqdnTBaodVAixHSiYcIxBUnRh": {
+        "id": "FCAqdnTBaodVAixHSiYcIxBUnRh",
+        "version": 1,
+        "data": {
+          "type": "text",
+          "parent_id": "EGTrdjXCIofKirxBUnKcfxVlnkh",
+          "comments": [],
+          "revisions": [],
+          "locked": false,
+          "hidden": false,
+          "author": "7524246886203899906",
+          "children": [],
+          "text": {
+            "apool": {
+              "nextNum": 0,
+              "numToAttrib": {}
+            },
+            "initialAttributedTexts": {
+              "attribs": {
+                "0": ""
+              },
+              "text": {
+                "0": ""
+              }
+            }
+          },
+          "align": "",
+          "folded": false
+        }
+      },
+      "FGYVd85MFoUlkyxDwgIceYK4nMe": {
+        "id": "FGYVd85MFoUlkyxDwgIceYK4nMe",
+        "version": 1,
+        "data": {
+          "type": "heading3",
+          "parent_id": "EGTrdjXCIofKirxBUnKcfxVlnkh",
+          "comments": [],
+          "revisions": [],
+          "locked": false,
+          "hidden": false,
+          "author": "7524246886203899906",
+          "children": [],
+          "text": {
+            "apool": {
+              "nextNum": 1,
+              "numToAttrib": {
+                "0": [
+                  "author",
+                  "7524246886203899906"
+                ]
+              }
+            },
+            "initialAttributedTexts": {
+              "attribs": {
+                "0": "*0+h"
+              },
+              "text": {
+                "0": "二、路点得分后到达平台（40 分）"
+              }
+            }
+          },
+          "align": "",
+          "folded": false
+        }
+      },
+      "FmtqdUU7xoJ3mlxCHolcSyfmn8c": {
+        "id": "FmtqdUU7xoJ3mlxCHolcSyfmn8c",
+        "version": 1,
+        "data": {
+          "type": "text",
+          "parent_id": "Pf0sd7zhNod6BnxWJwsclfaqnvf",
+          "comments": [],
+          "revisions": [],
+          "locked": false,
+          "hidden": false,
+          "author": "7524246886203899906",
+          "children": [],
+          "text": {
+            "apool": {
+              "nextNum": 0,
+              "numToAttrib": {}
+            },
+            "initialAttributedTexts": {
+              "attribs": {
+                "0": ""
+              },
+              "text": {
+                "0": ""
+              }
+            }
+          },
+          "align": "",
+          "folded": false
+        }
+      },
+      "G5HQdBHovoQtzoxVg7FcpwODn07": {
+        "id": "G5HQdBHovoQtzoxVg7FcpwODn07",
+        "version": 1,
+        "data": {
+          "type": "bullet",
+          "parent_id": "EGTrdjXCIofKirxBUnKcfxVlnkh",
+          "comments": [],
+          "revisions": [],
+          "locked": false,
+          "hidden": false,
+          "author": "7524246886203899906",
+          "children": [],
+          "text": {
+            "apool": {
+              "nextNum": 1,
+              "numToAttrib": {
+                "0": [
+                  "author",
+                  "7524246886203899906"
+                ]
+              }
+            },
+            "initialAttributedTexts": {
+              "attribs": {
+                "0": "*0+w"
+              },
+              "text": {
+                "0": "从 START 到 2026 平台的连续视频：［粘贴视频或链接］"
+              }
+            }
+          },
+          "align": "",
+          "folded": false
+        }
+      },
+      "GGk6dTuH3oVPasxZOYJcpPBPnph": {
+        "id": "GGk6dTuH3oVPasxZOYJcpPBPnph",
+        "version": 1,
+        "data": {
+          "type": "divider",
+          "parent_id": "EGTrdjXCIofKirxBUnKcfxVlnkh",
+          "comments": [],
+          "revisions": [],
+          "locked": false,
+          "hidden": false,
+          "author": "7524246886203899906"
+        }
+      },
+      "GU9bd8Qo1oqDuGxBNuEcJ0HZnFh": {
+        "id": "GU9bd8Qo1oqDuGxBNuEcJ0HZnFh",
+        "version": 1,
+        "data": {
+          "type": "text",
+          "parent_id": "EGTrdjXCIofKirxBUnKcfxVlnkh",
+          "comments": [],
+          "revisions": [],
+          "locked": false,
+          "hidden": false,
+          "author": "7524246886203899906",
+          "children": [],
+          "text": {
+            "apool": {
+              "nextNum": 0,
+              "numToAttrib": {}
+            },
+            "initialAttributedTexts": {
+              "attribs": {
+                "0": ""
+              },
+              "text": {
+                "0": ""
+              }
+            }
+          },
+          "align": "",
+          "folded": false
+        }
+      },
+      "GhqSdsGM0om12Oxmtqzcp6JKnMd": {
+        "id": "GhqSdsGM0om12Oxmtqzcp6JKnMd",
+        "version": 1,
+        "data": {
+          "type": "bullet",
+          "parent_id": "EGTrdjXCIofKirxBUnKcfxVlnkh",
+          "comments": [],
+          "revisions": [],
+          "locked": false,
+          "hidden": false,
+          "author": "7524246886203899906",
+          "children": [],
+          "text": {
+            "apool": {
+              "nextNum": 1,
+              "numToAttrib": {
+                "0": [
+                  "author",
+                  "7524246886203899906"
+                ]
+              }
+            },
+            "initialAttributedTexts": {
+              "attribs": {
+                "0": "*0+12"
+              },
+              "text": {
+                "0": "得分／收集状态记录，或进入记录与视频时间点：________________"
+              }
+            }
+          },
+          "align": "",
+          "folded": false
+        }
+      },
+      "Hz3RdnExooBZWkxDNXycmuuZnEq": {
+        "id": "Hz3RdnExooBZWkxDNXycmuuZnEq",
+        "version": 3,
+        "data": {
+          "type": "text",
+          "parent_id": "EGTrdjXCIofKirxBUnKcfxVlnkh",
+          "comments": [],
+          "revisions": [],
+          "locked": false,
+          "hidden": false,
+          "author": "7524246886203899906",
+          "children": [],
+          "text": {
+            "apool": {
+              "nextNum": 2,
+              "numToAttrib": {
+                "0": [
+                  "author",
+                  "7524246886203899906"
+                ],
+                "1": [
+                  "bold",
+                  "true"
+                ]
+              }
+            },
+            "initialAttributedTexts": {
+              "attribs": {
+                "0": "*0*1+3*0+1f"
+              },
+              "text": {
+                "0": "评分： 自己训练及模型保存证据 30分；从起点行走、爬坡并到达平台的完整回放 40 分；简短说明 10 分。"
+              }
+            }
+          },
+          "align": "",
+          "folded": false
+        }
+      },
+      "IDDgdYHsjoPQjhxej5ZcP9GXnZb": {
+        "id": "IDDgdYHsjoPQjhxej5ZcP9GXnZb",
+        "version": 1,
+        "data": {
+          "type": "text",
+          "parent_id": "EGTrdjXCIofKirxBUnKcfxVlnkh",
+          "comments": [],
+          "revisions": [],
+          "locked": false,
+          "hidden": false,
+          "author": "7524246886203899906",
+          "children": [],
+          "text": {
+            "apool": {
+              "nextNum": 0,
+              "numToAttrib": {}
+            },
+            "initialAttributedTexts": {
+              "attribs": {
+                "0": ""
+              },
+              "text": {
+                "0": ""
+              }
+            }
+          },
+          "align": "",
+          "folded": false
+        }
+      },
+      "IPxUd4O74ottnzxowoScuyr0njg": {
+        "id": "IPxUd4O74ottnzxowoScuyr0njg",
+        "version": 5,
+        "data": {
+          "type": "bullet",
+          "parent_id": "EGTrdjXCIofKirxBUnKcfxVlnkh",
+          "comments": [],
+          "revisions": [],
+          "locked": false,
+          "hidden": false,
+          "author": "7524246886203899906",
+          "children": [],
+          "text": {
+            "apool": {
+              "nextNum": 1,
+              "numToAttrib": {
+                "0": [
+                  "author",
+                  "7524246886203899906"
+                ]
+              }
+            },
+            "initialAttributedTexts": {
+              "attribs": {
+                "0": "*0+13"
+              },
+              "text": {
+                "0": "结构：到达 2026 平台（80 分）+ 路点导航得分后到达平台（20 分）。"
+              }
+            }
+          },
+          "align": "",
+          "folded": false
+        }
+      },
+      "KKcOdpC6Ko04LzxTJDncB0kenle": {
+        "id": "KKcOdpC6Ko04LzxTJDncB0kenle",
+        "version": 1,
+        "data": {
+          "type": "text",
+          "parent_id": "EGTrdjXCIofKirxBUnKcfxVlnkh",
+          "comments": [],
+          "revisions": [],
+          "locked": false,
+          "hidden": false,
+          "author": "7524246886203899906",
+          "children": [],
+          "text": {
+            "apool": {
+              "nextNum": 0,
+              "numToAttrib": {}
+            },
+            "initialAttributedTexts": {
+              "attribs": {
+                "0": ""
+              },
+              "text": {
+                "0": ""
+              }
+            }
+          },
+          "align": "",
+          "folded": false
+        }
+      },
+      "LIGVdG3jxoNenKxIBROceHxPnFh": {
+        "id": "LIGVdG3jxoNenKxIBROceHxPnFh",
+        "version": 1,
+        "data": {
+          "type": "bullet",
+          "parent_id": "EGTrdjXCIofKirxBUnKcfxVlnkh",
+          "comments": [],
+          "revisions": [],
+          "locked": false,
+          "hidden": false,
+          "author": "7524246886203899906",
+          "children": [
+            "PIuZdMklzodO7oxujy5ceVILnpg"
+          ],
+          "text": {
+            "apool": {
+              "nextNum": 1,
+              "numToAttrib": {
+                "0": [
+                  "author",
+                  "7524246886203899906"
+                ]
+              }
+            },
+            "initialAttributedTexts": {
+              "attribs": {
+                "0": "*0+w"
+              },
+              "text": {
+                "0": "结果与一项调整（2～3 句话）：________________"
+              }
+            }
+          },
+          "align": "",
+          "folded": false
+        }
+      },
+      "LZ9ndxuDgohwckxhf9tcRpjpnvb": {
+        "id": "LZ9ndxuDgohwckxhf9tcRpjpnvb",
+        "version": 5,
+        "data": {
+          "type": "text",
+          "parent_id": "EGTrdjXCIofKirxBUnKcfxVlnkh",
+          "comments": [],
+          "revisions": [],
+          "locked": false,
+          "hidden": false,
+          "author": "7524246886203899906",
+          "children": [],
+          "text": {
+            "apool": {
+              "nextNum": 2,
+              "numToAttrib": {
+                "0": [
+                  "author",
+                  "7524246886203899906"
+                ],
+                "1": [
+                  "bold",
+                  "true"
+                ]
+              }
+            },
+            "initialAttributedTexts": {
+              "attribs": {
+                "0": "*0*1+y*0+1"
+              },
+              "text": {
+                "0": "本次作业的简化要求：至少完成两个有效得分点，再到达 2026 平台。 "
+              }
+            }
+          },
+          "align": "",
+          "folded": false
+        }
+      },
+      "LqCrdiCmLoUt3BxixAtc5jnKnVf": {
+        "id": "LqCrdiCmLoUt3BxixAtc5jnKnVf",
+        "version": 1,
+        "data": {
+          "type": "text",
+          "parent_id": "EGTrdjXCIofKirxBUnKcfxVlnkh",
+          "comments": [],
+          "revisions": [],
+          "locked": false,
+          "hidden": false,
+          "author": "7524246886203899906",
+          "children": [],
+          "text": {
+            "apool": {
+              "nextNum": 0,
+              "numToAttrib": {}
+            },
+            "initialAttributedTexts": {
+              "attribs": {
+                "0": ""
+              },
+              "text": {
+                "0": ""
+              }
+            }
+          },
+          "align": "",
+          "folded": false
+        }
+      },
+      "ND28d0ZLqodyODxRJ3DcfeOsnnh": {
+        "id": "ND28d0ZLqodyODxRJ3DcfeOsnnh",
+        "version": 1,
+        "data": {
+          "type": "text",
+          "parent_id": "EGTrdjXCIofKirxBUnKcfxVlnkh",
+          "comments": [],
+          "revisions": [],
+          "locked": false,
+          "hidden": false,
+          "author": "7524246886203899906",
+          "children": [],
+          "text": {
+            "apool": {
+              "nextNum": 0,
+              "numToAttrib": {}
+            },
+            "initialAttributedTexts": {
+              "attribs": {
+                "0": ""
+              },
+              "text": {
+                "0": ""
+              }
+            }
+          },
+          "align": "",
+          "folded": false
+        }
+      },
+      "NU2YdvgmFoNsDOx7elYccwjLnwc": {
+        "id": "NU2YdvgmFoNsDOx7elYccwjLnwc",
+        "version": 1,
+        "data": {
+          "type": "heading2",
+          "parent_id": "EGTrdjXCIofKirxBUnKcfxVlnkh",
+          "comments": [],
+          "revisions": [],
+          "locked": false,
+          "hidden": false,
+          "author": "7524246886203899906",
+          "children": [],
+          "text": {
+            "apool": {
+              "nextNum": 1,
+              "numToAttrib": {
+                "0": [
+                  "author",
+                  "7524246886203899906"
+                ]
+              }
+            },
+            "initialAttributedTexts": {
+              "attribs": {
+                "0": "*0+e"
+              },
+              "text": {
+                "0": "开始前：使用哪个仓库和资源？"
+              }
+            }
+          },
+          "align": "",
+          "folded": false
+        }
+      },
+      "NmRmdFiJZo2xe0xoll1cI3SOnpc": {
+        "id": "NmRmdFiJZo2xe0xoll1cI3SOnpc",
+        "version": 1,
+        "data": {
+          "type": "heading2",
+          "parent_id": "EGTrdjXCIofKirxBUnKcfxVlnkh",
+          "comments": [],
+          "revisions": [],
+          "locked": false,
+          "hidden": false,
+          "author": "7524246886203899906",
+          "children": [],
+          "text": {
+            "apool": {
+              "nextNum": 1,
+              "numToAttrib": {
+                "0": [
+                  "author",
+                  "7524246886203899906"
+                ]
+              }
+            },
+            "initialAttributedTexts": {
+              "attribs": {
+                "0": "*0+4"
+              },
+              "text": {
+                "0": "作业须知"
+              }
+            }
+          },
+          "align": "",
+          "folded": false
+        }
+      },
+      "O8NodGqXeorX3lxjXFHcctWbnHg": {
+        "id": "O8NodGqXeorX3lxjXFHcctWbnHg",
+        "version": 1,
+        "data": {
+          "type": "text",
+          "parent_id": "EGTrdjXCIofKirxBUnKcfxVlnkh",
+          "comments": [],
+          "revisions": [],
+          "locked": false,
+          "hidden": false,
+          "author": "7524246886203899906",
+          "children": [],
+          "text": {
+            "apool": {
+              "nextNum": 0,
+              "numToAttrib": {}
+            },
+            "initialAttributedTexts": {
+              "attribs": {
+                "0": ""
+              },
+              "text": {
+                "0": ""
+              }
+            }
+          },
+          "align": "",
+          "folded": false
+        }
+      },
+      "OJ0EdHo3CoOYmIx6SPGc0L6nnVf": {
+        "id": "OJ0EdHo3CoOYmIx6SPGc0L6nnVf",
+        "version": 1,
+        "data": {
+          "type": "text",
+          "parent_id": "EGTrdjXCIofKirxBUnKcfxVlnkh",
+          "comments": [],
+          "revisions": [],
+          "locked": false,
+          "hidden": false,
+          "author": "7524246886203899906",
+          "children": [],
+          "text": {
+            "apool": {
+              "nextNum": 0,
+              "numToAttrib": {}
+            },
+            "initialAttributedTexts": {
+              "attribs": {
+                "0": ""
+              },
+              "text": {
+                "0": ""
+              }
+            }
+          },
+          "align": "",
+          "folded": false
+        }
+      },
+      "OdHVdMvyvoGERdxRm0zcxzecnEr": {
+        "id": "OdHVdMvyvoGERdxRm0zcxzecnEr",
+        "version": 1,
+        "data": {
+          "type": "bullet",
+          "parent_id": "EGTrdjXCIofKirxBUnKcfxVlnkh",
+          "comments": [],
+          "revisions": [],
+          "locked": false,
+          "hidden": false,
+          "author": "7524246886203899906",
+          "children": [],
+          "text": {
+            "apool": {
+              "nextNum": 1,
+              "numToAttrib": {
+                "0": [
+                  "author",
+                  "7524246886203899906"
+                ]
+              }
+            },
+            "initialAttributedTexts": {
+              "attribs": {
+                "0": "*0+10"
+              },
+              "text": {
+                "0": "适用范围：第五期「强化学习与 MotrixLab 入门」第八周结营作业。"
+              }
+            }
+          },
+          "align": "",
+          "folded": false
+        }
+      },
+      "OnDXdgYy5ohmLkxR0fFcU5WSn7e": {
+        "id": "OnDXdgYy5ohmLkxR0fFcU5WSn7e",
+        "version": 1,
+        "data": {
+          "type": "heading1",
+          "parent_id": "EGTrdjXCIofKirxBUnKcfxVlnkh",
+          "comments": [],
+          "revisions": [],
+          "locked": false,
+          "hidden": false,
+          "author": "7524246886203899906",
+          "children": [],
+          "text": {
+            "apool": {
+              "nextNum": 1,
+              "numToAttrib": {
+                "0": [
+                  "author",
+                  "7524246886203899906"
+                ]
+              }
+            },
+            "initialAttributedTexts": {
+              "attribs": {
+                "0": "*0+q"
+              },
+              "text": {
+                "0": "第五期课后作业：第八周——Arena S1 结营作业"
+              }
+            }
+          },
+          "align": "",
+          "folded": false
+        }
+      },
+      "OzsAdebZto60jBxp32uc8GLInq0": {
+        "id": "OzsAdebZto60jBxp32uc8GLInq0",
+        "version": 1,
+        "data": {
+          "type": "text",
+          "parent_id": "EGTrdjXCIofKirxBUnKcfxVlnkh",
+          "comments": [],
+          "revisions": [],
+          "locked": false,
+          "hidden": false,
+          "author": "7524246886203899906",
+          "children": [],
+          "text": {
+            "apool": {
+              "nextNum": 0,
+              "numToAttrib": {}
+            },
+            "initialAttributedTexts": {
+              "attribs": {
+                "0": ""
+              },
+              "text": {
+                "0": ""
+              }
+            }
+          },
+          "align": "",
+          "folded": false
+        }
+      },
+      "PIuZdMklzodO7oxujy5ceVILnpg": {
+        "id": "PIuZdMklzodO7oxujy5ceVILnpg",
+        "version": 1,
+        "data": {
+          "type": "text",
+          "parent_id": "LIGVdG3jxoNenKxIBROceHxPnFh",
+          "comments": [],
+          "revisions": [],
+          "locked": false,
+          "hidden": false,
+          "author": "7524246886203899906",
+          "children": [],
+          "text": {
+            "apool": {
+              "nextNum": 0,
+              "numToAttrib": {}
+            },
+            "initialAttributedTexts": {
+              "attribs": {
+                "0": ""
+              },
+              "text": {
+                "0": ""
+              }
+            }
+          },
+          "align": "",
+          "folded": false
+        }
+      },
+      "PJ1PdpQuioe3TuxEl9KcDTwenad": {
+        "id": "PJ1PdpQuioe3TuxEl9KcDTwenad",
+        "version": 1,
+        "data": {
+          "type": "text",
+          "parent_id": "EGTrdjXCIofKirxBUnKcfxVlnkh",
+          "comments": [],
+          "revisions": [],
+          "locked": false,
+          "hidden": false,
+          "author": "7524246886203899906",
+          "children": [],
+          "text": {
+            "apool": {
+              "nextNum": 2,
+              "numToAttrib": {
+                "0": [
+                  "author",
+                  "7524246886203899906"
+                ],
+                "1": [
+                  "bold",
+                  "true"
+                ]
+              }
+            },
+            "initialAttributedTexts": {
+              "attribs": {
+                "0": "*0+1c*0*1+7*0+m"
+              },
+              "text": {
+                "0": "使用比赛中的 VBot 机器人，从第一赛段 START 区域出发，经过赛道并爬上斜坡，最终到达 2026 平台。运行过程中应保持正常行走，没有摔倒或越界。"
+              }
+            }
+          },
+          "align": "",
+          "folded": false
+        }
+      },
+      "PPpvdTyfmoGkcIxLFwgcA48Wn3f": {
+        "id": "PPpvdTyfmoGkcIxLFwgcA48Wn3f",
+        "version": 1,
+        "data": {
+          "type": "ordered",
+          "parent_id": "EGTrdjXCIofKirxBUnKcfxVlnkh",
+          "comments": [],
+          "revisions": [],
+          "locked": false,
+          "hidden": false,
+          "author": "7524246886203899906",
+          "children": [
+            "RvIFdXJ7woiY3QxbZpccAG49ntx"
+          ],
+          "text": {
+            "apool": {
+              "nextNum": 1,
+              "numToAttrib": {
+                "0": [
+                  "author",
+                  "7524246886203899906"
+                ]
+              }
+            },
+            "initialAttributedTexts": {
+              "attribs": {
+                "0": "*0+11"
+              },
+              "text": {
+                "0": "用 2～3 句话说明是否到达平台、途中遇到了什么问题，以及做过的一项调整。"
+              }
+            }
+          },
+          "align": "",
+          "folded": false,
+          "seq": "3"
+        }
+      },
+      "Pbqfd4ilJoYlCPxFFiYcxxpVnPM": {
+        "id": "Pbqfd4ilJoYlCPxFFiYcxxpVnPM",
+        "version": 1,
+        "data": {
+          "type": "text",
+          "parent_id": "EGTrdjXCIofKirxBUnKcfxVlnkh",
+          "comments": [],
+          "revisions": [],
+          "locked": false,
+          "hidden": false,
+          "author": "7524246886203899906",
+          "children": [],
+          "text": {
+            "apool": {
+              "nextNum": 0,
+              "numToAttrib": {}
+            },
+            "initialAttributedTexts": {
+              "attribs": {
+                "0": ""
+              },
+              "text": {
+                "0": ""
+              }
+            }
+          },
+          "align": "",
+          "folded": false
+        }
+      },
+      "Pf0sd7zhNod6BnxWJwsclfaqnvf": {
+        "id": "Pf0sd7zhNod6BnxWJwsclfaqnvf",
+        "version": 1,
+        "data": {
+          "type": "bullet",
+          "parent_id": "EGTrdjXCIofKirxBUnKcfxVlnkh",
+          "comments": [],
+          "revisions": [],
+          "locked": false,
+          "hidden": false,
+          "author": "7524246886203899906",
+          "children": [
+            "FmtqdUU7xoJ3mlxCHolcSyfmn8c"
+          ],
+          "text": {
+            "apool": {
+              "nextNum": 1,
+              "numToAttrib": {
+                "0": [
+                  "author",
+                  "7524246886203899906"
+                ]
+              }
+            },
+            "initialAttributedTexts": {
+              "attribs": {
+                "0": "*0+1i"
+              },
+              "text": {
+                "0": "使用自己训练的策略，提交真实运行结果。两部分可以使用同一个模型；若一段完整视频同时证明两部分要求，可以共用。"
+              }
+            }
+          },
+          "align": "",
+          "folded": false
+        }
+      },
+      "PvuFdm3cioVNpLxTRmbc8XC0nqc": {
+        "id": "PvuFdm3cioVNpLxTRmbc8XC0nqc",
+        "version": 2,
+        "data": {
+          "type": "heading2",
+          "parent_id": "EGTrdjXCIofKirxBUnKcfxVlnkh",
+          "comments": [],
+          "revisions": [],
+          "locked": false,
+          "hidden": false,
+          "author": "7524246886203899906",
+          "children": [],
+          "text": {
+            "apool": {
+              "nextNum": 1,
+              "numToAttrib": {
+                "0": [
+                  "author",
+                  "7524246886203899906"
+                ]
+              }
+            },
+            "initialAttributedTexts": {
+              "attribs": {
+                "0": "*0+x"
+              },
+              "text": {
+                "0": "二、综合实操：通过路点获取分数，再走向 2026 平台（20 分）"
+              }
+            }
+          },
+          "align": "",
+          "folded": false
+        }
+      },
+      "PyvMdo6KToZ2mhxodVacfZqknFb": {
+        "id": "PyvMdo6KToZ2mhxodVacfZqknFb",
+        "version": 2,
+        "data": {
+          "type": "ordered",
+          "parent_id": "EGTrdjXCIofKirxBUnKcfxVlnkh",
+          "comments": [],
+          "revisions": [],
+          "locked": false,
+          "hidden": false,
+          "author": "7524246886203899906",
+          "children": [],
+          "text": {
+            "apool": {
+              "nextNum": 1,
+              "numToAttrib": {
+                "0": [
+                  "author",
+                  "7524246886203899906"
+                ]
+              }
+            },
+            "initialAttributedTexts": {
+              "attribs": {
+                "0": "*0+s"
+              },
+              "text": {
+                "0": "实际训练命令、一张训练截图，以及自己训练得到的模型文件。"
+              }
+            }
+          },
+          "align": "",
+          "folded": false,
+          "seq": "1"
+        }
+      },
+      "Q1jJdmhM3orFJLxNW2BcwLhgnab": {
+        "id": "Q1jJdmhM3orFJLxNW2BcwLhgnab",
+        "version": 1,
+        "data": {
+          "type": "text",
+          "parent_id": "EGTrdjXCIofKirxBUnKcfxVlnkh",
+          "comments": [],
+          "revisions": [],
+          "locked": false,
+          "hidden": false,
+          "author": "7524246886203899906",
+          "children": [],
+          "text": {
+            "apool": {
+              "nextNum": 0,
+              "numToAttrib": {}
+            },
+            "initialAttributedTexts": {
+              "attribs": {
+                "0": ""
+              },
+              "text": {
+                "0": ""
+              }
+            }
+          },
+          "align": "",
+          "folded": false
+        }
+      },
+      "QKRJdP5t5ot8pZxy6hLcxJn1nJg": {
+        "id": "QKRJdP5t5ot8pZxy6hLcxJn1nJg",
+        "version": 2,
+        "data": {
+          "type": "ordered",
+          "parent_id": "EGTrdjXCIofKirxBUnKcfxVlnkh",
+          "comments": [],
+          "revisions": [],
+          "locked": false,
+          "hidden": false,
+          "author": "7524246886203899906",
+          "children": [],
+          "text": {
+            "apool": {
+              "nextNum": 1,
+              "numToAttrib": {
+                "0": [
+                  "author",
+                  "7524246886203899906"
+                ]
+              }
+            },
+            "initialAttributedTexts": {
+              "attribs": {
+                "0": "*0+10"
+              },
+              "text": {
+                "0": "一段连续回放视频，展示机器人进入得分区、继续导航并到达 2026 平台。"
+              }
+            }
+          },
+          "align": "",
+          "folded": false,
+          "seq": "1"
+        }
+      },
+      "QfvZdqbSpoDfDVxfo6gcL1FBnZe": {
+        "id": "QfvZdqbSpoDfDVxfo6gcL1FBnZe",
+        "version": 1,
+        "data": {
+          "type": "text",
+          "parent_id": "EGTrdjXCIofKirxBUnKcfxVlnkh",
+          "comments": [],
+          "revisions": [],
+          "locked": false,
+          "hidden": false,
+          "author": "7524246886203899906",
+          "children": [],
+          "text": {
+            "apool": {
+              "nextNum": 0,
+              "numToAttrib": {}
+            },
+            "initialAttributedTexts": {
+              "attribs": {
+                "0": ""
+              },
+              "text": {
+                "0": ""
+              }
+            }
+          },
+          "align": "",
+          "folded": false
+        }
+      },
+      "QjyDdT4MioEmD8xT3qYc91Brn9g": {
+        "id": "QjyDdT4MioEmD8xT3qYc91Brn9g",
+        "version": 1,
+        "data": {
+          "type": "text",
+          "parent_id": "EGTrdjXCIofKirxBUnKcfxVlnkh",
+          "comments": [],
+          "revisions": [],
+          "locked": false,
+          "hidden": false,
+          "author": "7524246886203899906",
+          "children": [],
+          "text": {
+            "apool": {
+              "nextNum": 0,
+              "numToAttrib": {}
+            },
+            "initialAttributedTexts": {
+              "attribs": {
+                "0": ""
+              },
+              "text": {
+                "0": ""
+              }
+            }
+          },
+          "align": "",
+          "folded": false
+        }
+      },
+      "RUY9dKCKFodBVsxB00JcdoRmn8b": {
+        "id": "RUY9dKCKFodBVsxB00JcdoRmn8b",
+        "version": 1,
+        "data": {
+          "type": "text",
+          "parent_id": "WqK1dlywYoavX3xlJYRcwbgrnHg",
+          "comments": [],
+          "revisions": [],
+          "locked": false,
+          "hidden": false,
+          "author": "7524246886203899906",
+          "children": [],
+          "text": {
+            "apool": {
+              "nextNum": 0,
+              "numToAttrib": {}
+            },
+            "initialAttributedTexts": {
+              "attribs": {
+                "0": ""
+              },
+              "text": {
+                "0": ""
+              }
+            }
+          },
+          "align": "",
+          "folded": false
+        }
+      },
+      "RvIFdXJ7woiY3QxbZpccAG49ntx": {
+        "id": "RvIFdXJ7woiY3QxbZpccAG49ntx",
+        "version": 1,
+        "data": {
+          "type": "text",
+          "parent_id": "PPpvdTyfmoGkcIxLFwgcA48Wn3f",
+          "comments": [],
+          "revisions": [],
+          "locked": false,
+          "hidden": false,
+          "author": "7524246886203899906",
+          "children": [],
+          "text": {
+            "apool": {
+              "nextNum": 0,
+              "numToAttrib": {}
+            },
+            "initialAttributedTexts": {
+              "attribs": {
+                "0": ""
+              },
+              "text": {
+                "0": ""
+              }
+            }
+          },
+          "align": "",
+          "folded": false
+        }
+      },
+      "S1IDdUo1kofOwgxfQyfcDvkXnFf": {
+        "id": "S1IDdUo1kofOwgxfQyfcDvkXnFf",
+        "version": 1,
+        "data": {
+          "type": "bullet",
+          "parent_id": "EGTrdjXCIofKirxBUnKcfxVlnkh",
+          "comments": [],
+          "revisions": [],
+          "locked": false,
+          "hidden": false,
+          "author": "7524246886203899906",
+          "children": [],
+          "text": {
+            "apool": {
+              "nextNum": 1,
+              "numToAttrib": {
+                "0": [
+                  "author",
+                  "7524246886203899906"
+                ]
+              }
+            },
+            "initialAttributedTexts": {
+              "attribs": {
+                "0": "*0+12"
+              },
+              "text": {
+                "0": "有效进入判定与目标切换说明（2～3 句话）：________________"
+              }
+            }
+          },
+          "align": "",
+          "folded": false
+        }
+      },
+      "TUladBxM4oeRssxebhScywXLn7n": {
+        "id": "TUladBxM4oeRssxebhScywXLn7n",
+        "version": 1,
+        "data": {
+          "type": "text",
+          "parent_id": "EGTrdjXCIofKirxBUnKcfxVlnkh",
+          "comments": [],
+          "revisions": [],
+          "locked": false,
+          "hidden": false,
+          "author": "7524246886203899906",
+          "children": [],
+          "text": {
+            "apool": {
+              "nextNum": 3,
+              "numToAttrib": {
+                "0": [
+                  "author",
+                  "7524246886203899906"
+                ],
+                "1": [
+                  "bold",
+                  "true"
+                ],
+                "2": [
+                  "link",
+                  "https%3A%2F%2Fgithub.com%2FMotphys%2FMotrixLab%2Ftree%2FMotrixArena-S1"
+                ]
+              }
+            },
+            "initialAttributedTexts": {
+              "attribs": {
+                "0": "*0*1+5*0+1*0*2+11*0+13"
+              },
+              "text": {
+                "0": "代码仓库： Motphys/MotrixLab 的 MotrixArena-S1 分支。本周使用比赛分支及其配套环境，依赖按该分支的 README 和锁定文件准备。"
+              }
+            }
+          },
+          "align": "",
+          "folded": false
+        }
+      },
+      "TUxZdNe8QovGE3xDT83cE8KSn8g": {
+        "id": "TUxZdNe8QovGE3xDT83cE8KSn8g",
+        "version": 3,
+        "data": {
+          "type": "text",
+          "parent_id": "EGTrdjXCIofKirxBUnKcfxVlnkh",
+          "comments": [],
+          "revisions": [],
+          "locked": false,
+          "hidden": false,
+          "author": "7524246886203899906",
+          "children": [],
+          "text": {
+            "apool": {
+              "nextNum": 0,
+              "numToAttrib": {}
+            },
+            "initialAttributedTexts": {
+              "attribs": {
+                "0": ""
+              },
+              "text": {
+                "0": ""
+              }
+            }
+          },
+          "align": "",
+          "folded": false
+        }
+      },
+      "UC2odquDiorGSBxYMn7cgjFlnNg": {
+        "id": "UC2odquDiorGSBxYMn7cgjFlnNg",
+        "version": 1,
+        "data": {
+          "type": "text",
+          "parent_id": "EGTrdjXCIofKirxBUnKcfxVlnkh",
+          "comments": [],
+          "revisions": [],
+          "locked": false,
+          "hidden": false,
+          "author": "7524246886203899906",
+          "children": [],
+          "text": {
+            "apool": {
+              "nextNum": 0,
+              "numToAttrib": {}
+            },
+            "initialAttributedTexts": {
+              "attribs": {
+                "0": ""
+              },
+              "text": {
+                "0": ""
+              }
+            }
+          },
+          "align": "",
+          "folded": false
+        }
+      },
+      "UTgsdLUFkoJc7oxYEeBcvw0snqg": {
+        "id": "UTgsdLUFkoJc7oxYEeBcvw0snqg",
+        "version": 2,
+        "data": {
+          "type": "heading2",
+          "parent_id": "EGTrdjXCIofKirxBUnKcfxVlnkh",
+          "comments": [],
+          "revisions": [],
+          "locked": false,
+          "hidden": false,
+          "author": "7524246886203899906",
+          "children": [],
+          "text": {
+            "apool": {
+              "nextNum": 1,
+              "numToAttrib": {
+                "0": [
+                  "author",
+                  "7524246886203899906"
+                ]
+              }
+            },
+            "initialAttributedTexts": {
+              "attribs": {
+                "0": "*0+u"
+              },
+              "text": {
+                "0": "一、基础实操：自己训练机器人走到 2026 平台（80 分）"
+              }
+            }
+          },
+          "align": "",
+          "folded": false
+        }
+      },
+      "VeEbdrWk7oImW2xDmWfc8WytnRe": {
+        "id": "VeEbdrWk7oImW2xDmWfc8WytnRe",
+        "version": 1,
+        "data": {
+          "type": "text",
+          "parent_id": "EGTrdjXCIofKirxBUnKcfxVlnkh",
+          "comments": [],
+          "revisions": [],
+          "locked": false,
+          "hidden": false,
+          "author": "7524246886203899906",
+          "children": [],
+          "text": {
+            "apool": {
+              "nextNum": 0,
+              "numToAttrib": {}
+            },
+            "initialAttributedTexts": {
+              "attribs": {
+                "0": ""
+              },
+              "text": {
+                "0": ""
+              }
+            }
+          },
+          "align": "",
+          "folded": false
+        }
+      },
+      "WBGJdymAoo6PLLx1w2UcES0Nn9c": {
+        "id": "WBGJdymAoo6PLLx1w2UcES0Nn9c",
+        "version": 1,
+        "data": {
+          "type": "text",
+          "parent_id": "EGTrdjXCIofKirxBUnKcfxVlnkh",
+          "comments": [],
+          "revisions": [],
+          "locked": false,
+          "hidden": false,
+          "author": "7524246886203899906",
+          "children": [],
+          "text": {
+            "apool": {
+              "nextNum": 0,
+              "numToAttrib": {}
+            },
+            "initialAttributedTexts": {
+              "attribs": {
+                "0": ""
+              },
+              "text": {
+                "0": ""
+              }
+            }
+          },
+          "align": "",
+          "folded": false
+        }
+      },
+      "WRWpdur43o14GoxXFsCc0cTjnKd": {
+        "id": "WRWpdur43o14GoxXFsCc0cTjnKd",
+        "version": 1,
+        "data": {
+          "type": "text",
+          "parent_id": "EGTrdjXCIofKirxBUnKcfxVlnkh",
+          "comments": [],
+          "revisions": [],
+          "locked": false,
+          "hidden": false,
+          "author": "7687539206989548527",
+          "children": [],
+          "text": {
+            "apool": {
+              "nextNum": 0,
+              "numToAttrib": {}
+            },
+            "initialAttributedTexts": {
+              "attribs": {
+                "0": ""
+              },
+              "text": {
+                "0": ""
+              }
+            }
+          },
+          "align": "",
+          "folded": false
+        }
+      },
+      "WqK1dlywYoavX3xlJYRcwbgrnHg": {
+        "id": "WqK1dlywYoavX3xlJYRcwbgrnHg",
+        "version": 3,
+        "data": {
+          "type": "ordered",
+          "parent_id": "EGTrdjXCIofKirxBUnKcfxVlnkh",
+          "comments": [],
+          "revisions": [],
+          "locked": false,
+          "hidden": false,
+          "author": "7524246886203899906",
+          "children": [
+            "RUY9dKCKFodBVsxB00JcdoRmn8b"
+          ],
+          "text": {
+            "apool": {
+              "nextNum": 1,
+              "numToAttrib": {
+                "0": [
+                  "author",
+                  "7524246886203899906"
+                ]
+              }
+            },
+            "initialAttributedTexts": {
+              "attribs": {
+                "0": "*0+19"
+              },
+              "text": {
+                "0": "得分或收集状态记录，并用 2～3 句话说明：在哪里得分、怎样确认到达、怎样切换下一个目标。"
+              }
+            }
+          },
+          "align": "",
+          "folded": false,
+          "seq": "auto"
+        }
+      },
+      "XWCrdLqPEoEc3BxFwENccS2znUg": {
+        "id": "XWCrdLqPEoEc3BxFwENccS2znUg",
+        "version": 3,
+        "data": {
+          "type": "bullet",
+          "parent_id": "EGTrdjXCIofKirxBUnKcfxVlnkh",
+          "comments": [],
+          "revisions": [],
+          "locked": false,
+          "hidden": false,
+          "author": "7524246886203899906",
+          "children": [],
+          "text": {
+            "apool": {
+              "nextNum": 1,
+              "numToAttrib": {
+                "0": [
+                  "author",
+                  "7524246886203899906"
+                ]
+              }
+            },
+            "initialAttributedTexts": {
+              "attribs": {
+                "0": "*0+g"
+              },
+              "text": {
+                "0": "连续回放视频：［粘贴视频或链接]"
+              }
+            }
+          },
+          "align": "",
+          "folded": false
+        }
+      },
+      "Xfd4dDcLUo2uHZxgWt2cHHtMnOh": {
+        "id": "Xfd4dDcLUo2uHZxgWt2cHHtMnOh",
+        "version": 1,
+        "data": {
+          "type": "text",
+          "parent_id": "EGTrdjXCIofKirxBUnKcfxVlnkh",
+          "comments": [],
+          "revisions": [],
+          "locked": false,
+          "hidden": false,
+          "author": "7524246886203899906",
+          "children": [],
+          "text": {
+            "apool": {
+              "nextNum": 1,
+              "numToAttrib": {
+                "0": [
+                  "author",
+                  "7524246886203899906"
+                ]
+              }
+            },
+            "initialAttributedTexts": {
+              "attribs": {
+                "0": "*0+7"
+              },
+              "text": {
+                "0": "提交以下内容："
+              }
+            }
+          },
+          "align": "",
+          "folded": false
+        }
+      },
+      "YCbsdj8EdoLr9yxMdbFc4topnXg": {
+        "id": "YCbsdj8EdoLr9yxMdbFc4topnXg",
+        "version": 1,
+        "data": {
+          "type": "text",
+          "parent_id": "EGTrdjXCIofKirxBUnKcfxVlnkh",
+          "comments": [],
+          "revisions": [],
+          "locked": false,
+          "hidden": false,
+          "author": "7524246886203899906",
+          "children": [],
+          "text": {
+            "apool": {
+              "nextNum": 2,
+              "numToAttrib": {
+                "0": [
+                  "author",
+                  "7524246886203899906"
+                ],
+                "1": [
+                  "bold",
+                  "true"
+                ]
+              }
+            },
+            "initialAttributedTexts": {
+              "attribs": {
+                "0": "*0*1+9*0+29"
+              },
+              "text": {
+                "0": "第一赛段内容说明： 机器人从 START 出发，经过带笑脸的坑洼区域和带 GO 标识的斜坡得分区域，最后到达 2026 平台。除了到达终点，还可以在途中进入指定趣味得分区获取分数。"
+              }
+            }
+          },
+          "align": "",
+          "folded": false
+        }
+      },
+      "YVlndLdaxoBiQmxtVtHcLDwcnuc": {
+        "id": "YVlndLdaxoBiQmxtVtHcLDwcnuc",
+        "version": 3,
+        "data": {
+          "type": "bullet",
+          "parent_id": "EGTrdjXCIofKirxBUnKcfxVlnkh",
+          "comments": [],
+          "revisions": [],
+          "locked": false,
+          "hidden": false,
+          "author": "7524246886203899906",
+          "children": [],
+          "text": {
+            "apool": {
+              "nextNum": 1,
+              "numToAttrib": {
+                "0": [
+                  "author",
+                  "7524246886203899906"
+                ]
+              }
+            },
+            "initialAttributedTexts": {
+              "attribs": {
+                "0": "*0+b"
+              },
+              "text": {
+                "0": "我的回放命令：［填写］"
+              }
+            }
+          },
+          "align": "",
+          "folded": false
+        }
+      },
+      "YrnadliesoYLQexIuw1cMqGSnJe": {
+        "id": "YrnadliesoYLQexIuw1cMqGSnJe",
+        "version": 1,
+        "data": {
+          "type": "text",
+          "parent_id": "EGTrdjXCIofKirxBUnKcfxVlnkh",
+          "comments": [],
+          "revisions": [],
+          "locked": false,
+          "hidden": false,
+          "author": "7524246886203899906",
+          "children": [],
+          "text": {
+            "apool": {
+              "nextNum": 0,
+              "numToAttrib": {}
+            },
+            "initialAttributedTexts": {
+              "attribs": {
+                "0": ""
+              },
+              "text": {
+                "0": ""
+              }
+            }
+          },
+          "align": "",
+          "folded": false
+        }
+      },
+      "Zguod0nOPoXk68xniKychNfJneh": {
+        "id": "Zguod0nOPoXk68xniKychNfJneh",
+        "version": 1,
+        "data": {
+          "type": "text",
+          "parent_id": "EGTrdjXCIofKirxBUnKcfxVlnkh",
+          "comments": [],
+          "revisions": [],
+          "locked": false,
+          "hidden": false,
+          "author": "7524246886203899906",
+          "children": [],
+          "text": {
+            "apool": {
+              "nextNum": 0,
+              "numToAttrib": {}
+            },
+            "initialAttributedTexts": {
+              "attribs": {
+                "0": ""
+              },
+              "text": {
+                "0": ""
+              }
+            }
+          },
+          "align": "",
+          "folded": false
+        }
+      },
+      "ZxewdxBUZoiKiwxnJVqcZR4Cn0b": {
+        "id": "ZxewdxBUZoiKiwxnJVqcZR4Cn0b",
+        "version": 1,
+        "data": {
+          "type": "text",
+          "parent_id": "EGTrdjXCIofKirxBUnKcfxVlnkh",
+          "comments": [],
+          "revisions": [],
+          "locked": false,
+          "hidden": false,
+          "author": "7524246886203899906",
+          "children": [],
+          "text": {
+            "apool": {
+              "nextNum": 0,
+              "numToAttrib": {}
+            },
+            "initialAttributedTexts": {
+              "attribs": {
+                "0": ""
+              },
+              "text": {
+                "0": ""
+              }
+            }
+          },
+          "align": "",
+          "folded": false
+        }
+      }
+    },
+    "block_sequence": [
+      "EGTrdjXCIofKirxBUnKcfxVlnkh",
+      "OnDXdgYy5ohmLkxR0fFcU5WSn7e",
+      "EbzddseeJojshfxivtUcAn0VnQf",
+      "EZuHdZbqyopx97xOqTaczUrTnQb",
+      "O8NodGqXeorX3lxjXFHcctWbnHg",
+      "NmRmdFiJZo2xe0xoll1cI3SOnpc",
+      "EoAJdkHaPoF0IGxaY2Zc7a1Tnid",
+      "OdHVdMvyvoGERdxRm0zcxzecnEr",
+      "IPxUd4O74ottnzxowoScuyr0njg",
+      "DfMGdhCuYodSutxrro7cqMROnhc",
+      "Pf0sd7zhNod6BnxWJwsclfaqnvf",
+      "FmtqdUU7xoJ3mlxCHolcSyfmn8c",
+      "D4nTdcQOOoBBRZx2JwtcAw72nyf",
+      "GU9bd8Qo1oqDuGxBNuEcJ0HZnFh",
+      "NU2YdvgmFoNsDOx7elYccwjLnwc",
+      "IDDgdYHsjoPQjhxej5ZcP9GXnZb",
+      "TUladBxM4oeRssxebhScywXLn7n",
+      "Pbqfd4ilJoYlCPxFFiYcxxpVnPM",
+      "Bf9jdEPZLoGBTnxnQ5JcULZYnRd",
+      "Zguod0nOPoXk68xniKychNfJneh",
+      "DEBLdVjiToBV2sxlAIKcTccHnfe",
+      "FCAqdnTBaodVAixHSiYcIxBUnRh",
+      "UTgsdLUFkoJc7oxYEeBcvw0snqg",
+      "WBGJdymAoo6PLLx1w2UcES0Nn9c",
+      "PJ1PdpQuioe3TuxEl9KcDTwenad",
+      "ZxewdxBUZoiKiwxnJVqcZR4Cn0b",
+      "B1tqdyz5SoL7FDxDb5nc1nAcnZe",
+      "ND28d0ZLqodyODxRJ3DcfeOsnnh",
+      "PyvMdo6KToZ2mhxodVacfZqknFb",
+      "C44cdep31o7VUVxg0W5ckS7pnwc",
+      "PPpvdTyfmoGkcIxLFwgcA48Wn3f",
+      "RvIFdXJ7woiY3QxbZpccAG49ntx",
+      "Hz3RdnExooBZWkxDNXycmuuZnEq",
+      "VeEbdrWk7oImW2xDmWfc8WytnRe",
+      "GGk6dTuH3oVPasxZOYJcpPBPnph",
+      "YrnadliesoYLQexIuw1cMqGSnJe",
+      "PvuFdm3cioVNpLxTRmbc8XC0nqc",
+      "Q1jJdmhM3orFJLxNW2BcwLhgnab",
+      "YCbsdj8EdoLr9yxMdbFc4topnXg",
+      "OzsAdebZto60jBxp32uc8GLInq0",
+      "EKjod2EvIoYHIyxTIklccQNsniw",
+      "Dbfadrpb8on3qSx0kK5cS16jnCg",
+      "LZ9ndxuDgohwckxhf9tcRpjpnvb",
+      "Xfd4dDcLUo2uHZxgWt2cHHtMnOh",
+      "CyaUdKjEroSbRexoMrVcZOIknmc",
+      "QKRJdP5t5ot8pZxy6hLcxJn1nJg",
+      "WqK1dlywYoavX3xlJYRcwbgrnHg",
+      "RUY9dKCKFodBVsxB00JcdoRmn8b",
+      "UC2odquDiorGSBxYMn7cgjFlnNg",
+      "BI7Kd92dnoDCzjxGASocd3OanMf",
+      "KKcOdpC6Ko04LzxTJDncB0kenle",
+      "F4ZudLs5RoY9NyxLW9DcXPEpnPd",
+      "QjyDdT4MioEmD8xT3qYc91Brn9g",
+      "C8LCdiX3ioqYJfxs2DOc1Lmyn6c",
+      "LqCrdiCmLoUt3BxixAtc5jnKnVf",
+      "TUxZdNe8QovGE3xDT83cE8KSn8g",
+      "AHNxduqxhoonTYxhuZPcSrprnTb",
+      "OJ0EdHo3CoOYmIx6SPGc0L6nnVf",
+      "DI6ld6fyToZLLfxX7U6cLZ7anVg",
+      "Dlb7dupGBozWaKxiaUwclFAhn8L",
+      "EVfjd8PWpoabtix9webcJSdQnL0",
+      "YVlndLdaxoBiQmxtVtHcLDwcnuc",
+      "G5HQdBHovoQtzoxVg7FcpwODn07",
+      "LIGVdG3jxoNenKxIBROceHxPnFh",
+      "PIuZdMklzodO7oxujy5ceVILnpg",
+      "FGYVd85MFoUlkyxDwgIceYK4nMe",
+      "QfvZdqbSpoDfDVxfo6gcL1FBnZe",
+      "CXmvdnWc3oRllExB9NXc5bPmnJd",
+      "GhqSdsGM0om12Oxmtqzcp6JKnMd",
+      "XWCrdLqPEoEc3BxFwENccS2znUg",
+      "S1IDdUo1kofOwgxfQyfcDvkXnFf",
+      "WRWpdur43o14GoxXFsCc0cTjnKd"
+    ],
+    "concurrent": true,
+    "cursor": "wp9Cwo7Dm8KPwoZww54fw6PCrsOMwrEhwrDDv2DDszgYaQDDpE7DrsKzw40VAXdRRE8Gw7FDwpvCuCIHwpbCssK7w7HDo2owwpDCsynCv8KBSwR0McKAe8KcwpvDqUPCu8KSKQQRXFEFw40UwrXClDDCqDTDlsOsJHV7fCrCkcK6w5DDikUad8K-wpglw6oz",
+    "editor_map": {
+      "7524246886203899906": {
+        "uid": "7524246886203899906",
+        "name": "用户3055",
+        "avatar_url": "https://s3-imfile.feishucdn.com/static-resource/v1/09c2f0c1-c364-4575-b826-3588a51b2e9e~?image_size=72x72&cut_type=default-face&quality=&format=jpeg&sticker_format=.webp",
+        "en_name": "user 3055",
+        "resigned": false,
+        "display_name": {
+          "value": "用户3055",
+          "i18n_value": {
+            "en_us": "user 3055",
+            "ja_jp": "ユーザー 3055",
+            "zh_cn": "用户3055"
+          }
+        },
+        "department_name": {
+          "value": "",
+          "i18n_value": {}
+        },
+        "user_type": 1,
+        "i18n_value": {
+          "en_us": "user 3055",
+          "ja_jp": "ユーザー 3055",
+          "zh_cn": "用户3055"
+        }
+      },
+      "7610710592545901771": {
+        "uid": "7610710592545901771",
+        "name": "用户5181",
+        "avatar_url": "https://s3-imfile.feishucdn.com/static-resource/v1/704482df-384d-48fa-8cf7-79433efc79bf~?image_size=72x72&cut_type=default-face&quality=&format=jpeg&sticker_format=.webp",
+        "en_name": "user 5181",
+        "resigned": false,
+        "display_name": {
+          "value": "用户5181",
+          "i18n_value": {
+            "en_us": "user 5181",
+            "ja_jp": "ユーザー 5181",
+            "zh_cn": "用户5181"
+          }
+        },
+        "department_name": {
+          "value": "",
+          "i18n_value": {}
+        },
+        "user_type": 1,
+        "i18n_value": {
+          "en_us": "user 5181",
+          "ja_jp": "ユーザー 5181",
+          "zh_cn": "用户5181"
+        }
+      },
+      "7687539206989548527": {
+        "uid": "7687539206989548527",
+        "name": "用户1489",
+        "avatar_url": "https://s3-imfile.feishucdn.com/static-resource/v1/704482df-384d-48fa-8cf7-79433efc79bf~?image_size=72x72&cut_type=default-face&quality=&format=jpeg&sticker_format=.webp",
+        "en_name": "user 1489",
+        "resigned": false,
+        "display_name": {
+          "value": "用户1489",
+          "i18n_value": {
+            "en_us": "user 1489",
+            "ja_jp": "ユーザー 1489",
+            "zh_cn": "用户1489"
+          }
+        },
+        "department_name": {
+          "value": "",
+          "i18n_value": {}
+        },
+        "user_type": 1,
+        "i18n_value": {
+          "en_us": "user 1489",
+          "ja_jp": "ユーザー 1489",
+          "zh_cn": "用户1489"
+        }
+      }
+    },
+    "external_mention_url": null,
+    "has_more": false,
+    "id": "EGTrdjXCIofKirxBUnKcfxVlnkh",
+    "mention_page_title": {},
+    "meta_map": {
+      "EGTrdjXCIofKirxBUnKcfxVlnkh": {
+        "create_time": "2026-10-17T21:01:11.615+08:00",
+        "creator_id": "7687539206989548527",
+        "edit_time": "2026-11-03T22:54:05.511+08:00",
+        "editor_id": "7524246886203899906",
+        "note_id": "0",
+        "owner_id": "7610710592545901771",
+        "page_id": "EGTrdjXCIofKirxBUnKcfxVlnkh",
+        "product_mark": 0,
+        "source": 17,
+        "status": 0,
+        "sub_type": 100,
+        "tenant_id": "7610644924803108061",
+        "title": "(第八周)强化学习与仿真软件第五期实训营作业",
+        "update_time": "2026-11-03T22:57:06.34+08:00"
+      }
+    },
+    "next_cursors": [],
+    "preloadedImages": null,
+    "skip_blocks": [],
+    "structure_version": 51,
+    "synced_block_url": {},
+    "type": "CLIENT_VARS",
+    "user_map": null
+  },
+  "code": 0,
+  "message": "success",
+  "mode": 7
+}

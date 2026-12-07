@@ -1,0 +1,10 @@
+# Run from week8/; dependencies and assets are prepared as documented in README.
+source code/env.sh
+# Pilot run (selected checkpoint: update 100)
+source/.venv/bin/python -u code/train.py --num-envs 256 --updates 1200 --seed 42
+# Terrain curriculum (selected checkpoint: another 200 updates)
+source/.venv/bin/python -u code/train.py --num-envs 256 --updates 1200 --seed 42 --resume runs/vbot-week8-arena/26-12-07_11-12-41-309857_PPO/checkpoints/agent_2400.pt --training-lod --curriculum-start 2400
+# Added forward_progress reward, then resumed (selected checkpoint: another 200 updates)
+source/.venv/bin/python -u code/train.py --num-envs 256 --updates 1400 --seed 42 --resume runs/vbot-week8-arena/26-12-07_11-16-56-818642_PPO/checkpoints/agent_4800.pt --training-lod --curriculum-start -4800
+# Continuous final replay on original official terrain, no resets
+source/.venv/bin/python -u code/evaluate.py --checkpoint models/vbot_week8.pt --mode score --seconds 35 --video --output evidence/final_replay

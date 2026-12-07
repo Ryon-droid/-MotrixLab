@@ -1,0 +1,113 @@
+Motphys profiler initialized: disabled
+[33;20m[skrl:WARNING] Using `from skrl.envs.torch import ...` is deprecated and will be removed in future versions.[0m
+[33;20m[skrl:WARNING]  - Import loaders using `from skrl.envs.loaders.torch import ...`[0m
+[33;20m[skrl:WARNING]  - Import wrappers using `from skrl.envs.wrappers.torch import ...`[0m
+{"t": 0.02, "position": [-0.15052399039268494, -2.648759365081787, 0.31868717074394226], "target": 0, "contacts": 0, "on_platform": false}
+{"t": 5.0200000000000005, "position": [-0.19920077919960022, -0.565540611743927, 0.35077962279319763], "target": 0, "contacts": 2, "on_platform": false}
+{"t": 10.02, "position": [-0.5382629632949829, 0.5558355450630188, 0.30016881227493286], "target": 1, "contacts": 3, "on_platform": false}
+{"t": 15.02, "position": [-0.2261018455028534, 0.8282833695411682, 0.25200650095939636], "target": 1, "contacts": 3, "on_platform": false}
+{"t": 20.02, "position": [0.3053794503211975, 2.266803741455078, 0.33174562454223633], "target": 1, "contacts": 2, "on_platform": false}
+{"t": 25.02, "position": [-0.16096553206443787, 5.14023494720459, 1.0960917472839355], "target": 2, "contacts": 2, "on_platform": false}
+{"t": 30.02, "position": [-0.029086163267493248, 7.556894302368164, 1.5505820512771606], "target": 2, "contacts": 4, "on_platform": true}
+{
+  "checkpoint": "/home/ubuntu/Desktop/-MotrixLab/week8/models/vbot_week8.pt",
+  "checkpoint_sha256": "a7a9b256cb1e8e029601b70840c7939371d2e1808d185af7cc4bbbb998a071e2",
+  "mode": "score",
+  "cfg": {
+    "model_file": "/home/ubuntu/Desktop/-MotrixLab/week8/assets/vbot_official/vbot/xmls/scene_week8_replay.xml",
+    "sim_dt": 0.01,
+    "max_episode_seconds": 36.0,
+    "ctrl_dt": 0.02,
+    "render_spacing": 12.0,
+    "training": false,
+    "max_speed": 0.5,
+    "action_scale": 0.5,
+    "kp": 40.0,
+    "kd": 1.5,
+    "solver_iterations": 20,
+    "solver_tolerance": 1e-05,
+    "replay_x": -0.15,
+    "replay_y": -2.65,
+    "replay_yaw_offset": 0.13962634015954636
+  },
+  "route": [
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      4.300000190734863
+    ],
+    [
+      0.0,
+      7.75
+    ]
+  ],
+  "seed": 101,
+  "motrixsim": "0.5.0b2",
+  "torch": "2.7.0+cu128",
+  "initial_position": [
+    -0.15000000596046448,
+    -2.6500000953674316,
+    0.3199999928474426
+  ],
+  "final_position": [
+    -0.03072657622396946,
+    7.554983615875244,
+    1.555172085762024
+  ],
+  "simulated_seconds": 30.080000000000002,
+  "platform_reached": true,
+  "failure": false,
+  "scoring_regions_entered": 2,
+  "events": [
+    {
+      "time": 7.78,
+      "event": "scoring_region_entered",
+      "region": "central_smile",
+      "position": [
+        -0.3176993131637573,
+        -0.1433286815881729,
+        0.2762978672981262
+      ],
+      "confirmed_contacts": 2,
+      "formal_competition_score": null
+    },
+    {
+      "time": 22.92,
+      "event": "scoring_region_entered",
+      "region": "central_GO",
+      "position": [
+        0.03571552038192749,
+        3.9559507369995117,
+        0.7882698178291321
+      ],
+      "confirmed_contacts": 4,
+      "formal_competition_score": null
+    },
+    {
+      "time": 30.080000000000002,
+      "event": "platform_arrival_confirmed",
+      "position": [
+        -0.03072657622396946,
+        7.554983615875244,
+        1.555172085762024
+      ],
+      "consecutive_support_seconds": 1.0
+    }
+  ],
+  "video_frames": 0,
+  "strict_standing": {
+    "reached_3s": false,
+    "confirmed_time": null,
+    "longest_seconds": 0.0,
+    "criteria": {
+      "minimum_contacts": 3,
+      "max_linear_speed_mps": 0.1,
+      "max_angular_speed_radps": 0.2,
+      "hold_seconds": 3.0
+    }
+  },
+  "note": "Entry records are for the homework simplification, not formal competition scores. Replay has no resets or pose corrections."
+}

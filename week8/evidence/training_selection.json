@@ -1,0 +1,40 @@
+{
+  "initialization": "random weights; no course or earlier-week weights used",
+  "stages": [
+    {
+      "label": "pilot",
+      "run": "26-12-07_11-12-41-309857_PPO",
+      "selected_batched_steps": 2400,
+      "num_envs": 256,
+      "ppo_updates": 100,
+      "environment_steps": 614400,
+      "checkpoint": "runs/vbot-week8-arena/26-12-07_11-12-41-309857_PPO/checkpoints/agent_2400.pt",
+      "sha256": "c807feaff9d7ad461e128a25b3df43368fd8942ef9ac724d8a96cb9d36fa7b2b"
+    },
+    {
+      "label": "curriculum",
+      "run": "26-12-07_11-16-56-818642_PPO",
+      "selected_batched_steps": 4800,
+      "num_envs": 256,
+      "ppo_updates": 200,
+      "environment_steps": 1228800,
+      "checkpoint": "runs/vbot-week8-arena/26-12-07_11-16-56-818642_PPO/checkpoints/agent_4800.pt",
+      "sha256": "735a0c40955d93028b654fa45511d562fc7ef2ff47a93eca1ebd01c70b44a8ca"
+    },
+    {
+      "label": "forward_progress",
+      "run": "26-12-07_11-22-40-926193_PPO",
+      "selected_batched_steps": 4800,
+      "num_envs": 256,
+      "ppo_updates": 200,
+      "environment_steps": 1228800,
+      "checkpoint": "runs/vbot-week8-arena/26-12-07_11-22-40-926193_PPO/checkpoints/agent_4800.pt",
+      "sha256": "a7a9b256cb1e8e029601b70840c7939371d2e1808d185af7cc4bbbb998a071e2"
+    }
+  ],
+  "total_selected_ppo_updates": 500,
+  "total_selected_environment_steps": 3072000,
+  "stop_reason": "Training processes were stopped after saving usable checkpoints; final candidate passed the original-course replay. The configured maximum budgets were not all exhausted.",
+  "selected_checkpoint": "runs/vbot-week8-arena/26-12-07_11-22-40-926193_PPO/checkpoints/agent_4800.pt",
+  "selected_checkpoint_sha256": "a7a9b256cb1e8e029601b70840c7939371d2e1808d185af7cc4bbbb998a071e2"
+}

@@ -1,0 +1,62 @@
+[
+  {
+    "stage": "pilot",
+    "tag": "metrics / forward_velocity (mean)",
+    "global_update": 100,
+    "value": 0.03051367774605751
+  },
+  {
+    "stage": "pilot",
+    "tag": "Loss / Value loss",
+    "global_update": 100,
+    "value": 0.30495038628578186
+  },
+  {
+    "stage": "curriculum",
+    "tag": "metrics / forward_velocity (mean)",
+    "global_update": 200,
+    "value": 0.01644970290362835
+  },
+  {
+    "stage": "curriculum",
+    "tag": "metrics / forward_velocity (mean)",
+    "global_update": 300,
+    "value": 0.013744859956204891
+  },
+  {
+    "stage": "curriculum",
+    "tag": "Loss / Value loss",
+    "global_update": 200,
+    "value": 0.03645404428243637
+  },
+  {
+    "stage": "curriculum",
+    "tag": "Loss / Value loss",
+    "global_update": 300,
+    "value": 0.02127094753086567
+  },
+  {
+    "stage": "forward_progress",
+    "tag": "metrics / forward_velocity (mean)",
+    "global_update": 400,
+    "value": 0.1863330453634262
+  },
+  {
+    "stage": "forward_progress",
+    "tag": "metrics / forward_velocity (mean)",
+    "global_update": 500,
+    "value": 0.4039441645145416
+  },
+  {
+    "stage": "forward_progress",
+    "tag": "Loss / Value loss",
+    "global_update": 400,
+    "value": 0.10370253771543503
+  },
+  {
+    "stage": "forward_progress",
+    "tag": "Loss / Value loss",
+    "global_update": 500,
+    "value": 0.09028582274913788
+  }
+]

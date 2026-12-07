@@ -1,0 +1,12 @@
+{
+  "repository": "https://github.com/Motphys/MotrixLab",
+  "branch": "MotrixArena-S1",
+  "commit": "51f5189aef359247e09d559967a5e96083bcb4f0",
+  "source_sha256": "a007c06a34d80a2f2addcc8a3742e086d67f6e117dd7bb3dec9cbd11a0066d2f",
+  "starter_kit_url": "https://dist.bj.bcebos.com/motphys-arena/starter_kit.zip",
+  "starter_kit_sha256": "3b86fe5af8b76fa127ffd59dda38bdde53d455349e315bc3e93e080cd3085335",
+  "vbot_origin": "starter_kit.zip → navigation2.zip → navigation/vbot_0218/navigation_vbot.zip",
+  "arena_scene": "vbot/xmls/scene_section011.xml",
+  "local_scene_overlay": "scene_week8.xml names previously unnamed ground geoms; physical properties are unchanged",
+  "note": "Official example reward is a zero placeholder; local task code implements training rewards. Bundled example checkpoints are not used as our own training results."
+}

@@ -1,0 +1,61 @@
+Motphys profiler initialized: disabled
+[33;20m[skrl:WARNING] Using `from skrl.envs.torch import ...` is deprecated and will be removed in future versions.[0m
+[33;20m[skrl:WARNING]  - Import loaders using `from skrl.envs.loaders.torch import ...`[0m
+[33;20m[skrl:WARNING]  - Import wrappers using `from skrl.envs.wrappers.torch import ...`[0m
+{"t": 0.02, "position": [0.00018075523257721215, -2.499981164932251, 0.31871435046195984], "target": 0, "contacts": 0, "on_platform": false}
+{"t": 5.0200000000000005, "position": [-0.01571430079638958, -2.418832540512085, 0.24708013236522675], "target": 0, "contacts": 4, "on_platform": false}
+{"t": 10.02, "position": [-0.015868421643972397, -2.4181201457977295, 0.24670520424842834], "target": 0, "contacts": 4, "on_platform": false}
+{"t": 15.02, "position": [-0.015697864815592766, -2.4176266193389893, 0.24633650481700897], "target": 0, "contacts": 4, "on_platform": false}
+{"t": 20.02, "position": [-0.015493004582822323, -2.417221784591675, 0.24596144258975983], "target": 0, "contacts": 4, "on_platform": false}
+{
+  "checkpoint": "/home/ubuntu/Desktop/-MotrixLab/week8/runs/vbot-week8-arena/26-12-07_11-12-41-309857_PPO/checkpoints/agent_2400.pt",
+  "checkpoint_sha256": "c807feaff9d7ad461e128a25b3df43368fd8942ef9ac724d8a96cb9d36fa7b2b",
+  "mode": "score",
+  "cfg": {
+    "model_file": "/home/ubuntu/Desktop/-MotrixLab/week8/assets/vbot_official/vbot/xmls/scene_week8_replay.xml",
+    "sim_dt": 0.01,
+    "max_episode_seconds": 26.0,
+    "ctrl_dt": 0.02,
+    "render_spacing": 12.0,
+    "training": false,
+    "max_speed": 0.6,
+    "action_scale": 0.5,
+    "kp": 40.0,
+    "kd": 1.5,
+    "solver_iterations": 20,
+    "solver_tolerance": 1e-05
+  },
+  "route": [
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      4.300000190734863
+    ],
+    [
+      0.0,
+      7.75
+    ]
+  ],
+  "motrixsim": "0.5.0b2",
+  "torch": "2.7.0+cu128",
+  "initial_position": [
+    0.0,
+    -2.5,
+    0.3199999928474426
+  ],
+  "final_position": [
+    -0.01528069470077753,
+    -2.416865587234497,
+    0.2455809861421585
+  ],
+  "simulated_seconds": 25.0,
+  "platform_reached": false,
+  "failure": false,
+  "scoring_regions_entered": 0,
+  "events": [],
+  "video_frames": 0,
+  "note": "Entry records are for the homework simplification, not formal competition scores. Replay has no resets or pose corrections."
+}

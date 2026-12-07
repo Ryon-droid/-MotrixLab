@@ -1,0 +1,648 @@
+{
+  "data": {
+    "block_map": {
+      "BcIld3M9eophcNxkxdpcotWbnbe": {
+        "id": "BcIld3M9eophcNxkxdpcotWbnbe",
+        "version": 6,
+        "data": {
+          "type": "heading1",
+          "parent_id": "Q9dYdWbLMoNX8Ox5prZcd4NPnxd",
+          "comments": [],
+          "revisions": [],
+          "locked": false,
+          "hidden": false,
+          "author": "7610710592545901771",
+          "children": [],
+          "text": {
+            "apool": {
+              "nextNum": 1,
+              "numToAttrib": {
+                "0": [
+                  "author",
+                  "7610710592545901771"
+                ]
+              }
+            },
+            "initialAttributedTexts": {
+              "attribs": {
+                "0": "*0+3"
+              },
+              "text": {
+                "0": "先导课"
+              }
+            }
+          },
+          "align": "",
+          "folded": false
+        }
+      },
+      "DUIodZ3i6oFr8YxFHsXc7rd8ndg": {
+        "id": "DUIodZ3i6oFr8YxFHsXc7rd8ndg",
+        "version": 2,
+        "data": {
+          "type": "view",
+          "parent_id": "Q9dYdWbLMoNX8Ox5prZcd4NPnxd",
+          "comments": [],
+          "revisions": [],
+          "locked": false,
+          "hidden": false,
+          "author": "7610710592545901771",
+          "children": [
+            "YNnmdYSpcoV77xxHT5PcK22vnCe"
+          ],
+          "view_type": "Card"
+        }
+      },
+      "Eu8bdyhyeojumFxJ6MacIbAWnXe": {
+        "id": "Eu8bdyhyeojumFxJ6MacIbAWnXe",
+        "version": 2,
+        "data": {
+          "type": "file",
+          "parent_id": "UsecdNRHhoXGsNxCdzBcb5iNnzb",
+          "comments": [],
+          "revisions": [],
+          "locked": false,
+          "hidden": false,
+          "author": "7610710592545901771",
+          "align": "",
+          "file": {
+            "token": "RfarbYtZuoBX4Cx3cnActIm6n3c",
+            "mimeType": "video/mp4",
+            "size": 622369703,
+            "name": "MotrixArena-S1训练过程复现(第一赛段).mp4",
+            "width": 0,
+            "height": 0,
+            "originWidth": 0,
+            "originHeight": 0
+          }
+        }
+      },
+      "FpBxdGR8BoAdt1xQEXCcWySfnWg": {
+        "id": "FpBxdGR8BoAdt1xQEXCcWySfnWg",
+        "version": 3,
+        "data": {
+          "type": "heading2",
+          "parent_id": "Q9dYdWbLMoNX8Ox5prZcd4NPnxd",
+          "comments": [],
+          "revisions": [],
+          "locked": false,
+          "hidden": false,
+          "author": "7610710592545901771",
+          "children": [],
+          "text": {
+            "apool": {
+              "nextNum": 1,
+              "numToAttrib": {
+                "0": [
+                  "author",
+                  "7610710592545901771"
+                ]
+              }
+            },
+            "initialAttributedTexts": {
+              "attribs": {
+                "0": "*0+2"
+              },
+              "text": {
+                "0": "代码"
+              }
+            }
+          },
+          "align": "",
+          "folded": false
+        }
+      },
+      "FpC2djbx7o18N8xiEJWc6Nisnsb": {
+        "id": "FpC2djbx7o18N8xiEJWc6Nisnsb",
+        "version": 2,
+        "data": {
+          "type": "text",
+          "parent_id": "Q9dYdWbLMoNX8Ox5prZcd4NPnxd",
+          "comments": [],
+          "revisions": [],
+          "locked": false,
+          "hidden": false,
+          "author": "7610710592545901771",
+          "children": [],
+          "text": {
+            "apool": {
+              "nextNum": 3,
+              "numToAttrib": {
+                "0": [
+                  "author",
+                  "7610710592545901771"
+                ],
+                "1": [
+                  "inline-component",
+                  "{\"id\":\"35b01b6c-c17c-4986-9412-728d7c6b857f\",\"type\":\"mention_doc\",\"data\":{\"file_type\":16,\"icon_type\":22,\"token\":\"GZKIw7GediOXt9k0RCScQoEOnzc\",\"tenant_id\":\"7610644924803108061\",\"raw_url\":\"https://ucnj8k63v5wn.feishu.cn/wiki/GZKIw7GediOXt9k0RCScQoEOnzc\",\"title\":\"越障导航详细实现 副本\"}}"
+                ],
+                "2": [
+                  "link-id",
+                  "57ca7166-22a5-46bd-a0cd-4ab3dabee04a"
+                ]
+              }
+            },
+            "initialAttributedTexts": {
+              "attribs": {
+                "0": "*0*1*2+1"
+              },
+              "text": {
+                "0": " "
+              }
+            }
+          },
+          "align": "",
+          "folded": false
+        }
+      },
+      "G5dcdUOFdo5jgExC325c8bNPnXd": {
+        "id": "G5dcdUOFdo5jgExC325c8bNPnXd",
+        "version": 2,
+        "data": {
+          "type": "file",
+          "parent_id": "Sh3Sd7BaNorBY5x7TZ1ccrtQnRd",
+          "comments": [],
+          "revisions": [],
+          "locked": false,
+          "hidden": false,
+          "author": "7610710592545901771",
+          "align": "",
+          "file": {
+            "token": "Tju7bc7k4oIq0DxE7E4cYlMbnKh",
+            "mimeType": "video/mp4",
+            "size": 166092961,
+            "name": "mmexport1772272276606.mp4",
+            "width": 0,
+            "height": 0,
+            "originWidth": 0,
+            "originHeight": 0
+          }
+        }
+      },
+      "ILYddSnbToIZ84xuLpJcPWEmnhc": {
+        "id": "ILYddSnbToIZ84xuLpJcPWEmnhc",
+        "version": 25,
+        "data": {
+          "type": "heading1",
+          "parent_id": "Q9dYdWbLMoNX8Ox5prZcd4NPnxd",
+          "comments": [],
+          "revisions": [],
+          "locked": false,
+          "hidden": false,
+          "author": "7610710592545901771",
+          "children": [],
+          "text": {
+            "apool": {
+              "nextNum": 1,
+              "numToAttrib": {
+                "0": [
+                  "author",
+                  "7610710592545901771"
+                ]
+              }
+            },
+            "initialAttributedTexts": {
+              "attribs": {
+                "0": "*0+6"
+              },
+              "text": {
+                "0": "平地导航教学"
+              }
+            }
+          },
+          "align": "",
+          "folded": false
+        }
+      },
+      "JytCdaQProfn6kxzMbpcHw92nre": {
+        "id": "JytCdaQProfn6kxzMbpcHw92nre",
+        "version": 2,
+        "data": {
+          "type": "text",
+          "parent_id": "Q9dYdWbLMoNX8Ox5prZcd4NPnxd",
+          "comments": [],
+          "revisions": [],
+          "locked": false,
+          "hidden": false,
+          "author": "7610710592545901771",
+          "children": [],
+          "text": {
+            "apool": {
+              "nextNum": 3,
+              "numToAttrib": {
+                "0": [
+                  "author",
+                  "7610710592545901771"
+                ],
+                "1": [
+                  "inline-component",
+                  "{\"id\":\"98f60cfa-e9a1-4974-8142-793bf69a343a\",\"type\":\"mention_doc\",\"data\":{\"file_type\":16,\"icon_type\":22,\"token\":\"HxTSwHsf0iW7ecksKLwcRcTEnpd\",\"tenant_id\":\"7610644924803108061\",\"raw_url\":\"https://ucnj8k63v5wn.feishu.cn/wiki/HxTSwHsf0iW7ecksKLwcRcTEnpd\",\"title\":\"与官方示例代码的差异部分 副本\"}}"
+                ],
+                "2": [
+                  "link-id",
+                  "ab744237-76a3-47d2-b212-b972f57a4aec"
+                ]
+              }
+            },
+            "initialAttributedTexts": {
+              "attribs": {
+                "0": "*0*1*2+1"
+              },
+              "text": {
+                "0": " "
+              }
+            }
+          },
+          "align": "",
+          "folded": false
+        }
+      },
+      "KgmZdomkToYpUwxntjzckcHYnGh": {
+        "id": "KgmZdomkToYpUwxntjzckcHYnGh",
+        "version": 2,
+        "data": {
+          "type": "view",
+          "parent_id": "Q9dYdWbLMoNX8Ox5prZcd4NPnxd",
+          "comments": [],
+          "revisions": [],
+          "locked": false,
+          "hidden": false,
+          "author": "7610710592545901771",
+          "children": [
+            "Wd9AdapuEoneeZx5N9Vc19DfnHe"
+          ],
+          "view_type": "Preview"
+        }
+      },
+      "MN8Ldr7pko5wOIxIV0rcLb6Unjd": {
+        "id": "MN8Ldr7pko5wOIxIV0rcLb6Unjd",
+        "version": 2,
+        "data": {
+          "type": "view",
+          "parent_id": "Q9dYdWbLMoNX8Ox5prZcd4NPnxd",
+          "comments": [],
+          "revisions": [],
+          "locked": false,
+          "hidden": false,
+          "author": "7610710592545901771",
+          "children": [
+            "S3OMdqvsWo1pDHxVvE5cjNntnMb"
+          ],
+          "view_type": "Card"
+        }
+      },
+      "OxPWdHqqDouuRExJJUacJ4vMnNg": {
+        "id": "OxPWdHqqDouuRExJJUacJ4vMnNg",
+        "version": 8,
+        "data": {
+          "type": "heading1",
+          "parent_id": "Q9dYdWbLMoNX8Ox5prZcd4NPnxd",
+          "comments": [],
+          "revisions": [],
+          "locked": false,
+          "hidden": false,
+          "author": "7610710592545901771",
+          "children": [],
+          "text": {
+            "apool": {
+              "nextNum": 1,
+              "numToAttrib": {
+                "0": [
+                  "author",
+                  "7610710592545901771"
+                ]
+              }
+            },
+            "initialAttributedTexts": {
+              "attribs": {
+                "0": "*0+d"
+              },
+              "text": {
+                "0": "越障导航教学-亚军队伍授课"
+              }
+            }
+          },
+          "align": "",
+          "folded": false
+        }
+      },
+      "Q9dYdWbLMoNX8Ox5prZcd4NPnxd": {
+        "id": "Q9dYdWbLMoNX8Ox5prZcd4NPnxd",
+        "version": 38,
+        "data": {
+          "type": "page",
+          "parent_id": "",
+          "comments": [],
+          "revisions": [],
+          "locked": false,
+          "hidden": false,
+          "author": "7610710592545901771",
+          "children": [
+            "BcIld3M9eophcNxkxdpcotWbnbe",
+            "SLVVdtkpVoNjkoxhrfwcqwkan2d",
+            "Sh3Sd7BaNorBY5x7TZ1ccrtQnRd",
+            "ILYddSnbToIZ84xuLpJcPWEmnhc",
+            "UsecdNRHhoXGsNxCdzBcb5iNnzb",
+            "OxPWdHqqDouuRExJJUacJ4vMnNg",
+            "MN8Ldr7pko5wOIxIV0rcLb6Unjd",
+            "JytCdaQProfn6kxzMbpcHw92nre",
+            "FpC2djbx7o18N8xiEJWc6Nisnsb",
+            "FpBxdGR8BoAdt1xQEXCcWySfnWg",
+            "DUIodZ3i6oFr8YxFHsXc7rd8ndg",
+            "YluXdmZKcosBhGxpLqGcCWUZnTc",
+            "KgmZdomkToYpUwxntjzckcHYnGh"
+          ],
+          "text": {
+            "apool": {
+              "nextNum": 1,
+              "numToAttrib": {
+                "0": [
+                  "author",
+                  "7610710592545901771"
+                ]
+              }
+            },
+            "initialAttributedTexts": {
+              "attribs": {
+                "0": "*0+k"
+              },
+              "text": {
+                "0": "MotrixArena S1任务学习资料"
+              }
+            }
+          },
+          "align": "",
+          "doc_info": {
+            "editors": [
+              "7610710592545901771"
+            ],
+            "options": [
+              "editors",
+              "edit_time"
+            ],
+            "deleted_editors": null,
+            "option_modified": null
+          }
+        }
+      },
+      "S3OMdqvsWo1pDHxVvE5cjNntnMb": {
+        "id": "S3OMdqvsWo1pDHxVvE5cjNntnMb",
+        "version": 2,
+        "data": {
+          "type": "file",
+          "parent_id": "MN8Ldr7pko5wOIxIV0rcLb6Unjd",
+          "comments": [],
+          "revisions": [],
+          "locked": false,
+          "hidden": false,
+          "author": "7610710592545901771",
+          "align": "",
+          "file": {
+            "token": "QrXabAoNAoUpeIxnQEwcBgB8nre",
+            "mimeType": "video/mp4",
+            "size": 347102689,
+            "name": "4月1日.mp4",
+            "width": 0,
+            "height": 0,
+            "originWidth": 0,
+            "originHeight": 0
+          }
+        }
+      },
+      "SLVVdtkpVoNjkoxhrfwcqwkan2d": {
+        "id": "SLVVdtkpVoNjkoxhrfwcqwkan2d",
+        "version": 2,
+        "data": {
+          "type": "text",
+          "parent_id": "Q9dYdWbLMoNX8Ox5prZcd4NPnxd",
+          "comments": [],
+          "revisions": [],
+          "locked": false,
+          "hidden": false,
+          "author": "7610710592545901771",
+          "children": [],
+          "text": {
+            "apool": {
+              "nextNum": 1,
+              "numToAttrib": {
+                "0": [
+                  "author",
+                  "7610710592545901771"
+                ]
+              }
+            },
+            "initialAttributedTexts": {
+              "attribs": {
+                "0": "*0+r"
+              },
+              "text": {
+                "0": "教会大家如何使用地形资产，配置资产，注册环境，启动训练"
+              }
+            }
+          },
+          "align": "",
+          "folded": false
+        }
+      },
+      "Sh3Sd7BaNorBY5x7TZ1ccrtQnRd": {
+        "id": "Sh3Sd7BaNorBY5x7TZ1ccrtQnRd",
+        "version": 2,
+        "data": {
+          "type": "view",
+          "parent_id": "Q9dYdWbLMoNX8Ox5prZcd4NPnxd",
+          "comments": [],
+          "revisions": [],
+          "locked": false,
+          "hidden": false,
+          "author": "7610710592545901771",
+          "children": [
+            "G5dcdUOFdo5jgExC325c8bNPnXd"
+          ],
+          "view_type": "Card"
+        }
+      },
+      "UsecdNRHhoXGsNxCdzBcb5iNnzb": {
+        "id": "UsecdNRHhoXGsNxCdzBcb5iNnzb",
+        "version": 2,
+        "data": {
+          "type": "view",
+          "parent_id": "Q9dYdWbLMoNX8Ox5prZcd4NPnxd",
+          "comments": [],
+          "revisions": [],
+          "locked": false,
+          "hidden": false,
+          "author": "7610710592545901771",
+          "children": [
+            "Eu8bdyhyeojumFxJ6MacIbAWnXe"
+          ],
+          "view_type": "Card"
+        }
+      },
+      "Wd9AdapuEoneeZx5N9Vc19DfnHe": {
+        "id": "Wd9AdapuEoneeZx5N9Vc19DfnHe",
+        "version": 3,
+        "data": {
+          "type": "file",
+          "parent_id": "KgmZdomkToYpUwxntjzckcHYnGh",
+          "comments": [],
+          "revisions": [],
+          "locked": false,
+          "hidden": false,
+          "author": "7610710592545901771",
+          "align": "",
+          "file": {
+            "token": "AO8rb3lkKoaBQixMrKEcbpDTnTd",
+            "mimeType": "video/mp4",
+            "size": 7546857,
+            "name": "340287b48b5753ef4a9d76041425d39b.mp4",
+            "width": 315,
+            "height": 560,
+            "originWidth": 720,
+            "originHeight": 1280
+          }
+        }
+      },
+      "YNnmdYSpcoV77xxHT5PcK22vnCe": {
+        "id": "YNnmdYSpcoV77xxHT5PcK22vnCe",
+        "version": 2,
+        "data": {
+          "type": "file",
+          "parent_id": "DUIodZ3i6oFr8YxFHsXc7rd8ndg",
+          "comments": [],
+          "revisions": [],
+          "locked": false,
+          "hidden": false,
+          "author": "7610710592545901771",
+          "align": "",
+          "file": {
+            "token": "H3oZbxpjiotCofxZ8nAcF8IOnIb",
+            "mimeType": "application/x-zip-compressed",
+            "size": 456663799,
+            "name": "MotrixArena_S1_46.zip",
+            "width": 0,
+            "height": 0,
+            "originWidth": 0,
+            "originHeight": 0
+          }
+        }
+      },
+      "YluXdmZKcosBhGxpLqGcCWUZnTc": {
+        "id": "YluXdmZKcosBhGxpLqGcCWUZnTc",
+        "version": 10,
+        "data": {
+          "type": "heading2",
+          "parent_id": "Q9dYdWbLMoNX8Ox5prZcd4NPnxd",
+          "comments": [],
+          "revisions": [],
+          "locked": false,
+          "hidden": false,
+          "author": "7610710592545901771",
+          "children": [],
+          "text": {
+            "apool": {
+              "nextNum": 1,
+              "numToAttrib": {
+                "0": [
+                  "author",
+                  "7610710592545901771"
+                ]
+              }
+            },
+            "initialAttributedTexts": {
+              "attribs": {
+                "0": "*0+4"
+              },
+              "text": {
+                "0": "效果展示"
+              }
+            }
+          },
+          "align": "",
+          "folded": false
+        }
+      }
+    },
+    "block_sequence": [
+      "Q9dYdWbLMoNX8Ox5prZcd4NPnxd",
+      "BcIld3M9eophcNxkxdpcotWbnbe",
+      "SLVVdtkpVoNjkoxhrfwcqwkan2d",
+      "Sh3Sd7BaNorBY5x7TZ1ccrtQnRd",
+      "G5dcdUOFdo5jgExC325c8bNPnXd",
+      "ILYddSnbToIZ84xuLpJcPWEmnhc",
+      "UsecdNRHhoXGsNxCdzBcb5iNnzb",
+      "Eu8bdyhyeojumFxJ6MacIbAWnXe",
+      "OxPWdHqqDouuRExJJUacJ4vMnNg",
+      "MN8Ldr7pko5wOIxIV0rcLb6Unjd",
+      "S3OMdqvsWo1pDHxVvE5cjNntnMb",
+      "JytCdaQProfn6kxzMbpcHw92nre",
+      "FpC2djbx7o18N8xiEJWc6Nisnsb",
+      "FpBxdGR8BoAdt1xQEXCcWySfnWg",
+      "DUIodZ3i6oFr8YxFHsXc7rd8ndg",
+      "YNnmdYSpcoV77xxHT5PcK22vnCe",
+      "YluXdmZKcosBhGxpLqGcCWUZnTc",
+      "KgmZdomkToYpUwxntjzckcHYnGh",
+      "Wd9AdapuEoneeZx5N9Vc19DfnHe"
+    ],
+    "concurrent": true,
+    "cursor": "w6_Cl37CusK4wpnDqCPCqsKTwqLDlGtsJwsvw48Gwop8RQ9Nw4PCmMOTGw5SK0DCg8OWwr8lJcKgw57Cly0-aU7DhTE1ZyV4VD1vw5vCscKMf2cKd8K4bMOVw5UzNMKwwrYTwrbDi24CHcKFQSTCjcO-w73DqsOaRcOSwqpQw4d0w7bDqcKZNydPw5lc",
+    "editor_map": {
+      "7610710592545901771": {
+        "uid": "7610710592545901771",
+        "name": "用户5181",
+        "avatar_url": "https://s3-imfile.feishucdn.com/static-resource/v1/704482df-384d-48fa-8cf7-79433efc79bf~?image_size=72x72&cut_type=default-face&quality=&format=jpeg&sticker_format=.webp",
+        "en_name": "user 5181",
+        "resigned": false,
+        "display_name": {
+          "value": "用户5181",
+          "i18n_value": {
+            "en_us": "user 5181",
+            "ja_jp": "ユーザー 5181",
+            "zh_cn": "用户5181"
+          }
+        },
+        "department_name": {
+          "value": "",
+          "i18n_value": {}
+        },
+        "user_type": 1,
+        "i18n_value": {
+          "en_us": "user 5181",
+          "ja_jp": "ユーザー 5181",
+          "zh_cn": "用户5181"
+        }
+      }
+    },
+    "external_mention_url": null,
+    "has_more": false,
+    "id": "Q9dYdWbLMoNX8Ox5prZcd4NPnxd",
+    "mention_page_title": {},
+    "meta_map": {
+      "Q9dYdWbLMoNX8Ox5prZcd4NPnxd": {
+        "create_time": "2026-04-02T23:54:53.136+08:00",
+        "creator_id": "7610710592545901771",
+        "edit_time": "2026-04-08T22:05:30.994+08:00",
+        "editor_id": "7610710592545901771",
+        "note_id": "0",
+        "owner_id": "7610710592545901771",
+        "page_id": "Q9dYdWbLMoNX8Ox5prZcd4NPnxd",
+        "product_mark": 0,
+        "source": 17,
+        "status": 0,
+        "sub_type": 100,
+        "tenant_id": "7610644924803108061",
+        "title": "MotrixArena S1任务学习资料",
+        "update_time": "2026-04-08T23:05:39.875+08:00"
+      }
+    },
+    "next_cursors": [],
+    "preloadedImages": null,
+    "skip_blocks": [],
+    "structure_version": 94,
+    "synced_block_url": {},
+    "type": "CLIENT_VARS",
+    "user_map": null
+  },
+  "code": 0,
+  "message": "success",
+  "mode": 7
+}

@@ -1,0 +1,52 @@
+{
+  "checks": {
+    "checkpoint_unchanged": true,
+    "original_success_trajectory_preserved": true,
+    "no_failures_or_reset": true,
+    "base_never_contacts_terrain": true,
+    "standing_mask_matches_logger": true,
+    "standing_3s_confirmed": true,
+    "standing_time_matches": true,
+    "both_regions_have_persistent_local_foot_contact": true,
+    "timestamps_continuous": true,
+    "extended_to_30_seconds": true
+  },
+  "all_checks_pass": true,
+  "standing": {
+    "longest_seconds": 12.8,
+    "confirmed_time": 20.2,
+    "passed": true
+  },
+  "regions": [
+    {
+      "region": "central_smile",
+      "center": [
+        0.0,
+        0.0
+      ],
+      "base_radius_m": 0.35,
+      "supporting_foot_radius_m": 0.65,
+      "required_dwell_seconds": 0.1,
+      "longest_seconds": 0.64,
+      "confirmed_time": 4.28,
+      "passed": true
+    },
+    {
+      "region": "central_GO",
+      "center": [
+        0.0,
+        4.3
+      ],
+      "base_radius_m": 0.35,
+      "supporting_foot_radius_m": 0.65,
+      "required_dwell_seconds": 0.1,
+      "longest_seconds": 0.96,
+      "confirmed_time": 11.620000000000001,
+      "passed": true
+    }
+  ],
+  "final_5s_max_linear_speed_mps": 0.0001299124414799735,
+  "final_5s_max_angular_speed_radps": 0.0007407023222185671,
+  "criteria_source": "Additional local engineering checks, not official competition boundaries or scoring rules.",
+  "trajectory_sha256": "4ac40f98557524ca91c7ac2146c2d9efc2cfd138356281a3b10da1b09f970111"
+}

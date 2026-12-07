@@ -1,0 +1,48 @@
+Motphys profiler initialized: disabled
+{
+  "checks": {
+    "original_collision_physics_preserved": true,
+    "replay_uses_original_heightfield": true,
+    "course_assets_identical": true,
+    "start_position": true,
+    "robot_joint_angles_initialized": true,
+    "contacts_enabled": true,
+    "gravity_enabled": true,
+    "all_terrain_geoms_in_contact_query": true,
+    "batch_shapes_valid": true,
+    "nonzero_finite_reward": true,
+    "real_foot_contacts_observed": true,
+    "actuator_limits_respected": true,
+    "zero_action_standing_no_fall": true,
+    "locked_versions": true
+  },
+  "all_checks_pass": true,
+  "versions": {
+    "motrixsim": "0.5.0b2",
+    "skrl": "1.4.3",
+    "torch": "2.7.0+cu128",
+    "gymnasium": "1.1.1",
+    "numpy": "2.2.6"
+  },
+  "ground_geometries": 11,
+  "max_torque_fraction": 0.3554477095603943,
+  "source_sha256": {
+    "summarize.py": "8c9be3a4e1e0e1eb08b922baf03dcccd1bfe1107b7383c6b6b39ef401f826091",
+    "task.py": "0c34f18857d694d87f2c6a4404afc883d10844990719c0192d4762b6ee2544c7",
+    "presentation_video.py": "6f10c7e4f8b12426c027673e52b63b6ed3921438bf80c8c1d72a8b2993c4e3fc",
+    "robustness.py": "5f22d14e1e28fe2945d68dd4eec133a2a7f95b2cae31cc72cb3188c70cfc4fd2",
+    "optimization_figures.py": "f4df5544c6175b6b5c8df438e14038873aa208529053f09d866ed6cdf40df2aa",
+    "optimization_audit.py": "2214d3632dea0a108bfcaebc5d0ee357d86886b260fb302bbb581de90370df25",
+    "monitor.py": "9031d835739cae5bbfc642b7abd17820b461f9f2760e8698ef39f8588a9dcab4",
+    "prepare.py": "b447c57c232b6590c5883a6cda39f17f3fd92a33a5ae3d2a32b8116a19fbd42e",
+    "make_figures.py": "23b19988de6545d77a37a62c0547cb0000ca63b3d8363e8340a513a9da13533d",
+    "verify_task.py": "a087d2e27c1123511ff5fda4a6c91ede8c1055162872734d56be37c93cebc55e",
+    "evaluate.py": "af9a2cb67a86aae5e6d354a87a62bbfef9f4f7fae75b77f0c2070d7b8a74315d",
+    "verify_robustness.py": "a16b7478fe00ca1b9c96c86d621a88eef0c640f835f6f14ec8f75d84475595d6",
+    "capture_evidence.py": "65865028a1fb86092d7c6bc66dc20564fa6c9b6f67e0ed18d94cc28c6b402d55",
+    "train.py": "5735337c213e6ed9f58ea05696379991193eaed6d16f52bc7b86ecf752450213",
+    "reproduce_stage.py": "f674fb6ca217bd7c9b05945c4ba2c7d45bfbe15c7fdcd24a3b7d255f676339c2",
+    "prepare_training_terrain.py": "f373ae9e155ddf6707ee5eb7b7631fa7399e340884943474ad2eb10407dcc774",
+    "build_report.py": "e31291caa222edf17aec79fb73c9272ad420e6a0e1f6c03dd10a92c169c98c69"
+  }
+}

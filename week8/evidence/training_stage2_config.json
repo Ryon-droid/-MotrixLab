@@ -1,0 +1,23 @@
+{
+  "args": {
+    "num_envs": 256,
+    "updates": 1200,
+    "seed": 42,
+    "resume": "runs/vbot-week8-arena/26-12-07_11-12-41-309857_PPO/checkpoints/agent_2400.pt",
+    "training_lod": true,
+    "curriculum_start": 2400
+  },
+  "cfg_override": {
+    "num_envs": 256,
+    "max_env_steps": 7372800,
+    "check_point_interval": 2400,
+    "seed": 42
+  },
+  "torch": "2.7.0+cu128",
+  "cuda": true,
+  "device": "NVIDIA GeForce RTX 5090",
+  "started_unix": 1796613416.2307215,
+  "initial_checkpoint": "runs/vbot-week8-arena/26-12-07_11-12-41-309857_PPO/checkpoints/agent_2400.pt",
+  "initial_action_std": 0.6,
+  "algorithm": "official MotrixArena-S1 motrix_rl.skrl.torch.train.ppo.Trainer"
+}

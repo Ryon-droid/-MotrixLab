@@ -1,0 +1,119 @@
+{
+  "args": {
+    "num_envs": 256,
+    "updates": 1200,
+    "seed": 42
+  },
+  "cfg_override": {
+    "num_envs": 256,
+    "max_env_steps": 7372800,
+    "check_point_interval": 2400,
+    "seed": 42
+  },
+  "torch": "2.7.0+cu128",
+  "cuda": true,
+  "device": "NVIDIA GeForce RTX 5090",
+  "started_unix": 1796613160.361973,
+  "initial_checkpoint": null,
+  "initial_action_std": 0.6,
+  "algorithm": "official MotrixArena-S1 motrix_rl.skrl.torch.train.ppo.Trainer"
+}
+{
+  "args": {
+    "num_envs": 256,
+    "updates": 1200,
+    "seed": 42,
+    "resume": "runs/vbot-week8-arena/26-12-07_11-12-41-309857_PPO/checkpoints/agent_2400.pt",
+    "training_lod": true,
+    "curriculum_start": 2400
+  },
+  "cfg_override": {
+    "num_envs": 256,
+    "max_env_steps": 7372800,
+    "check_point_interval": 2400,
+    "seed": 42
+  },
+  "torch": "2.7.0+cu128",
+  "cuda": true,
+  "device": "NVIDIA GeForce RTX 5090",
+  "started_unix": 1796613416.2307215,
+  "initial_checkpoint": "runs/vbot-week8-arena/26-12-07_11-12-41-309857_PPO/checkpoints/agent_2400.pt",
+  "initial_action_std": 0.6,
+  "algorithm": "official MotrixArena-S1 motrix_rl.skrl.torch.train.ppo.Trainer"
+}
+{
+  "args": {
+    "num_envs": 256,
+    "updates": 1400,
+    "seed": 42,
+    "resume": "runs/vbot-week8-arena/26-12-07_11-16-56-818642_PPO/checkpoints/agent_4800.pt",
+    "training_lod": true,
+    "curriculum_start": -4800
+  },
+  "cfg_override": {
+    "num_envs": 256,
+    "max_env_steps": 8601600,
+    "check_point_interval": 2400,
+    "seed": 42
+  },
+  "torch": "2.7.0+cu128",
+  "cuda": true,
+  "device": "NVIDIA GeForce RTX 5090",
+  "started_unix": 1796613760.4505765,
+  "initial_checkpoint": "runs/vbot-week8-arena/26-12-07_11-16-56-818642_PPO/checkpoints/agent_4800.pt",
+  "initial_action_std": 0.6,
+  "algorithm": "official MotrixArena-S1 motrix_rl.skrl.torch.train.ppo.Trainer"
+}
+ACTUAL FINAL-STAGE STDOUT (last saved progress lines; process stopped after replay success):
+ 19%|█▉        | 6378/33600 [06:17<25:06, 18.07it/s]
+ 19%|█▉        | 6381/33600 [06:17<23:48, 19.05it/s]
+ 19%|█▉        | 6384/33600 [06:17<36:01, 12.59it/s]
+ 19%|█▉        | 6386/33600 [06:17<32:57, 13.76it/s]
+ 19%|█▉        | 6389/33600 [06:17<29:12, 15.53it/s]
+ 19%|█▉        | 6391/33600 [06:17<27:38, 16.40it/s]
+ 19%|█▉        | 6394/33600 [06:18<25:19, 17.91it/s]
+ 19%|█▉        | 6397/33600 [06:18<24:07, 18.80it/s]
+ 19%|█▉        | 6400/33600 [06:18<22:54, 19.79it/s]
+ 19%|█▉        | 6403/33600 [06:18<23:31, 19.27it/s]
+ 19%|█▉        | 6405/33600 [06:18<23:24, 19.36it/s]
+ 19%|█▉        | 6408/33600 [06:18<35:08, 12.90it/s]
+{
+  "initialization": "random weights; no course or earlier-week weights used",
+  "stages": [
+    {
+      "label": "pilot",
+      "run": "26-12-07_11-12-41-309857_PPO",
+      "selected_batched_steps": 2400,
+      "num_envs": 256,
+      "ppo_updates": 100,
+      "environment_steps": 614400,
+      "checkpoint": "runs/vbot-week8-arena/26-12-07_11-12-41-309857_PPO/checkpoints/agent_2400.pt",
+      "sha256": "c807feaff9d7ad461e128a25b3df43368fd8942ef9ac724d8a96cb9d36fa7b2b"
+    },
+    {
+      "label": "curriculum",
+      "run": "26-12-07_11-16-56-818642_PPO",
+      "selected_batched_steps": 4800,
+      "num_envs": 256,
+      "ppo_updates": 200,
+      "environment_steps": 1228800,
+      "checkpoint": "runs/vbot-week8-arena/26-12-07_11-16-56-818642_PPO/checkpoints/agent_4800.pt",
+      "sha256": "735a0c40955d93028b654fa45511d562fc7ef2ff47a93eca1ebd01c70b44a8ca"
+    },
+    {
+      "label": "forward_progress",
+      "run": "26-12-07_11-22-40-926193_PPO",
+      "selected_batched_steps": 4800,
+      "num_envs": 256,
+      "ppo_updates": 200,
+      "environment_steps": 1228800,
+      "checkpoint": "runs/vbot-week8-arena/26-12-07_11-22-40-926193_PPO/checkpoints/agent_4800.pt",
+      "sha256": "a7a9b256cb1e8e029601b70840c7939371d2e1808d185af7cc4bbbb998a071e2"
+    }
+  ],
+  "total_selected_ppo_updates": 500,
+  "total_selected_environment_steps": 3072000,
+  "stop_reason": "Training processes were stopped after saving usable checkpoints; final candidate passed the original-course replay. The configured maximum budgets were not all exhausted.",
+  "selected_checkpoint": "runs/vbot-week8-arena/26-12-07_11-22-40-926193_PPO/checkpoints/agent_4800.pt",
+  "selected_checkpoint_sha256": "a7a9b256cb1e8e029601b70840c7939371d2e1808d185af7cc4bbbb998a071e2"
+}
